@@ -24,7 +24,7 @@ const view = () => document.body.dataset.view;
 // ---------------------------------------------------------------- المقاعد
 // S.seats[i] لمقعد i+1: null = بوت، أو pid لاعب من الغرفة
 function seatInfo(seat) {
-  if (seat === 0) return { kind: 'me', name: S.myName || t('bl.you') };
+  if (seat === 0) return S.G?.hostBot ? { kind: 'bot', name: t('bl.botName', { n: 4 }) } : { kind: 'me', name: S.myName || t('bl.you') };
   const pid = S.G?.seatPids?.[seat] ?? S.seats[seat - 1];
   if (pid) {
     const p = room.state?.players?.find(x => x.id === pid);
@@ -84,7 +84,7 @@ function renderTable(root, V, opts) {
   effects(main, V, prev);
 }
 
-function drawTable(box, V, prev, { onMove, onNext, onNew, isHostView }) {
+function drawTable(box, V, prev, { onMove, onNext, onNew, onExit, isHostView }) {
   const me = V.me >= 0 ? V.me : 0;
   const rel = s => (s - me + 4) % 4;                // 0 تحت، 1 يمين، 2 فوق، 3 يسار
   const pos = ['bottom', 'right', 'top', 'left'];
@@ -159,6 +159,10 @@ function drawTable(box, V, prev, { onMove, onNext, onNew, isHostView }) {
     <div class="bl-top">
       <div class="bl-score"><span>${esc(t('bl.us'))} <b>${us}</b></span><span class="sep">—</span><span>${esc(t('bl.them'))} <b>${them}</b></span><small>${esc(t('bl.target', { n: E.TARGET }))}</small></div>
       <span class="count-badge">${esc(t('bl.round', { n: V.round }))}${V.contract ? ' · ' + esc(contractText(V.contract)) : ''}</span>
+      <span class="topbar-spacer"></span>
+      ${isHostView && V.me < 0
+        ? `<button type="button" class="btn outlined danger small" data-exit><span class="ms" aria-hidden="true">stop_circle</span>${esc(t('bl.endGame'))}</button>`
+        : `<button type="button" class="btn outlined small" data-exit><span class="ms flip" aria-hidden="true">logout</span>${esc(t('bl.exit'))}</button>`}
     </div>
     <div class="bl-table" dir="ltr">
       ${[0, 1, 2, 3].map(seatHtml).join('')}
@@ -170,6 +174,7 @@ function drawTable(box, V, prev, { onMove, onNext, onNew, isHostView }) {
   </div>`;
   box.querySelector('.bl-react-slot').appendChild(reactionBar(react));
 
+  box.querySelector('[data-exit]').onclick = () => onExit?.();
   box.querySelectorAll('[data-bid]').forEach(b => b.onclick = () => onMove(b.dataset.bid));
   box.querySelectorAll('.bl-card.ok[data-card]').forEach(b => b.onclick = () => { b.disabled = true; onMove(b.dataset.card); });
   box.querySelector('[data-next]')?.addEventListener('click', () => (V.phase === 'gameEnd' ? onNew() : onNext()));
@@ -404,11 +409,16 @@ function schedule() {
   clearTimeout(timer);
   const G = S.G;
   if (!G || view() !== 'baloot') return;
+  // المضيف طالع: الصكات تمشي لحالها
+  if (G.hostBot && G.phase === 'roundEnd') {
+    timer = setTimeout(() => { if (E.nextRound(G) !== false) afterChange(); }, 6000);
+    return;
+  }
   if (G.phase === 'play' && G.trickDone) {
     timer = setTimeout(() => { E.collectTrick(G); if (G.result) botTalkOnRound(G); afterChange(); celebrateIfEnd(); }, TRICK_MS);
     return;
   }
-  if ((G.phase === 'bid' || G.phase === 'play') && G.turn > 0 && seatInfo(G.turn).kind === 'bot') {
+  if ((G.phase === 'bid' || G.phase === 'play') && G.turn >= 0 && seatInfo(G.turn).kind === 'bot') {
     timer = setTimeout(() => {
       const seat = G.turn;
       if (seatInfo(seat).kind !== 'bot') return;
@@ -472,6 +482,7 @@ function onRoomUpdate() {
         if (G.seatNames) G.seatNames[x] = t('bl.botName', { n: x });
         showSnack(t('bl.botTakes', { name, bot: t('bl.botName', { n: x }) }));
       }
+      if (G.hostBot && !hasRoomSeats()) { endGame('bl.ended'); return; }   // ما بقى أحد يلعب
       afterChange();
       return;
     }
@@ -527,12 +538,29 @@ function render() {
   if (!box) return;
   if (!S.G) return renderSetup(box);
   const G = S.G;
-  renderTable(box, buildView(G, 0, seatNames(), kinds()), {
+  renderTable(box, buildView(G, G.hostBot ? -1 : 0, seatNames(), kinds()), {
     isHostView: true,
     onMove: move => applyMove(0, move),
     onNext: () => { E.nextRound(G); afterChange(); },
     onNew: newGame,
+    onExit: hostExit,
   });
+}
+
+// زر الخروج عند المضيف: لو فيه لاعبين من الجوالات يكمل بوت مكانه، وإلا تنتهي اللعبة
+function hostExit() {
+  const G = S.G;
+  if (!G) return;
+  if (G.hostBot || !hasRoomSeats() || G.phase === 'gameEnd') {
+    if (G.phase !== 'gameEnd' && !confirm(t('bl.endConfirm'))) return;
+    endGame('bl.ended');
+    return;
+  }
+  if (!confirm(t('bl.exitConfirm'))) return;
+  G.hostBot = true;
+  G.seatNames = seatNames();
+  showSnack(t('bl.botTakes', { name: S.myName || t('chat.host'), bot: t('bl.botName', { n: 4 }) }));
+  afterChange();
 }
 
 function renderSetup(box) {
@@ -574,6 +602,7 @@ function renderPlayer(box, st, papi) {
     isHostView: false,
     onMove: move => papi.act('bal', `${pub.moveNo}|${move}`).catch(() => box.querySelectorAll('.bl-card.ok[disabled]').forEach(b => { b.disabled = false; })),
     onNext() {}, onNew() {},
+    onExit: () => document.querySelector('.pl-leave')?.click(),
   });
 }
 

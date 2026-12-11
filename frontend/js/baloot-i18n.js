@@ -3,6 +3,11 @@ import { addStrings } from './i18n.js';
 
 addStrings({
   ar: {
+    'bl.exit': 'خروج',
+    'bl.endGame': 'إنهاء اللعبة',
+    'bl.ended': 'انتهت اللعبة',
+    'bl.exitConfirm': 'تطلع من اللعبة؟ بوت بيكمل مكانك، وتقدر تتفرج من هنا.',
+    'bl.endConfirm': 'تنهي اللعبة للكل؟',
     'bl.botTakes': '{name} طلع، و{bot} يكمل بداله 🤖',
     'bl.idleWarn': 'ما أحد لعب من فترة: اللعبة بتتسكر بعد 30 ثانية',
     'bl.idleEnd': 'انتهت اللعبة لأن ما أحد لعب 3 دقايق',
@@ -65,6 +70,11 @@ addStrings({
     'bl.lastTrick': 'آخر أكلة',
   },
   en: {
+    'bl.exit': 'Leave',
+    'bl.endGame': 'End game',
+    'bl.ended': 'Game ended',
+    'bl.exitConfirm': 'Leave the game? A bot takes your seat and you can watch from here.',
+    'bl.endConfirm': 'End the game for everyone?',
     'bl.botTakes': '{name} left, {bot} takes over 🤖',
     'bl.idleWarn': 'Nobody has played for a while: the game closes in 30 seconds',
     'bl.idleEnd': 'Game closed because nobody played for 3 minutes',
@@ -127,6 +137,11 @@ addStrings({
     'bl.lastTrick': 'Last trick',
   },
   pt: {
+    'bl.exit': 'Sair',
+    'bl.endGame': 'Encerrar jogo',
+    'bl.ended': 'Jogo encerrado',
+    'bl.exitConfirm': 'Sair do jogo? Um bot assume seu lugar e você pode assistir daqui.',
+    'bl.endConfirm': 'Encerrar o jogo para todos?',
     'bl.botTakes': '{name} saiu, {bot} assume o lugar 🤖',
     'bl.idleWarn': 'Ninguém joga há um tempo: o jogo fecha em 30 segundos',
     'bl.idleEnd': 'Jogo encerrado porque ninguém jogou por 3 minutos',
