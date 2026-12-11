@@ -12,6 +12,7 @@ import { initInfo } from './info.js';
 import { initRoomHost, wantsPlayerMode, startPlayer, goJoin, checkRoomsAvailable } from './room.js';
 import { initMafia, registerMafiaPlayer } from './mafia.js';
 import { initBaloot, registerBalootPlayer } from './baloot.js';
+import { initMuteButton } from './fx.js';
 
 // خمسة ألوان أساس (Material You)، ولكل لون وضع فاتح وداكن
 const THEMES = [
@@ -115,6 +116,7 @@ async function main() {
   initLangSwitch();
   initThemes();
   initRipple();
+  initMuteButton();
   // جوال لاعب داخل غرفة: يشوف شاشة المضيف والجرس فقط
   if (wantsPlayerMode()) { registerMafiaPlayer(); registerBalootPlayer(); await startPlayer(); return; }
   initHuroofName();

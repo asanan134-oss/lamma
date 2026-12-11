@@ -45,7 +45,7 @@ async function pollOnce() {
     const q = new URLSearchParams({ since: room.state?.version || 0, ...(room.role === 'host' ? { hostToken: creds.hostToken } : { pid: creds.pid, ptoken: creds.ptoken }) });
     const s = await api('GET', `/${room.code}?${q}`);
     setOnline(true);
-    if (!s.unchanged) { room.state = s; emit(); }
+    if (!s.unchanged) { room.state = s; emitReacts(s.reacts); emit(); }
   } catch (e) {
     if (e.status === 404) roomGone();
     else { console.warn('room poll failed', e); setOnline(false); }
@@ -56,6 +56,33 @@ function startPolling() {
   pollTimer = setInterval(pollOnce, POLL_MS);
   pollOnce();
 }
+// ردود الإيموجي: كل رد جديد يوصل مرة وحدة (أول تحميل ما يعيد القديم)
+const reactFns = new Set();
+let reactSeen = -1;
+export const onReaction = fn => { reactFns.add(fn); return () => reactFns.delete(fn); };
+function emitReacts(list = []) {
+  const max = list.reduce((m, r) => Math.max(m, r.id), 0);
+  if (reactSeen < 0) { reactSeen = max; return; }
+  for (const r of list) if (r.id > reactSeen) reactFns.forEach(fn => { try { fn(r); } catch (e) { console.error(e); } });
+  reactSeen = Math.max(reactSeen, max);
+}
+const who = () => (isHost() ? { hostToken: creds.hostToken } : { pid: creds.pid, ptoken: creds.ptoken });
+/** هويتي في الغرفة: 'host' أو pid اللاعب */
+export const myRoomId = () => (isHost() ? 'host' : creds.pid || null);
+export async function sendReaction(emoji) {
+  if (!room.code) return;
+  await api('POST', `/${room.code}/react`, { ...who(), emoji });
+  refresh();
+}
+export async function sendChat(text, as) {
+  if (!room.code) return;
+  await api('POST', `/${room.code}/chat`, { ...who(), text, ...(as && isHost() ? { as } : {}) });
+  refresh();
+}
+export const chatErrorText = er => (er.code === 'chat_closed' ? t('chat.closed') : er.code === 'too_fast' ? t('chat.tooFast') : t('room.error'));
+// شاشات فيها محادثة خاصة بها (مثل البلوت): نخفي زر المحادثة العائم فيها
+const EMBED_CHAT = new Set(['baloot']);
+
 // يجبر التحديث الفوري بعد أي إرسال
 export const refresh = () => { if (room.state) room.state.version = 0; return pollOnce(); };
 
@@ -368,7 +395,7 @@ function watchHostScreen() {
     }).observe(modal, { attributes: true, attributeFilter: ['class'] });
   }
   document.addEventListener('input', scheduleMirror, true);
-  new MutationObserver(() => { scheduleMirror(); renderBuzzPanel(); }).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
+  new MutationObserver(() => { scheduleMirror(); renderBuzzPanel(); renderChat(); }).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
 }
 
 // ================================================================ المحادثة (للمضيف واللاعبين)
@@ -402,14 +429,7 @@ function buildChat() {
     const text = inp.value.trim();
     if (!text || !room.code) return;
     inp.value = '';
-    try {
-      const body = isHost() ? { hostToken: creds.hostToken, text } : { pid: creds.pid, ptoken: creds.ptoken, text };
-      await api('POST', `/${room.code}/chat`, body);
-      refresh();
-    } catch (er) {
-      inp.value = text;
-      showSnack(er.code === 'chat_closed' ? t('chat.closed') : er.code === 'too_fast' ? t('chat.tooFast') : t('room.error'));
-    }
+    try { await sendChat(text); } catch (er) { inp.value = text; showSnack(chatErrorText(er)); }
   };
 }
 
@@ -427,7 +447,10 @@ function setChatOpen(v) {
 function renderChat() {
   const active = !!room.code && !!room.state && (isHost() || !!room.state.me);
   if (!chatEl) { if (!active) return; buildChat(); }
-  chatEl.classList.toggle('hidden', !active);
+  const curView = isHost() ? document.body.dataset.view : room.state?.mirror?.view;
+  const embedded = EMBED_CHAT.has(curView);
+  if (embedded && chatOpen) setChatOpen(false);
+  chatEl.classList.toggle('hidden', !active || embedded);
   chatEl.classList.toggle('is-player', room.role === 'player');
   if (!active) return;
   const s = room.state;
@@ -460,7 +483,7 @@ function renderChat() {
     li.className = 'chat-msg' + (mine ? ' mine' : '') + (m.from === 'host' ? ' host' : '') + (m.ch !== 'all' ? ' ch-' + m.ch : '');
     const head = document.createElement('div');
     head.className = 'chat-meta';
-    head.textContent = (m.from === 'host' ? t('chat.host') : m.name) + (CH_TAG[m.ch] ? ' · ' + t(CH_TAG[m.ch]) : '');
+    head.textContent = (m.from === 'host' ? t('chat.host') : m.from === 'bot' ? '🤖 ' + m.name : m.name) + (CH_TAG[m.ch] ? ' · ' + t(CH_TAG[m.ch]) : '');
     const body = document.createElement('div');
     body.className = 'chat-text';
     body.dir = 'auto';

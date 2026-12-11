@@ -6,7 +6,8 @@ import { load, save } from './storage.js';
 import { celebrate } from './celebrate.js';
 import { doubleClickButton } from './confirm.js';
 import { esc, shuffle, pickRandom } from './games-common.js';
-import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer } from './room.js';
+import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer, onReaction, sendReaction } from './room.js';
+import { sound, announce, floatEmoji, reactionBar } from './fx.js';
 import './mafia-i18n.js';
 
 const KEY = 'mf:state';
@@ -222,6 +223,37 @@ function render() {
   view(box);
   const ng = box.querySelector('.mf-new');
   if (ng) doubleClickButton(ng, newGame);
+  const key = [s.phase, s.night, s.morning?.killed || '', s.out ? s.out.id || 'none' : ''].join('|');
+  const changed = hostKey && key !== hostKey;
+  hostKey = key;
+  if (changed) phaseFx(box, s.phase, { killed: s.morning?.killed, out: s.out, winner: s.winner, night: s.night });
+  if (roomMode() && s.phase !== 'setup' && s.phase !== 'night') addReactBar(box.querySelector('.mf-stage'));
+}
+let hostKey = '';
+
+// صوت + حركة لما تتغير المرحلة
+function phaseFx(box, phase, { killed, out, winner, night }) {
+  box.querySelector('.mf-announce')?.classList.add('pop');
+  if (phase === 'night') { sound('night'); announce(t('mf.night', { n: night }), { kind: 'night', icon: 'bedtime', ms: 1600 }); }
+  else if (phase === 'morning') sound(killed ? 'thud' : 'morning');
+  else if (phase === 'day' && out) sound(out.id ? 'gavel' : 'pop');
+  else if (phase === 'day') sound('morning');
+  else if (phase === 'over') sound(winner === 'town' ? 'win' : 'lose');
+}
+
+function addReactBar(host) {
+  if (!host || host.querySelector('.fx-reacts')) return;
+  const wrap = document.createElement('div');
+  wrap.className = 'mf-reacts-wrap';
+  wrap.appendChild(reactionBar(e => { sound('pop'); sendReaction(e).catch(() => {}); }));
+  host.appendChild(wrap);
+}
+
+function onIncomingReaction(r) {
+  const v = isHost() ? document.body.dataset.view : room.state?.mirror?.view;
+  if (v !== 'mafia') return;
+  const anchor = r.from !== 'host' ? document.querySelector(`.view:not(.hidden) .mf-p[data-id="${CSS.escape(r.from)}"]`) : null;
+  floatEmoji(r.emoji, { anchor, label: r.from === 'host' ? t('chat.host') : r.name });
 }
 
 const footer = () => `<div class="actions mf-foot">${btn('outlined danger mf-new', 'restart_alt', t('mf.newGame'))}</div>`;
@@ -400,7 +432,7 @@ function renderOver(box) {
 }
 
 // ---------------------------------------------------------------- واجهة اللاعب (الجوال)
-let roleOpen = false;
+let roleOpen = false, flipNext = false, phoneKey = '';
 function renderPlayer(box, st, papi) {
   const pub = st.pub;
   const me = st.me;
@@ -444,9 +476,19 @@ function renderPlayer(box, st, papi) {
   const checks = role === 'detective' && priv.checks?.length && roleOpen
     ? `<h3>${esc(t('mf.p.checks'))}</h3><ul class="mf-checks">${priv.checks.map(c => `<li class="${c.mafia ? 'bad' : 'good'}">${esc(t(c.mafia ? 'mf.isMafia' : 'mf.notMafia', { name: c.name }))}</li>`).join('')}</ul>` : '';
   const phaseTitle = pub.phase === 'night' ? t('mf.night', { n: pub.night }) : pub.phase === 'morning' ? t('mf.morning', { n: pub.night }) : pub.phase === 'day' ? t('mf.day') : t('mf.title');
-  box.innerHTML = `<div class="panel mf-phone"><div class="mf-head"><h2><span class="ms" aria-hidden="true">${pub.phase === 'night' ? 'bedtime' : pub.phase === 'over' ? 'emoji_events' : 'wb_sunny'}</span>${esc(phaseTitle)}</h2></div>
+  box.innerHTML = `<div class="panel mf-phone${pub.phase === 'night' ? ' is-night' : ''}"><div class="mf-head"><h2><span class="ms" aria-hidden="true">${pub.phase === 'night' ? 'bedtime' : pub.phase === 'over' ? 'emoji_events' : 'wb_sunny'}</span>${esc(phaseTitle)}</h2></div>
     ${pub.phase === 'over' ? '' : roleCard}${checks}${body}</div>`;
-  box.querySelector('.mf-toggle')?.addEventListener('click', () => { roleOpen = !roleOpen; renderPlayer(box, st, papi); });
+  if (flipNext) { box.querySelector('.mf-card')?.classList.add('flip-in'); flipNext = false; }
+  const key = [pub.phase, pub.night, pub.morning?.killed || '', pub.out ? pub.out.id || 'none' : ''].join('|');
+  const changed = phoneKey && key !== phoneKey;
+  phoneKey = key;
+  if (changed) {
+    phaseFx(box, pub.phase, { killed: pub.morning?.killed, out: pub.out, winner: pub.winner, night: pub.night });
+    if (pub.phase === 'over') announce(t(pub.winner === 'town' ? 'mf.winTown' : 'mf.winMafia'), { kind: pub.winner === 'town' ? 'good' : 'bad', icon: 'emoji_events', ms: 2600 });
+    if (navigator.vibrate) navigator.vibrate(pub.phase === 'morning' && pub.morning?.killed === me.id ? [80, 60, 200] : 50);
+  }
+  if (pub.phase !== 'night') addReactBar(box.querySelector('.mf-phone'));
+  box.querySelector('.mf-toggle')?.addEventListener('click', () => { roleOpen = !roleOpen; flipNext = true; sound('card'); renderPlayer(box, st, papi); });
   box.querySelectorAll('[data-kind]').forEach(b => b.onclick = async () => {
     box.querySelectorAll('[data-kind]').forEach(x => x.classList.toggle('sel', x === b));
     if (navigator.vibrate) navigator.vibrate(30);
@@ -456,7 +498,11 @@ function renderPlayer(box, st, papi) {
 
 // ---------------------------------------------------------------- التهيئة
 // الجوال يحتاج بس شاشة اللاعب
-export const registerMafiaPlayer = () => setPlayerRenderer('mafia', renderPlayer);
+let reactHooked = false;
+export const registerMafiaPlayer = () => {
+  setPlayerRenderer('mafia', renderPlayer);
+  if (!reactHooked) { reactHooked = true; onReaction(onIncomingReaction); }
+};
 
 export function initMafia() {
   registerMafiaPlayer();

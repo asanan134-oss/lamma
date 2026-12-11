@@ -77,6 +77,8 @@ router.post('/', (req, res) => {
     actions: {},         // pid → آخر اختيار أرسله اللاعب { kind, value, at }
     chat: [],            // [{ id, from, name, text, at, ch }] — ch: all | mafia | dead
     chatSeq: 0,
+    reacts: [],          // [{ id, from, name, emoji, at }] — ردود إيموجي سريعة (آخر 30)
+    reactSeq: 0,
   };
   rooms.set(code, room);
   res.json({ code, hostToken: room.hostToken });
@@ -133,6 +135,7 @@ router.get('/:code', (req, res) => {
   };
   const vis = visibleChannels(room, me?.id, host);
   out.chat = room.chat.filter(m => vis.includes(m.ch)).slice(-100);
+  out.reacts = room.reacts.filter(r => now - r.at < 15000);
   out.chatCan = host ? true : me ? chatChannel(room, me.id) : null;
   if (me) out.me = { id: me.id, name: me.name, priv: room.priv[me.id] || null, action: room.actions[me.id] || null };
   if (host) out.actions = room.actions;
@@ -205,16 +208,38 @@ router.post('/:code/chat', (req, res) => {
   if (!host && !p) return res.status(403).json({ error: 'not_in_room' });
   const text = String(req.body?.text ?? '').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, '').trim().slice(0, MAX_TEXT);
   if (!text) return res.status(400).json({ error: 'empty' });
-  const who = host ? room : p;
   const now = Date.now();
+  // المضيف يقدر يكتب باسم بوت (تعليقات بوتات البلوت)
+  const bot = host ? clean(req.body?.as, 20) : '';
+  const who = host ? (bot ? {} : room) : p;
   if (who.lastChatAt && now - who.lastChatAt < 400) return res.status(429).json({ error: 'too_fast' });
   const ch = chatChannel(room, p?.id);
   if (!ch) return res.status(403).json({ error: 'chat_closed' });
   who.lastChatAt = now;
-  room.chat.push({ id: ++room.chatSeq, from: host ? 'host' : p.id, name: host ? '' : p.name, text, at: now, ch });
+  room.chat.push({ id: ++room.chatSeq, from: bot ? 'bot' : host ? 'host' : p.id, name: bot || (host ? '' : p.name), text, at: now, ch });
   if (room.chat.length > MAX_CHAT) room.chat.splice(0, room.chat.length - MAX_CHAT);
   touch(room);
   res.json({ ok: true, ch });
+});
+
+// POST /api/rooms/:code/react { emoji, pid+ptoken | hostToken } → إيموجي يطير عند الكل
+const EMOJIS = new Set(['👏', '😂', '🔥', '😡', '🤔']);
+router.post('/:code/react', (req, res) => {
+  const room = getRoom(req, res);
+  if (!room) return;
+  const host = isHost(room, req);
+  const p = host ? null : playerOf(room, req);
+  if (!host && !p) return res.status(403).json({ error: 'not_in_room' });
+  const emoji = String(req.body?.emoji || '');
+  if (!EMOJIS.has(emoji)) return res.status(400).json({ error: 'bad_emoji' });
+  const who = host ? room : p;
+  const now = Date.now();
+  if (who.lastReactAt && now - who.lastReactAt < 300) return res.status(429).json({ error: 'too_fast' });
+  who.lastReactAt = now;
+  room.reacts.push({ id: ++room.reactSeq, from: host ? 'host' : p.id, name: host ? '' : p.name, emoji, at: now });
+  if (room.reacts.length > 30) room.reacts.splice(0, room.reacts.length - 30);
+  touch(room);
+  res.json({ ok: true });
 });
 
 // POST /api/rooms/:code/host { hostToken, mirror?, pub?, priv?, clearBuzz?, buzzOpen?, clearActions?, kick? }

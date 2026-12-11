@@ -1,0 +1,113 @@
+/* مؤثرات مشتركة: إيموجي طايرة، أزرار الردود، الإعلان الكبير، ولمسات الشكل العام */
+
+/* ---------- الشكل العام ---------- */
+#home:not(.hidden) .game-card { animation: card-in 520ms var(--ease-out) both; }
+#home .game-card:nth-child(2) { animation-delay: 50ms; }
+#home .game-card:nth-child(3) { animation-delay: 100ms; }
+#home .game-card:nth-child(4) { animation-delay: 150ms; }
+#home .game-card:nth-child(5) { animation-delay: 200ms; }
+#home .game-card:nth-child(6) { animation-delay: 250ms; }
+#home .game-card:nth-child(7) { animation-delay: 300ms; }
+#home .game-card:nth-child(8) { animation-delay: 350ms; }
+@keyframes card-in { from { opacity: 0; transform: translateY(18px) scale(.98); } }
+.game-card .card-art { transition: transform 600ms var(--ease-out), filter var(--t-med) var(--ease); }
+.game-card:hover .card-art { transform: scale(1.04); filter: saturate(1.15); }
+.game-card:hover { transform: translateY(-4px); }
+.game-card .btn.filled { box-shadow: var(--e1); }
+
+@media (max-width: 700px) {
+  body { font-size: 16px; }
+  .btn { min-height: 3em; }
+  .btn.small { min-height: 2.5em; }
+  .icon-btn { width: 2.9em; height: 2.9em; }
+  .game-card p { font-size: .98em; }
+}
+
+/* ---------- إيموجي طايرة ---------- */
+.fx-float {
+  position: fixed; z-index: 90; pointer-events: none; transform: translate(-50%, -50%);
+  font-size: 2.6rem; line-height: 1; display: flex; flex-direction: column; align-items: center;
+  animation: fx-float 2.1s cubic-bezier(.2, .7, .3, 1) forwards;
+  filter: drop-shadow(0 4px 8px rgb(0 0 0 / .3));
+}
+.fx-float small {
+  font-size: .8rem; font-weight: 700; background: var(--md-inverse-surface); color: var(--md-inverse-on-surface);
+  border-radius: var(--r-full); padding: .1em .6em; margin-top: .2em; white-space: nowrap;
+}
+@keyframes fx-float {
+  0% { opacity: 0; transform: translate(-50%, -20%) scale(.4); }
+  15% { opacity: 1; transform: translate(-50%, -70%) scale(1.25); }
+  30% { transform: translate(calc(-50% + var(--dx) * .3), -110%) scale(1); }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), -330%) scale(.9); }
+}
+
+/* ---------- أزرار الردود ---------- */
+.fx-reacts { display: flex; gap: .35rem; justify-content: center; flex-wrap: wrap; margin: .6rem 0; }
+.fx-reacts button {
+  font: inherit; font-size: 1.45rem; line-height: 1; width: 2.6rem; height: 2.6rem; border-radius: var(--r-full);
+  border: 1px solid var(--md-outline-variant); background: var(--md-surface-container-high); cursor: pointer;
+  transition: transform var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
+}
+.fx-reacts button:hover { transform: translateY(-2px) scale(1.08); background: var(--md-surface-container-highest); }
+.fx-reacts button:focus-visible { outline: 3px solid var(--md-primary); outline-offset: 2px; }
+.fx-reacts button.bump { animation: fx-bump 300ms var(--ease-out); }
+@keyframes fx-bump { 40% { transform: scale(1.35); } }
+
+/* ---------- إعلان كبير ---------- */
+.fx-announce {
+  position: fixed; z-index: 85; left: 50%; top: 42%; pointer-events: none;
+  transform: translate(-50%, -50%) scale(.6); opacity: 0;
+  display: flex; flex-direction: column; align-items: center; gap: .2rem; text-align: center;
+  background: var(--md-inverse-surface); color: var(--md-inverse-on-surface);
+  border-radius: var(--r-xl); padding: 1rem 2rem; box-shadow: var(--e3); max-width: min(90vw, 560px);
+  transition: opacity 250ms var(--ease), transform 350ms var(--ease-out);
+}
+.fx-announce.show { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+.fx-announce .ms { font-size: 2.6rem; }
+.fx-announce b { font-size: clamp(1.4rem, 4vw, 2.2rem); line-height: 1.25; }
+.fx-announce small { font-size: 1rem; opacity: .85; }
+.fx-announce.gold { background: linear-gradient(135deg, #8a5a00, #d4a017); color: #fff; }
+.fx-announce.good { background: #1b6b3a; color: #fff; }
+.fx-announce.bad { background: #8c1d18; color: #fff; }
+.fx-announce.night { background: linear-gradient(160deg, #0d1330, #2a1b4d); color: #e8e6ff; }
+
+/* ---------- مافيا: ليل بنجوم ---------- */
+.mf-night, .mf-phone.is-night {
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 28% 62%, #fff 60%, transparent),
+    radial-gradient(2px 2px at 44% 12%, #fffbe0 60%, transparent),
+    radial-gradient(1px 1px at 58% 40%, #fff 60%, transparent),
+    radial-gradient(1.5px 1.5px at 72% 22%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 86% 70%, #fff 60%, transparent),
+    radial-gradient(1.5px 1.5px at 92% 8%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 6% 84%, #fff 60%, transparent),
+    radial-gradient(1px 1px at 36% 90%, #fff 60%, transparent),
+    linear-gradient(170deg, #0b1026 0%, #1b1840 55%, #2b1d4f 100%) !important;
+  color: #e8e6ff !important; position: relative;
+}
+.mf-night h2, .mf-night h3, .mf-night .hint, .mf-phone.is-night h2, .mf-phone.is-night h3, .mf-phone.is-night .hint { color: #e8e6ff !important; }
+.mf-night .mf-progress li { background: rgb(255 255 255 / .1); color: #fff; }
+.mf-night .mf-progress li small { color: rgb(255 255 255 / .7); }
+.mf-night .mf-progress li.ok .ms { color: #7ee2a0; }
+.mf-night .mf-head .ms, .mf-phone.is-night .mf-head .ms { color: #ffe08a; }
+.mf-night .count-badge, .mf-phone.is-night .count-badge { background: rgb(255 255 255 / .15); color: #fff; }
+.mf-night .mf-p, .mf-phone.is-night .mf-p { background: rgb(255 255 255 / .08); color: #fff; border-color: rgb(255 255 255 / .2); }
+.mf-night .mf-p .ms, .mf-phone.is-night .mf-p .ms { color: #c8c4ff; }
+.mf-night .mf-p.sel, .mf-phone.is-night .mf-p.sel { background: #b3261e; border-color: transparent; }
+.mf-night .btn.outlined { color: #fff; border-color: rgb(255 255 255 / .5); }
+
+/* قلب بطاقة الدور */
+.mf-card.flip-in { animation: mf-flip 600ms var(--ease-out); backface-visibility: hidden; }
+@keyframes mf-flip {
+  0% { transform: perspective(800px) rotateY(90deg) scale(.9); }
+  60% { transform: perspective(800px) rotateY(-12deg) scale(1.03); }
+  100% { transform: perspective(800px) rotateY(0); }
+}
+.mf-card.closed { background: repeating-linear-gradient(45deg, var(--md-surface-container-highest) 0 12px, var(--md-surface-container-high) 12px 24px) !important; }
+.mf-announce.pop { animation: mf-pop 650ms var(--ease-out); }
+@keyframes mf-pop { 0% { transform: scale(.5); opacity: 0; } 60% { transform: scale(1.06); opacity: 1; } }
+.mf-announce.bad.pop .ms { animation: mf-shake 500ms 300ms; }
+@keyframes mf-shake { 25% { transform: rotate(-12deg); } 50% { transform: rotate(10deg); } 75% { transform: rotate(-6deg); } }
+.mf-tally .bar i { transition: width 600ms var(--ease-out); }
+.mf-reacts-wrap { margin-top: 1rem; }

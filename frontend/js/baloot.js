@@ -5,7 +5,9 @@ import { t } from './i18n.js';
 import { load, save } from './storage.js';
 import { celebrate } from './celebrate.js';
 import { esc } from './games-common.js';
-import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer } from './room.js';
+import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer, onReaction, sendReaction, sendChat, myRoomId, chatErrorText } from './room.js';
+import { sound, announce, floatEmoji, reactionBar } from './fx.js';
+import { showSnack } from './snackbar.js';
 import * as E from './baloot-engine.js';
 import './baloot-i18n.js';
 
@@ -49,7 +51,7 @@ const backs = n => `<span class="bl-backs" aria-label="${n}">${'<i></i>'.repeat(
 // يبني «منظر» الطاولة من مقعد معيّن. نفس الشكل للمضيف والجوالات.
 function buildView(G, me, names, kinds) {
   return {
-    me, names, kinds,
+    me, names, kinds, pids: [0, 1, 2, 3].map(x => seatInfo(x).pid || null),
     counts: G.hands.map(h => h.length),
     hand: me != null && me >= 0 ? E.sortHand(G, G.hands[me]) : [],
     legal: me != null && me >= 0 ? E.legalPlays(G, me) : [],
@@ -70,7 +72,19 @@ function publicProjects(G) {
 }
 
 // ---------------------------------------------------------------- رسم الطاولة
-function renderTable(box, V, { onMove, onNext, onNew, isHostView }) {
+function renderTable(root, V, opts) {
+  const main = ensureLayout(root);
+  renderBalChat();
+  const key = JSON.stringify(V);
+  if (main._key === key) return;
+  main._key = key;
+  const prev = main._prev || null;
+  main._prev = V;
+  drawTable(main, V, prev, opts);
+  effects(main, V, prev);
+}
+
+function drawTable(box, V, prev, { onMove, onNext, onNew, isHostView }) {
   const me = V.me >= 0 ? V.me : 0;
   const rel = s => (s - me + 4) % 4;                // 0 تحت، 1 يمين، 2 فوق، 3 يسار
   const pos = ['bottom', 'right', 'top', 'left'];
@@ -94,7 +108,10 @@ function renderTable(box, V, { onMove, onNext, onNew, isHostView }) {
     center = `<div class="bl-up">${cardHtml(V.upcard, { cls: 'big' })}</div>`;
   } else if (V.phase === 'play' || V.phase === 'roundEnd' || V.phase === 'gameEnd') {
     const tr = V.trick.length ? V.trick : [];
-    center = `<div class="bl-trick${V.trickDone ? ' done' : ''}">${tr.map(p => `<div class="bl-tc t-${pos[rel(p.seat)]}${V.trickDone && p.seat === V.trickWinner ? ' win' : ''}">${cardHtml(p.card)}</div>`).join('')}</div>`;
+    const sameTrick = prev && prev.phase === 'play' && !prev.trickDone && prev.round === V.round;
+    const seen = sameTrick ? prev.trick.length : prev ? 0 : tr.length;
+    const sweep = V.trickDone && V.trickWinner != null ? ' to-' + pos[rel(V.trickWinner)] : '';
+    center = `<div class="bl-trick${V.trickDone ? ' done' : ''}${sweep}">${tr.map((p, i) => `<div class="bl-tc t-${pos[rel(p.seat)]}${i >= seen ? ' fly' : ''}${V.trickDone && p.seat === V.trickWinner ? ' win' : ''}">${cardHtml(p.card)}</div>`).join('')}</div>`;
   }
 
   let banner = '';
@@ -128,8 +145,14 @@ function renderTable(box, V, { onMove, onNext, onNew, isHostView }) {
     </div>`;
   }
 
+  const had = prev && prev.round === V.round ? new Set(prev.hand || []) : prev || V.phase === 'bid' ? new Set() : new Set(V.hand);
+  let k = 0;
   const handHtml = V.me >= 0
-    ? `<div class="bl-hand">${V.hand.map(c => cardHtml(c, { btn: true, ok: V.phase === 'play' && V.legal.includes(c) })).join('')}</div>`
+    ? `<div class="bl-hand">${V.hand.map(c => {
+      const fresh = !had.has(c);
+      const html = cardHtml(c, { btn: true, ok: V.phase === 'play' && V.legal.includes(c), cls: fresh ? 'deal' : '' });
+      return fresh ? html.replace('<button ', `<button style="--i:${k++}" `) : html;
+    }).join('')}</div>`
     : `<p class="hint bl-spect">${esc(t('bl.spectator'))}</p>`;
 
   box.innerHTML = `<div class="bl-wrap">
@@ -143,11 +166,210 @@ function renderTable(box, V, { onMove, onNext, onNew, isHostView }) {
     </div>
     <p class="bl-banner" aria-live="polite">${esc(banner)}</p>
     ${projHtml}${bidBar}${handHtml}
+    <div class="bl-react-slot"></div>
   </div>`;
+  box.querySelector('.bl-react-slot').appendChild(reactionBar(react));
 
   box.querySelectorAll('[data-bid]').forEach(b => b.onclick = () => onMove(b.dataset.bid));
   box.querySelectorAll('.bl-card.ok[data-card]').forEach(b => b.onclick = () => { b.disabled = true; onMove(b.dataset.card); });
   box.querySelector('[data-next]')?.addEventListener('click', () => (V.phase === 'gameEnd' ? onNew() : onNext()));
+}
+
+
+// ---------------------------------------------------------------- التخطيط: الطاولة + المحادثة
+function ensureLayout(root) {
+  let main = root.querySelector(':scope > .bl-layout > .bl-main');
+  if (main) return main;
+  root.innerHTML = `<div class="bl-layout">
+    <div class="bl-main"></div>
+    <aside class="bl-chat">
+      <button type="button" class="btn tonal small bl-chat-toggle" aria-expanded="false"><span class="ms fill" aria-hidden="true">chat</span><span>${esc(t('bl.chatShow'))}</span><span class="chat-badge hidden"></span></button>
+      <div class="bl-chat-body">
+        <header class="bl-chat-head"><span class="ms fill" aria-hidden="true">forum</span><b>${esc(t('bl.chat'))}</b></header>
+        <ol class="bl-chat-list" aria-live="polite"></ol>
+        <form class="bl-chat-form"><input maxlength="300" autocomplete="off" dir="auto" placeholder="${esc(t('bl.chatPh'))}" aria-label="${esc(t('bl.chat'))}"><button type="submit" class="icon-btn" aria-label="${esc(t('chat.send'))}"><span class="ms fill flip" aria-hidden="true">send</span></button></form>
+      </div>
+    </aside>
+  </div>`;
+  const aside = root.querySelector('.bl-chat');
+  const tog = aside.querySelector('.bl-chat-toggle');
+  tog.onclick = () => {
+    const open = !aside.classList.contains('open');
+    aside.classList.toggle('open', open);
+    tog.setAttribute('aria-expanded', String(open));
+    renderBalChat();
+    if (open) aside.querySelector('input').focus();
+  };
+  const form = aside.querySelector('form');
+  form.onsubmit = async e => {
+    e.preventDefault();
+    const inp = form.querySelector('input');
+    const text = inp.value.trim();
+    if (!text) return;
+    inp.value = '';
+    if (useRoomChat()) {
+      try { await sendChat(text); } catch (er) { inp.value = text; showSnack(chatErrorText(er)); }
+    } else {
+      pushLocal('me', S.myName || t('bl.you'), text);
+      botReplyMaybe();
+    }
+  };
+  return root.querySelector('.bl-main');
+}
+
+const useRoomChat = () => !!room.code && !!room.state;
+let localLog = [], localSeq = 0, chatSeenId = 0;
+function pushLocal(from, name, text) {
+  localLog.push({ id: ++localSeq, from, name, text });
+  if (localLog.length > 60) localLog.shift();
+  renderBalChat();
+}
+
+function chatMessages() {
+  if (!useRoomChat()) return { list: localLog, mine: 'me' };
+  return { list: room.state.chat || [], mine: myRoomId() };
+}
+
+function renderBalChat() {
+  const aside = document.querySelector('.view:not(.hidden) .bl-chat');
+  if (!aside) return;
+  const { list, mine } = chatMessages();
+  const ol = aside.querySelector('.bl-chat-list');
+  const last = list.length ? list[list.length - 1].id : 0;
+  const open = aside.classList.contains('open') || matchMedia('(min-width: 901px)').matches;
+  if (open) chatSeenId = last;
+  const unread = list.filter(m => m.id > chatSeenId && m.from !== mine).length;
+  const badge = aside.querySelector('.chat-badge');
+  badge.textContent = unread > 9 ? '9+' : unread;
+  badge.classList.toggle('hidden', !unread);
+  const key = (useRoomChat() ? 'r' : 'l') + last + '|' + list.length;
+  if (ol._key === key) return;
+  const fresh = ol._key && list.length && list[list.length - 1].from !== mine;
+  ol._key = key;
+  ol.innerHTML = list.length ? '' : `<li class="chat-empty hint">${esc(t('bl.chatEmpty'))}</li>`;
+  for (const m of list.slice(-60)) {
+    const li = document.createElement('li');
+    const me = m.from === mine;
+    li.className = 'chat-msg' + (me ? ' mine' : '') + (m.from === 'bot' ? ' bot' : '');
+    if (!me) {
+      const h = document.createElement('div');
+      h.className = 'chat-meta';
+      h.textContent = m.from === 'host' ? (S.myName || t('chat.host')) : (m.from === 'bot' ? '🤖 ' : '') + m.name;
+      li.appendChild(h);
+    }
+    const b = document.createElement('div');
+    b.className = 'chat-text'; b.dir = 'auto'; b.textContent = m.text;
+    li.appendChild(b);
+    ol.appendChild(li);
+  }
+  ol.scrollTop = ol.scrollHeight;
+  if (fresh) sound('pop');
+}
+
+// ---------------------------------------------------------------- ردود الإيموجي
+function seatEl(seat) {
+  const main = document.querySelector('.view:not(.hidden) .bl-main');
+  const V = main?._prev;
+  if (!V || seat == null) return null;
+  const me = V.me >= 0 ? V.me : 0;
+  const pos = ['bottom', 'right', 'top', 'left'][(seat - me + 4) % 4];
+  return main.querySelector(`.bl-seat.p-${pos} .bl-name`);
+}
+function seatOfRoomId(id) {
+  const V = document.querySelector('.view:not(.hidden) .bl-main')?._prev;
+  if (!V) return null;
+  if (id === 'host') return 0;
+  const i = (V.pids || []).indexOf(id);
+  return i >= 0 ? i : null;
+}
+function react(emoji) {
+  sound('pop');
+  if (useRoomChat()) sendReaction(emoji).catch(() => {});
+  else floatEmoji(emoji, { anchor: seatEl(0) });
+}
+function onIncomingReaction(r) {
+  const v = isHost() ? view() : room.state?.mirror?.view;
+  if (v !== 'baloot') return;
+  const seat = seatOfRoomId(r.from);
+  floatEmoji(r.emoji, { anchor: seatEl(seat), label: seat == null ? r.name || t('chat.host') : undefined });
+}
+
+// ---------------------------------------------------------------- حركة وأصوات وإعلانات
+function effects(main, V, prev) {
+  if (!prev) { if (V.phase === 'bid' && V.hand.length) sound('deal'); return; }
+  const myTeam = (V.me >= 0 ? V.me : 0) % 2;
+  const sameTrick = prev.phase === 'play' && !prev.trickDone && prev.round === V.round;
+  const added = V.phase === 'play' ? V.trick.length - (sameTrick ? prev.trick.length : 0) : 0;
+  if (added > 0) sound('card');
+  if (V.hand.length > (prev.round === V.round ? prev.hand.length : 0) && V.me >= 0) sound('deal');
+  if (V.trickDone && !prev.trickDone) setTimeout(() => sound('sweep'), 750);
+  const myTurn = V.turn === V.me && V.me >= 0 && (V.phase === 'bid' || (V.phase === 'play' && !V.trickDone));
+  const wasMyTurn = prev.turn === prev.me && (prev.phase === 'bid' || (prev.phase === 'play' && !prev.trickDone));
+  if (myTurn && !wasMyTurn) { setTimeout(() => sound('turn'), added ? 250 : 0); if (navigator.vibrate && !isHost()) navigator.vibrate(40); }
+
+  const within = main.querySelector('.bl-table');
+  if (prev.phase === 'bid' && V.phase === 'play' && V.contract) {
+    const projs = (V.projects?.list || []).map(p => `${V.names[p.seat]}: ${t('bl.proj.' + p.type)}`);
+    announce(t('bl.bought', { name: V.names[V.contract.buyer], contract: contractText(V.contract) }), { sub: projs.join(' · '), kind: 'gold', icon: 'gavel', within, ms: projs.length ? 2600 : 1800 });
+    sound('ding');
+  }
+  if ((V.phase === 'roundEnd' || V.phase === 'gameEnd') && prev.phase === 'play' && V.result) {
+    const R = V.result;
+    const winTeam = R.kind === 'kaboot' ? R.kaboot : R.kind === 'made' ? R.buyerTeam : 1 - R.buyerTeam;
+    const good = winTeam === myTeam;
+    if (R.kind === 'kaboot') announce(t('bl.ann.kaboot'), { kind: good ? 'gold' : 'bad', icon: 'local_fire_department', within, ms: 2200 });
+    else if (R.kind === 'lost') announce(t('bl.ann.lost'), { kind: good ? 'good' : 'bad', icon: 'trending_down', within, ms: 1600 });
+    if (V.phase === 'gameEnd' && !isHost()) announce(V.winner === myTeam ? t('bl.winUs') : t('bl.winThem'), { kind: V.winner === myTeam ? 'gold' : 'bad', icon: 'emoji_events', ms: 3000 });
+    sound(good ? 'win' : 'lose');
+  }
+}
+
+// ---------------------------------------------------------------- تعليقات البوتات (المضيف فقط)
+const pick = key => { const a = t(key).split('|'); return a[Math.floor(Math.random() * a.length)]; };
+const botSeats = () => [1, 2, 3].filter(x => seatInfo(x).kind === 'bot');
+function botSay(seat, key, chance = 1) {
+  if (seat == null || seatInfo(seat).kind !== 'bot' || Math.random() > chance) return;
+  const name = seatInfo(seat).name, text = pick(key);
+  setTimeout(() => {
+    if (useRoomChat() && isHost()) sendChat(text, name).catch(() => {});
+    else pushLocal('bot', name, text);
+  }, 500 + Math.random() * 700);
+}
+let lastReply = 0;
+function botReplyMaybe() {
+  if (Date.now() - lastReply < 8000) return;
+  const bots = botSeats();
+  if (!bots.length || Math.random() > 0.5) return;
+  lastReply = Date.now();
+  const seat = bots[Math.floor(Math.random() * bots.length)];
+  botSay(seat, seat === 2 ? 'bl.bot.praise' : 'bl.bot.big');
+}
+function botTalkOnBid(seat, move) { if (move !== 'pass') botSay(seat, 'bl.bot.buy', 0.6); }
+function botTalkOnTrick(G) {
+  const w = G.trickWinner;
+  const pts = G.trick.reduce((n, p) => n + E.cardPoints(G, p.card), 0);
+  if (pts < 20) return;
+  if (seatInfo(w).kind === 'bot') botSay(w, 'bl.bot.big', 0.45);
+  else if (w === 0 && seatInfo(2).kind === 'bot') botSay(2, 'bl.bot.praise', 0.5);
+}
+function botTalkOnRound(G) {
+  const R = G.result;
+  if (!R) return;
+  const bots = botSeats();
+  if (!bots.length) return;
+  const any = list => list[Math.floor(Math.random() * list.length)];
+  if (R.kind === 'kaboot') {
+    const win = bots.filter(x => x % 2 === R.kaboot), lose = bots.filter(x => x % 2 !== R.kaboot);
+    if (win.length) botSay(any(win), 'bl.bot.kabootWin');
+    if (lose.length) botSay(any(lose), 'bl.bot.kabootLose', 0.8);
+    return;
+  }
+  const buyer = G.contract?.buyer;
+  if (R.kind === 'made' && seatInfo(buyer).kind === 'bot') botSay(buyer, 'bl.bot.wonBid', 0.6);
+  if (R.kind === 'lost') {
+    if (seatInfo(buyer).kind === 'bot') botSay(buyer, 'bl.bot.lostBid', 0.7);
+    else { const opp = bots.filter(x => x % 2 !== buyer % 2); if (opp.length) botSay(any(opp), 'bl.bot.oppLost', 0.7); }
+  }
 }
 
 // ---------------------------------------------------------------- المضيف: تشغيل اللعبة
@@ -160,8 +382,11 @@ function applyMove(seat, move) {
   const G = S.G;
   if (!G) return false;
   let ok = false;
+  const wasBid = G.phase === 'bid';
   if (G.phase === 'bid') ok = E.applyBid(G, seat, move);
   else if (G.phase === 'play') ok = E.applyPlay(G, seat, move);
+  if (ok && wasBid) botTalkOnBid(seat, move);
+  if (ok && G.phase === 'play' && G.trickDone) botTalkOnTrick(G);
   if (ok) afterChange();
   return ok;
 }
@@ -179,7 +404,7 @@ function schedule() {
   const G = S.G;
   if (!G || view() !== 'baloot') return;
   if (G.phase === 'play' && G.trickDone) {
-    timer = setTimeout(() => { E.collectTrick(G); afterChange(); celebrateIfEnd(); }, TRICK_MS);
+    timer = setTimeout(() => { E.collectTrick(G); if (G.result) botTalkOnRound(G); afterChange(); celebrateIfEnd(); }, TRICK_MS);
     return;
   }
   if ((G.phase === 'bid' || G.phase === 'play') && G.turn > 0 && seatInfo(G.turn).kind === 'bot') {
@@ -225,6 +450,7 @@ function publish() {
   const G = S.G;
   if (!G) { hostSend({ pub: { game: 'baloot', phase: 'setup' }, priv: {} }); return; }
   const names = seatNames();
+  if (!S.myName) names[0] = t('chat.host');   // «أنت» تخص المضيف بس، الجوالات تشوف «المضيف»
   const k = kinds();
   const base = buildView(G, -1, names, k);
   delete base.hand; delete base.legal; delete base.bidOpts;
@@ -303,17 +529,22 @@ function renderPlayer(box, st, papi) {
   const V = { ...pub, me, hand: priv?.hand || [], legal: priv?.legal || [], bidOpts: priv?.bidOpts || [] };
   renderTable(box, V, {
     isHostView: false,
-    onMove: move => papi.act('bal', `${pub.moveNo}|${move}`).catch(() => {}),
+    onMove: move => papi.act('bal', `${pub.moveNo}|${move}`).catch(() => box.querySelectorAll('.bl-card.ok[disabled]').forEach(b => { b.disabled = false; })),
     onNext() {}, onNew() {},
   });
 }
 
 // ---------------------------------------------------------------- التهيئة
-export const registerBalootPlayer = () => setPlayerRenderer('baloot', renderPlayer);
+let reactHooked = false;
+export const registerBalootPlayer = () => {
+  setPlayerRenderer('baloot', renderPlayer);
+  if (!reactHooked) { reactHooked = true; onReaction(onIncomingReaction); }
+};
 
 export function initBaloot() {
   registerBalootPlayer();
   onRoom(onRoomUpdate);
+  onRoom(renderBalChat);
   new MutationObserver(() => {
     if (view() === 'baloot') { render(); publish(); schedule(); } else clearTimeout(timer);
   }).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });

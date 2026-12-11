@@ -110,3 +110,56 @@
   .bl-card em { font-size: 1.5rem; }
   .bl-hand .bl-card { width: 3.1rem; height: 4.4rem; margin-inline-start: -.7rem; }
 }
+
+/* ---------- التخطيط مع المحادثة ---------- */
+.bl-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1rem; max-width: 1320px; margin: 0 auto; align-items: start; }
+.bl-main { min-width: 0; }
+.bl-chat { position: sticky; top: 4.5rem; }
+.bl-chat-toggle { display: none; }
+.bl-chat-body {
+  display: flex; flex-direction: column; height: min(560px, calc(100vh - 7rem)); background: var(--md-surface-container-low);
+  border-radius: var(--r-xl); box-shadow: var(--e1); overflow: hidden;
+}
+.bl-chat-head { display: flex; align-items: center; gap: .5rem; padding: .7rem 1rem; background: var(--md-surface-container); font-weight: 700; }
+.bl-chat-head .ms { color: var(--md-primary); }
+.bl-chat-list { list-style: none; margin: 0; padding: .7rem; flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: .45rem; }
+.bl-chat-list .chat-msg { max-width: 88%; align-self: flex-start; background: var(--md-surface-container-high); border-radius: var(--r-lg); padding: .4rem .7rem; animation: bl-msg-in 250ms var(--ease-out); }
+.bl-chat-list .chat-msg.mine { align-self: flex-end; background: var(--md-primary-container); color: var(--md-on-primary-container); }
+.bl-chat-list .chat-msg.bot { background: var(--md-tertiary-container); color: var(--md-on-tertiary-container); }
+.bl-chat-list .chat-meta { font-size: .75em; font-weight: 700; opacity: .75; }
+.bl-chat-list .chat-text { word-break: break-word; white-space: pre-wrap; }
+@keyframes bl-msg-in { from { opacity: 0; transform: translateY(8px); } }
+.bl-chat-form { display: flex; gap: .3rem; padding: .5rem; border-top: 1px solid var(--md-outline-variant); }
+.bl-chat-form input { flex: 1; min-width: 0; font: inherit; border: 1px solid var(--md-outline-variant); border-radius: var(--r-full); padding: .5rem .9rem; background: var(--md-surface); color: var(--md-on-surface); }
+.bl-chat-form input:focus { outline: 2px solid var(--md-primary); border-color: transparent; }
+.bl-chat-toggle .chat-badge { position: static; margin-inline-start: .2rem; }
+
+@media (max-width: 900px) {
+  .bl-layout { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+  .bl-chat { position: fixed; z-index: 40; bottom: 1rem; inset-inline-end: 1rem; top: auto; width: min(360px, calc(100vw - 2rem)); display: flex; flex-direction: column; align-items: flex-end; gap: .5rem; }
+  .bl-chat-toggle { display: inline-flex; box-shadow: var(--e3); order: 2; }
+  .bl-chat-body { display: none; width: 100%; height: min(420px, 60vh); box-shadow: var(--e3); }
+  .bl-chat.open .bl-chat-body { display: flex; animation: bl-msg-in 200ms var(--ease-out); }
+}
+
+/* ---------- حركة الورق ---------- */
+.bl-tc.fly .bl-card { animation: bl-fly 380ms var(--ease-out) both; }
+.bl-tc.fly.t-bottom { --fx: 0; --fy: 160px; }
+.bl-tc.fly.t-top { --fx: 0; --fy: -160px; }
+.bl-tc.fly.t-left { --fx: -170px; --fy: 0; }
+.bl-tc.fly.t-right { --fx: 170px; --fy: 0; }
+@keyframes bl-fly { from { transform: translate(var(--fx), var(--fy)) rotate(-18deg) scale(.85); opacity: .3; } }
+.bl-trick.done[class*="to-"] { animation: bl-sweep 420ms ease-in 800ms forwards; }
+.bl-trick.to-bottom { --sx: 0; --sy: 180px; }
+.bl-trick.to-top { --sx: 0; --sy: -180px; }
+.bl-trick.to-left { --sx: -200px; --sy: 0; }
+.bl-trick.to-right { --sx: 200px; --sy: 0; }
+@keyframes bl-sweep { to { transform: translate(var(--sx), var(--sy)) scale(.35); opacity: 0; } }
+.bl-hand .bl-card.deal { animation: bl-deal 420ms var(--ease-out) both; animation-delay: calc(var(--i, 0) * 90ms); }
+@keyframes bl-deal { from { transform: translateY(-220px) rotate(25deg) scale(.6); opacity: 0; } }
+.bl-up .bl-card { animation: bl-flipup 500ms var(--ease-out); }
+@keyframes bl-flipup { from { transform: perspective(600px) rotateY(90deg) rotate(-4deg); } }
+.bl-result { animation: bl-pop 450ms var(--ease-out); }
+@keyframes bl-pop { from { transform: scale(.7); opacity: 0; } }
+.bl-react-slot .fx-reacts { margin: .2rem 0 0; }
+.bl-bid { animation: bl-pop 300ms var(--ease-out); }

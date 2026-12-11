@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="css/games.css">
   <link rel="stylesheet" href="css/room.css">
   <link rel="stylesheet" href="css/baloot.css">
+  <link rel="stylesheet" href="css/fx.css">
   <script>
     // اتجاه الصفحة قبل الرسم عشان ما ترمش لما اللغة غير العربي
     try { var l = JSON.parse(localStorage.getItem('lamma:lang')); if (l === 'en' || l === 'pt') { document.documentElement.lang = l; document.documentElement.dir = 'ltr'; } } catch (e) {}
@@ -33,6 +34,7 @@
     <h1 class="logo"><span class="logo-mark ms fill" aria-hidden="true">diversity_3</span><span data-i18n="app.title">لمّة</span></h1>
     <span class="topbar-spacer"></span>
     <button type="button" id="roomBtn" class="icon-btn room-btn hidden"><span class="ms" aria-hidden="true">qr_code_2</span><span class="room-badge hidden"></span></button>
+    <button type="button" id="muteBtn" class="icon-btn"><span class="ms" aria-hidden="true">volume_up</span></button>
     <div class="menu-wrap" id="themeMenuWrap">
       <button type="button" id="themeBtn" class="icon-btn" aria-haspopup="true" aria-expanded="false" data-i18n-aria="nav.themes"><span class="ms" aria-hidden="true">palette</span></button>
       <div class="menu hidden" id="themeMenu" role="menu">
