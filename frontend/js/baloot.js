@@ -5,7 +5,7 @@ import { t } from './i18n.js';
 import { load, save } from './storage.js';
 import { celebrate } from './celebrate.js';
 import { esc } from './games-common.js';
-import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer, onReaction, sendReaction, sendChat, myRoomId, chatErrorText } from './room.js';
+import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer, onReaction, sendReaction, sendChat, myRoomId, chatErrorText, closeHostRoom } from './room.js';
 import { sound, announce, floatEmoji, reactionBar } from './fx.js';
 import { showSnack } from './snackbar.js';
 import * as E from './baloot-engine.js';
@@ -392,6 +392,7 @@ function applyMove(seat, move) {
 }
 
 function afterChange() {
+  lastMoveAt = Date.now(); warned = false;
   persist();
   publish();
   if (view() === 'baloot') render();
@@ -430,9 +431,51 @@ function celebrateIfEnd() {
   });
 }
 
+// ---------------------------------------------------------------- إنهاء اللعبة: خمول أو تسكير الغرفة
+const IDLE_MS = 3 * 60 * 1000, WARN_MS = IDLE_MS - 30 * 1000;
+let lastMoveAt = Date.now(), warned = false;
+const hasRoomSeats = () => !!S.G?.seatPids?.some(Boolean);
+
+function endGame(msgKey, { closeRoom = false } = {}) {
+  clearTimeout(timer);
+  S.G = null;
+  persist();
+  if (closeRoom && isHost() && room.code) closeHostRoom();
+  else publish();
+  showSnack(t(msgKey));
+  if (view() === 'baloot') document.getElementById('backBtn')?.click();
+  render();
+}
+
+function idleCheck() {
+  const G = S.G;
+  if (!G || !['bid', 'play', 'roundEnd'].includes(G.phase)) return;
+  const idle = Date.now() - lastMoveAt;
+  if (idle >= IDLE_MS) endGame('bl.idleEnd', { closeRoom: true });
+  else if (idle >= WARN_MS && !warned) { warned = true; showSnack(t('bl.idleWarn')); }
+}
+
 // حركات اللاعبين من جوالاتهم
 function onRoomUpdate() {
+  // الغرفة تسكّرت واللعبة فيها لاعبين من جوالاتهم: تنتهي اللعبة
+  if (!room.code && hasRoomSeats()) { endGame('bl.roomEnded'); return; }
   const G = S.G;
+  // لاعب طلع من الغرفة وسط اللعبة: بوت يكمل بداله
+  if (G && room.state && isHost()) {
+    const ids = new Set((room.state.players || []).map(p => p.id));
+    const left = [1, 2, 3].filter(x => G.seatPids?.[x] && !ids.has(G.seatPids[x]));
+    if (left.length) {
+      for (const x of left) {
+        const name = G.seatNames?.[x] || '?';
+        G.seatPids[x] = null;
+        S.seats[x - 1] = null;
+        if (G.seatNames) G.seatNames[x] = t('bl.botName', { n: x });
+        showSnack(t('bl.botTakes', { name, bot: t('bl.botName', { n: x }) }));
+      }
+      afterChange();
+      return;
+    }
+  }
   if (!G) { if (view() === 'baloot') render(); return; }
   if ((G.phase === 'bid' || G.phase === 'play') && G.turn > 0) {
     const info = seatInfo(G.turn);
@@ -546,7 +589,10 @@ export function initBaloot() {
   onRoom(onRoomUpdate);
   onRoom(renderBalChat);
   new MutationObserver(() => {
-    if (view() === 'baloot') { render(); publish(); schedule(); } else clearTimeout(timer);
+    if (view() === 'baloot') { lastMoveAt = Date.now(); warned = false; render(); publish(); schedule(); } else clearTimeout(timer);
   }).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
+  setInterval(idleCheck, 5000);
+  // فتحنا الصفحة والغرفة القديمة ما عادت موجودة (مثلًا السيرفر رجع من النوم): نبدأ من جديد
+  if (!room.code && hasRoomSeats()) { S.G = null; persist(); }
   render();
 }

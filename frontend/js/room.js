@@ -95,13 +95,20 @@ function setOnline(v) {
 
 function roomGone() {
   clearInterval(pollTimer);
-  const wasPlayer = room.role === 'player';
-  if (room.role === 'host') save('room:host', null);
-  if (wasPlayer) save('room:player', { name: creds.name });
+  if (room.role === 'player') {
+    // الجوال: يرجع لشاشة الدخول عشان يدخل غرفة جديدة
+    save('room:player', { name: creds.name });
+    creds = { name: creds.name };
+    room.code = null; room.state = null; playerShell = false;
+    emit();
+    history.replaceState(null, '', location.pathname + '?room=');
+    renderJoin('', t('room.closedJoin'));
+    return;
+  }
+  save('room:host', null);
   room.role = null; room.code = null; room.state = null;
   emit();
   showSnack(t('room.closed'));
-  if (wasPlayer) renderPlayer();
   updateHostUi();
 }
 
@@ -507,6 +514,8 @@ export async function initRoomHost() {
   updateHostUi();
 }
 export const openRoomDialog = openDialog;
+/** المضيف يسكّر الغرفة (الجوالات ترجع لشاشة الدخول) */
+export const closeHostRoom = () => closeRoom();
 
 // ================================================================ اللاعب (الجوال)
 const playerViews = new Map();   // view → (container, state, api) لعرض خاص بلعبة (مثل مافيا)
@@ -601,6 +610,7 @@ let playerShell = false;
 function renderPlayer() {
   if (room.role !== 'player') return;
   renderChat();
+  if (!room.code && $('playerBox').querySelector('.join-panel')) return;
   const box = $('playerBox');
   if (!room.code) { playerShell = false; if (!box.querySelector('.join-panel')) renderJoin(''); return; }
   const s = room.state;

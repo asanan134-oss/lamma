@@ -3,6 +3,7 @@ import { addStrings } from './i18n.js';
 
 addStrings({
   ar: {
+    'mf.roomEnded': 'انتهت اللعبة لأن الغرفة تسكّرت',
     'mf.title': 'مافيا',
     'mf.desc': 'أدوار سرية: مافيا، دكتور، محقق، ومواطنين. بالليل المافيا تختار ضحية، وبالنهار الكل يصوّت مين يطلع.',
     'mf.setupTitle': 'مافيا: التجهيز',
@@ -85,6 +86,7 @@ addStrings({
     'mf.p.morning': 'شوفوا شاشة المضيف 👀',
   },
   en: {
+    'mf.roomEnded': 'Game ended because the room was closed',
     'mf.title': 'Mafia',
     'mf.desc': 'Secret roles: Mafia, Doctor, Detective and Citizens. At night the Mafia picks a victim; by day everyone votes someone out.',
     'mf.setupTitle': 'Mafia: setup',
@@ -167,6 +169,7 @@ addStrings({
     'mf.p.morning': 'Look at the host\'s screen 👀',
   },
   pt: {
+    'mf.roomEnded': 'O jogo terminou porque a sala foi fechada',
     'mf.title': 'Máfia',
     'mf.desc': 'Papéis secretos: Máfia, Médico, Detetive e Cidadãos. À noite a Máfia escolhe uma vítima; de dia todos votam para eliminar alguém.',
     'mf.setupTitle': 'Máfia: preparação',

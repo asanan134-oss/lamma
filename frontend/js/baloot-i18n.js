@@ -3,6 +3,10 @@ import { addStrings } from './i18n.js';
 
 addStrings({
   ar: {
+    'bl.botTakes': '{name} طلع، و{bot} يكمل بداله 🤖',
+    'bl.idleWarn': 'ما أحد لعب من فترة: اللعبة بتتسكر بعد 30 ثانية',
+    'bl.idleEnd': 'انتهت اللعبة لأن ما أحد لعب 3 دقايق',
+    'bl.roomEnded': 'انتهت اللعبة لأن الغرفة تسكّرت',
     'bl.chat': 'سوالف الطاولة',
     'bl.chatShow': 'المحادثة',
     'bl.chatEmpty': 'قل شي للطاولة 😄',
@@ -61,6 +65,10 @@ addStrings({
     'bl.lastTrick': 'آخر أكلة',
   },
   en: {
+    'bl.botTakes': '{name} left, {bot} takes over 🤖',
+    'bl.idleWarn': 'Nobody has played for a while: the game closes in 30 seconds',
+    'bl.idleEnd': 'Game closed because nobody played for 3 minutes',
+    'bl.roomEnded': 'Game ended because the room was closed',
     'bl.chat': 'Table talk',
     'bl.chatShow': 'Chat',
     'bl.chatEmpty': 'Say something to the table 😄',
@@ -119,6 +127,10 @@ addStrings({
     'bl.lastTrick': 'Last trick',
   },
   pt: {
+    'bl.botTakes': '{name} saiu, {bot} assume o lugar 🤖',
+    'bl.idleWarn': 'Ninguém joga há um tempo: o jogo fecha em 30 segundos',
+    'bl.idleEnd': 'Jogo encerrado porque ninguém jogou por 3 minutos',
+    'bl.roomEnded': 'O jogo terminou porque a sala foi fechada',
     'bl.chat': 'Conversa da mesa',
     'bl.chatShow': 'Chat',
     'bl.chatEmpty': 'Diga algo para a mesa 😄',

@@ -8,6 +8,7 @@ import { doubleClickButton } from './confirm.js';
 import { esc, shuffle, pickRandom } from './games-common.js';
 import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer, onReaction, sendReaction } from './room.js';
 import { sound, announce, floatEmoji, reactionBar } from './fx.js';
+import { showSnack } from './snackbar.js';
 import './mafia-i18n.js';
 
 const KEY = 'mf:state';
@@ -87,6 +88,14 @@ const actionsOf = kind => {
 
 // المحقق يأخذ نتيجته فورًا وهو صاحي
 function onRoomUpdate() {
+  // الغرفة تسكّرت واللعبة شغّالة من الجوالات: تنتهي اللعبة ونرجع للرئيسية
+  if (!room.code && roomMode() && s.phase !== 'setup') {
+    s = fresh(s); persist();
+    showSnack(t('mf.roomEnded'));
+    if (document.body.dataset.view === 'mafia') document.getElementById('backBtn')?.click();
+    render();
+    return;
+  }
   if (document.body.dataset.view !== 'mafia' && s.phase === 'setup') return;
   if (roomMode() && s.phase === 'night') {
     const det = s.players.find(p => p.role === 'detective' && p.alive);
@@ -506,6 +515,7 @@ export const registerMafiaPlayer = () => {
 
 export function initMafia() {
   registerMafiaPlayer();
+  if (!room.code && roomMode() && s.phase !== 'setup') { s = fresh(s); persist(); }   // الغرفة القديمة راحت
   onRoom(onRoomUpdate);
   // لما يدخل المضيف شاشة مافيا: نرسل الحالة للجوالات
   new MutationObserver(() => {
