@@ -1,0 +1,147 @@
+{
+  "category": "riddles",
+  "name": "ألغاز",
+  "type": "question",
+  "questions": [
+    {
+      "id": "riddles-100-01",
+      "category": "riddles",
+      "points": 100,
+      "question": "شيء كلما أخذت منه كبر، فما هو؟",
+      "answer": "الحفرة"
+    },
+    {
+      "id": "riddles-100-02",
+      "category": "riddles",
+      "points": 100,
+      "question": "له أسنان ولا يعض، فما هو؟",
+      "answer": "المشط"
+    },
+    {
+      "id": "riddles-100-03",
+      "category": "riddles",
+      "points": 100,
+      "question": "شيء يكتب ولا يقرأ، فما هو؟",
+      "answer": "القلم"
+    },
+    {
+      "id": "riddles-100-04",
+      "category": "riddles",
+      "points": 100,
+      "question": "شيء كلما زاد نقص، فما هو؟",
+      "answer": "العمر"
+    },
+    {
+      "id": "riddles-100-05",
+      "category": "riddles",
+      "points": 100,
+      "question": "ما الشيء الذي له رقبة وليس له رأس؟",
+      "answer": "الزجاجة"
+    },
+    {
+      "id": "riddles-200-01",
+      "category": "riddles",
+      "points": 200,
+      "question": "أب وابنه مجموع عمريهما 36 سنة، والأب أكبر من ابنه بـ 30 سنة. كم عمر الابن؟",
+      "answer": "3 سنوات"
+    },
+    {
+      "id": "riddles-200-02",
+      "category": "riddles",
+      "points": 200,
+      "question": "يمشي بلا رجلين ويبكي بلا عينين، فما هو؟",
+      "answer": "السحاب"
+    },
+    {
+      "id": "riddles-200-03",
+      "category": "riddles",
+      "points": 200,
+      "question": "ما الشيء الذي تراه في الليل ثلاث مرات وفي النهار مرة؟",
+      "answer": "حرف اللام"
+    },
+    {
+      "id": "riddles-200-04",
+      "category": "riddles",
+      "points": 200,
+      "question": "ما الشيء الذي يتكلم جميع اللغات؟",
+      "answer": "الصدى"
+    },
+    {
+      "id": "riddles-200-05",
+      "category": "riddles",
+      "points": 200,
+      "question": "ما العدد التالي: 5، 10، 15، 20، ...؟",
+      "answer": "25"
+    },
+    {
+      "id": "riddles-300-01",
+      "category": "riddles",
+      "points": 300,
+      "question": "ما العدد التالي: 2، 6، 12، 20، 30، ...؟",
+      "answer": "42"
+    },
+    {
+      "id": "riddles-300-02",
+      "category": "riddles",
+      "points": 300,
+      "question": "ما الشيء الذي له عين واحدة ولا يرى؟",
+      "answer": "الإبرة"
+    },
+    {
+      "id": "riddles-300-03",
+      "category": "riddles",
+      "points": 300,
+      "question": "ما الشيء الذي ينام ولا يقوم؟",
+      "answer": "السرير (أو الطريق)"
+    },
+    {
+      "id": "riddles-300-04",
+      "category": "riddles",
+      "points": 300,
+      "question": "ما العدد التالي: 1، 4، 9، 16، ...؟",
+      "answer": "25"
+    },
+    {
+      "id": "riddles-400-01",
+      "category": "riddles",
+      "points": 400,
+      "question": "إذا كانت 5 آلات تصنع 5 قطع في 5 دقائق، فكم دقيقة تحتاج 100 آلة لصنع 100 قطعة؟",
+      "answer": "5 دقائق"
+    },
+    {
+      "id": "riddles-400-02",
+      "category": "riddles",
+      "points": 400,
+      "question": "ما العدد التالي: 1، 1، 2، 3، 5، 8، ...؟",
+      "answer": "13"
+    },
+    {
+      "id": "riddles-400-03",
+      "category": "riddles",
+      "points": 400,
+      "question": "ما الشيء الذي يرفع أثقالًا ولا يقدر يرفع مسمارًا؟",
+      "answer": "البحر"
+    },
+    {
+      "id": "riddles-500-01",
+      "category": "riddles",
+      "points": 500,
+      "question": "مضرب وكرة سعرهما معًا 110 ريالات، والمضرب أغلى من الكرة بـ 100 ريال. كم سعر الكرة؟",
+      "answer": "5 ريالات"
+    },
+    {
+      "id": "riddles-500-02",
+      "category": "riddles",
+      "points": 500,
+      "question": "زنبقة في بركة تتضاعف مساحتها كل يوم، وتغطي البركة كاملة في اليوم 48. في أي يوم غطت نصف البركة؟",
+      "answer": "اليوم 47"
+    },
+    {
+      "id": "riddles-500-03",
+      "category": "riddles",
+      "points": 500,
+      "question": "غرفة فيها 4 زوايا، في كل زاوية قطة، وأمام كل قطة 3 قطط. كم قطة في الغرفة؟",
+      "answer": "4 قطط"
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "category": "animals",
+  "name": "حيوانات",
+  "type": "question",
+  "questions": [
+    {
+      "id": "animals-100-01",
+      "category": "animals",
+      "points": 100,
+      "question": "ما أسرع حيوان بري؟",
+      "answer": "الفهد",
+      "i18n": {
+        "en": {
+          "question": "What is the fastest land animal?",
+          "answer": "Cheetah"
+        },
+        "pt": {
+          "question": "Qual é o animal terrestre mais rápido?",
+          "answer": "Guepardo"
+        }
+      }
+    },
+    {
+      "id": "animals-100-02",
+      "category": "animals",
+      "points": 100,
+      "question": "ما أكبر حيوان على وجه الأرض؟",
+      "answer": "الحوت الأزرق",
+      "i18n": {
+        "en": {
+          "question": "What is the largest animal on Earth?",
+          "answer": "Blue whale"
+        },
+        "pt": {
+          "question": "Qual é o maior animal da Terra?",
+          "answer": "Baleia-azul"
+        }
+      }
+    },
+    {
+      "id": "animals-100-03",
+      "category": "animals",
+      "points": 100,
+      "question": "ما الحيوان الملقب بـ«سفينة الصحراء»؟",
+      "answer": "الجمل"
+    },
+    {
+      "id": "animals-100-04",
+      "category": "animals",
+      "points": 100,
+      "question": "ما الحيوان الملقب بـ«ملك الغابة»؟",
+      "answer": "الأسد"
+    },
+    {
+      "id": "animals-100-05",
+      "category": "animals",
+      "points": 100,
+      "question": "ما الحيوان الذي يحمل بيته على ظهره؟",
+      "answer": "السلحفاة (أو الحلزون)"
+    },
+    {
+      "id": "animals-200-01",
+      "category": "animals",
+      "points": 200,
+      "question": "كم عدد أرجل العنكبوت؟",
+      "answer": "8 أرجل",
+      "i18n": {
+        "en": {
+          "question": "How many legs does a spider have?",
+          "answer": "8 legs"
+        },
+        "pt": {
+          "question": "Quantas pernas tem uma aranha?",
+          "answer": "8 pernas"
+        }
+      }
+    },
+    {
+      "id": "animals-200-02",
+      "category": "animals",
+      "points": 200,
+      "question": "ما اسم صغير الحصان؟",
+      "answer": "المهر",
+      "i18n": {
+        "en": {
+          "question": "What is a baby horse called?",
+          "answer": "Foal"
+        },
+        "pt": {
+          "question": "Como se chama o filhote do cavalo?",
+          "answer": "Potro"
+        }
+      }
+    },
+    {
+      "id": "animals-200-03",
+      "category": "animals",
+      "points": 200,
+      "question": "ما أطول حيوان في العالم؟",
+      "answer": "الزرافة"
+    },
+    {
+      "id": "animals-200-04",
+      "category": "animals",
+      "points": 200,
+      "question": "ماذا يسمى صغير القطة؟",
+      "answer": "هريرة"
+    },
+    {
+      "id": "animals-200-05",
+      "category": "animals",
+      "points": 200,
+      "question": "كم عدد أرجل الحشرة؟",
+      "answer": "6 أرجل"
+    },
+    {
+      "id": "animals-300-01",
+      "category": "animals",
+      "points": 300,
+      "question": "ما الحيوان البحري الذي له ثلاثة قلوب؟",
+      "answer": "الأخطبوط",
+      "i18n": {
+        "en": {
+          "question": "Which sea animal has three hearts?",
+          "answer": "Octopus"
+        },
+        "pt": {
+          "question": "Qual animal marinho tem três corações?",
+          "answer": "Polvo"
+        }
+      }
+    },
+    {
+      "id": "animals-300-02",
+      "category": "animals",
+      "points": 300,
+      "question": "ما أكبر طائر في العالم؟",
+      "answer": "النعامة",
+      "i18n": {
+        "en": {
+          "question": "What is the largest bird in the world?",
+          "answer": "Ostrich"
+        },
+        "pt": {
+          "question": "Qual é a maior ave do mundo?",
+          "answer": "Avestruz"
+        }
+      }
+    },
+    {
+      "id": "animals-300-03",
+      "category": "animals",
+      "points": 300,
+      "question": "ما الحيوان الذي يغيّر لونه حسب المكان؟",
+      "answer": "الحرباء"
+    },
+    {
+      "id": "animals-300-04",
+      "category": "animals",
+      "points": 300,
+      "question": "ما أكبر قط في العالم؟",
+      "answer": "النمر (الببر)"
+    },
+    {
+      "id": "animals-400-01",
+      "category": "animals",
+      "points": 400,
+      "question": "ما الحيوان الثديي الوحيد القادر على الطيران الحقيقي؟",
+      "answer": "الخفاش",
+      "i18n": {
+        "en": {
+          "question": "What is the only mammal capable of true flight?",
+          "answer": "Bat"
+        },
+        "pt": {
+          "question": "Qual é o único mamífero capaz de voar de verdade?",
+          "answer": "Morcego"
+        }
+      }
+    },
+    {
+      "id": "animals-400-02",
+      "category": "animals",
+      "points": 400,
+      "question": "كم عدد حجرات معدة البقرة؟",
+      "answer": "4 حجرات",
+      "i18n": {
+        "en": {
+          "question": "How many compartments does a cow's stomach have?",
+          "answer": "4 compartments"
+        },
+        "pt": {
+          "question": "Quantos compartimentos tem o estômago da vaca?",
+          "answer": "4 compartimentos"
+        }
+      }
+    },
+    {
+      "id": "animals-400-03",
+      "category": "animals",
+      "points": 400,
+      "question": "ما الحيوان الذي ينام وهو واقف غالبًا؟",
+      "answer": "الحصان"
+    },
+    {
+      "id": "animals-500-01",
+      "category": "animals",
+      "points": 500,
+      "question": "ما الحيوان الثديي الأسترالي الذي يضع البيض وله منقار يشبه منقار البط؟",
+      "answer": "خلد الماء (البلاتيبوس)",
+      "i18n": {
+        "en": {
+          "question": "Which Australian mammal lays eggs and has a duck-like bill?",
+          "answer": "Platypus"
+        },
+        "pt": {
+          "question": "Qual mamífero australiano bota ovos e tem bico de pato?",
+          "answer": "Ornitorrinco"
+        }
+      }
+    },
+    {
+      "id": "animals-500-02",
+      "category": "animals",
+      "points": 500,
+      "question": "كم تستمر فترة حمل أنثى الفيل تقريبًا؟",
+      "answer": "نحو 22 شهرًا",
+      "i18n": {
+        "en": {
+          "question": "About how long is an elephant's pregnancy?",
+          "answer": "About 22 months"
+        },
+        "pt": {
+          "question": "Quanto tempo dura, aproximadamente, a gestação de uma elefanta?",
+          "answer": "Cerca de 22 meses"
+        }
+      }
+    },
+    {
+      "id": "animals-500-03",
+      "category": "animals",
+      "points": 500,
+      "question": "ما اسم الحيوان الذي ينام معظم اليوم ويتعلّق بالأشجار في أمريكا الجنوبية؟",
+      "answer": "الكسلان"
+    }
+  ]
+}

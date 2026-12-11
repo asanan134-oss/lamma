@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="gold" data-mode="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لمّة</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E🎲%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400..600,0..1,0&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/lang.css">
+  <link rel="stylesheet" href="css/games.css">
+  <link rel="stylesheet" href="css/room.css">
+  <script>
+    // اتجاه الصفحة قبل الرسم عشان ما ترمش لما اللغة غير العربي
+    try { var l = JSON.parse(localStorage.getItem('lamma:lang')); if (l === 'en' || l === 'pt') { document.documentElement.lang = l; document.documentElement.dir = 'ltr'; } } catch (e) {}
+    // اللون والوضع قبل الرسم عشان ما ترمش الصفحة
+    try {
+      var th = JSON.parse(localStorage.getItem('lamma:theme')), md = JSON.parse(localStorage.getItem('lamma:mode'));
+      if (th === 'light') { th = 'gold'; md = md || 'light'; }
+      if (th) document.documentElement.dataset.theme = th;
+      if (md) document.documentElement.dataset.mode = md;
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <button id="backBtn" class="btn text back-btn hidden"><span class="ms flip" aria-hidden="true">arrow_back</span><span data-i18n="nav.back">كل الألعاب</span></button>
+    <h1 class="logo"><span class="logo-mark ms fill" aria-hidden="true">diversity_3</span><span data-i18n="app.title">لمّة</span></h1>
+    <span class="topbar-spacer"></span>
+    <button type="button" id="roomBtn" class="icon-btn room-btn hidden"><span class="ms" aria-hidden="true">qr_code_2</span><span class="room-badge hidden"></span></button>
+    <div class="menu-wrap" id="themeMenuWrap">
+      <button type="button" id="themeBtn" class="icon-btn" aria-haspopup="true" aria-expanded="false" data-i18n-aria="nav.themes"><span class="ms" aria-hidden="true">palette</span></button>
+      <div class="menu hidden" id="themeMenu" role="menu">
+        <div class="menu-label" data-i18n="theme.colors">الألوان</div>
+        <div class="themes" id="themes"></div>
+        <div class="menu-divider"></div>
+        <button type="button" id="modeBtn" class="menu-item"><span class="ms" aria-hidden="true">dark_mode</span><span class="mode-label"></span></button>
+      </div>
+    </div>
+    <div class="lang-switch" id="langSwitch">
+      <button type="button" class="lang-btn" aria-haspopup="true" aria-expanded="false"><span class="ms" aria-hidden="true">translate</span> <span class="lang-code">ع</span></button>
+      <div class="lang-menu hidden" role="menu"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="view">
+      <form id="homeJoin" class="join-strip hidden">
+        <span class="ms" aria-hidden="true">login</span>
+        <span data-i18n="room.homeJoin">عندك كود غرفة؟</span>
+        <input name="code" maxlength="4" autocomplete="off" autocapitalize="characters" dir="ltr" placeholder="ABCD" aria-label="code">
+        <button class="btn tonal small" type="submit" data-i18n="room.homeJoinBtn">انضم</button>
+      </form>
+      <div class="cards">
+        <article class="game-card">
+          <div class="card-art sj-art" aria-hidden="true"><span class="ms fill">quiz</span><b>100</b><b>200</b><b>300</b><b>400</b><b>500</b></div>
+          <h2 data-i18n="sj.title">سين جيم</h2>
+          <p data-i18n="sj.desc">لوحة 25 سؤالًا من خمس فقرات تختارونها، والنقاط من 100 إلى 500.</p>
+          <button class="btn filled" data-open="sinjeem"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+        <article class="game-card">
+          <div class="card-art hr-art" aria-hidden="true"><i>ح</i><i class="r">ر</i><i>و</i><i class="g">ف</i><i>م</i></div>
+          <h2 class="huroof-title"><span data-i18n="hr.title">حروف مع</span> <input class="huroof-name" maxlength="20" placeholder="الاسم" data-i18n-placeholder="hr.namePlaceholder"></h2>
+          <p data-i18n="hr.desc">لوحة حروف سداسية، وأول فريق يربط جهتيه يفوز.</p>
+          <p class="hint hidden" data-i18n="hr.arabicNote" data-i18n-optional></p>
+          <button class="btn filled" data-open="huroof"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+
+        <article class="game-card">
+          <div class="card-art mz-art" aria-hidden="true"><span class="ms fill">gavel</span><b>500</b><b>1000</b></div>
+          <h2 data-i18n="mz.title">مزاد الأسئلة</h2>
+          <p data-i18n="mz.desc"></p>
+          <button class="btn filled" data-open="mazad"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+        <article class="game-card">
+          <div class="card-art sl-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span class="ms fill">flag</span></div>
+          <h2 data-i18n="sl.title">سلّم الصعود</h2>
+          <p data-i18n="sl.desc"></p>
+          <button class="btn filled" data-open="sullam"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+        <article class="game-card">
+          <div class="card-art kh-art" aria-hidden="true"><div class="kh-art-word"><b>?</b><b>?</b><b>?</b><b>?</b></div><div class="kh-art-hints"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div></div>
+          <h2 data-i18n="kh.title">خمّن الكلمة</h2>
+          <p data-i18n="kh.desc"></p>
+          <button class="btn filled" data-open="khamin"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+        <article class="game-card">
+          <div class="card-art xo-art" aria-hidden="true"><div class="xo-mini"><span class="ms x">close</span><span></span><span class="ms o">circle</span><span></span><span class="ms x">close</span><span class="ms o">circle</span><span></span><span></span><span class="ms x">close</span></div></div>
+          <h2 data-i18n="xo.title">إكس أو بالأسئلة</h2>
+          <p data-i18n="xo.desc"></p>
+          <button class="btn filled" data-open="xo"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+        <article class="game-card">
+          <div class="card-art mf-art" aria-hidden="true"><span class="ms fill">masks</span><i class="ms fill">bedtime</i><i class="ms fill">medical_services</i><i class="ms fill">search</i></div>
+          <h2 data-i18n="mf.title">مافيا</h2>
+          <p data-i18n="mf.desc"></p>
+          <button class="btn filled" data-open="mafia"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+      </div>
+    </section>
+
+    <!-- سين جيم -->
+    <section id="sinjeem" class="view hidden">
+      <div id="sjSetup" class="panel">
+        <h2><span class="ms" aria-hidden="true">tune</span><span data-i18n="sj.setupTitle">سين جيم: التجهيز</span></h2>
+        <div class="team-names">
+          <label class="field"><input id="sjName0" maxlength="20" placeholder=" "><span data-i18n="sj.team0">الفريق الأول</span></label>
+          <label class="field"><input id="sjName1" maxlength="20" placeholder=" "><span data-i18n="sj.team1">الفريق الثاني</span></label>
+        </div>
+        <p class="hint pick-hint"><span data-i18n="sj.pickHint">اختاروا خمس فقرات بالضبط:</span> <span class="count-badge"><b id="sjPickCount">0</b> / 5</span></p>
+        <div id="sjCats" class="cat-grid"></div>
+        <button id="sjStart" class="btn filled big" disabled><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="sj.start">ابدأ اللعب</span></button>
+      </div>
+
+      <div id="sjGame" class="hidden">
+        <div class="scoreboard">
+          <div class="team-score" data-team="0"></div>
+          <div class="round-info">
+            <div id="sjCounter" class="counter"></div>
+            <button id="sjUndo" class="btn tonal small"><span class="ms" aria-hidden="true">undo</span><span data-i18n="game.undo">تراجع</span></button>
+          </div>
+          <div class="team-score" data-team="1"></div>
+        </div>
+        <div id="sjPenalty" class="penalty-bar hidden"></div>
+        <div id="sjBoard" class="sj-board"></div>
+        <div class="actions">
+          <button id="sjChangeCats" class="btn outlined"><span class="ms" aria-hidden="true">category</span><span data-i18n="sj.changeCats">تغيير الفقرات</span></button>
+          <button id="sjNewGame" class="btn outlined danger"><span class="ms" aria-hidden="true">restart_alt</span><span class="lbl" data-i18n="game.new">لعبة جديدة</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- حروف مع -->
+    <section id="huroof" class="view hidden">
+      <div class="hr-layout">
+        <aside class="hr-panel">
+          <h2 class="huroof-title"><span data-i18n="hr.title">حروف مع</span> <input class="huroof-name" maxlength="20" placeholder="الاسم" data-i18n-placeholder="hr.namePlaceholder"></h2>
+          <div id="hrRound" class="hr-round"></div>
+          <div class="hr-teams">
+            <div class="hr-team" data-team="0">
+              <div class="hr-badge"><span id="hrWins0">0</span></div>
+              <div class="hr-team-info"><span class="mark ms fill" aria-hidden="true">circle</span><input id="hrName0" maxlength="20"></div>
+              <small data-i18n="hr.connectsTB">يربط الأعلى بالأسفل</small>
+            </div>
+            <div class="hr-team" data-team="1">
+              <div class="hr-badge"><span id="hrWins1">0</span></div>
+              <div class="hr-team-info"><span class="mark ms fill" aria-hidden="true">square</span><input id="hrName1" maxlength="20"></div>
+              <small data-i18n="hr.connectsLR">يربط اليمين باليسار</small>
+            </div>
+          </div>
+          <div id="hrTurn" class="turn"></div>
+          <div class="actions">
+            <button id="hrUndo" class="btn tonal"><span class="ms" aria-hidden="true">undo</span><span data-i18n="game.undo">تراجع</span></button>
+            <button id="hrNewGame" class="btn filled"><span class="ms" aria-hidden="true">refresh</span><span class="lbl" data-i18n="hr.nextRound">جولة جديدة</span></button>
+            <button id="hrResetScore" class="btn text danger small"><span class="ms" aria-hidden="true">restart_alt</span><span class="lbl" data-i18n="hr.resetScore">تصفير النتيجة</span></button>
+          </div>
+        </aside>
+        <div class="hr-main">
+          <div class="hr-board-wrap"><svg id="hrBoard" class="hr-board"></svg></div>
+          <div id="hrWin" class="win-banner hidden"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- مزاد الأسئلة -->
+    <section id="mazad" class="view hidden">
+      <div id="mzSetup" class="panel">
+        <h2><span class="ms" aria-hidden="true">gavel</span><span data-i18n="mz.setupTitle"></span></h2>
+        <div class="team-names">
+          <label class="field"><input id="mzName0" maxlength="20" placeholder=" "><span data-i18n="sj.team0">الفريق الأول</span></label>
+          <label class="field"><input id="mzName1" maxlength="20" placeholder=" "><span data-i18n="sj.team1">الفريق الثاني</span></label>
+        </div>
+        <div class="g-options">
+          <label class="field"><select id="mzStartPts"><option value="500">500</option><option value="1000">1000</option><option value="1500">1500</option><option value="2000">2000</option></select><span data-i18n="mz.startPts"></span></label>
+          <label class="field"><select id="mzRounds"><option value="5">5</option><option value="8">8</option><option value="10">10</option><option value="12">12</option><option value="15">15</option></select><span data-i18n="mz.rounds"></span></label>
+        </div>
+        <p class="hint pick-hint"><span data-i18n="g.pickCats">الفقرات المستخدمة:</span> <span class="count-badge"><b id="mzPickCount">0</b></span></p>
+        <div id="mzCats" class="cat-grid"></div>
+        <button id="mzStart" class="btn filled big g-start"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="sj.start">ابدأ اللعب</span></button>
+      </div>
+      <div id="mzGame" class="hidden">
+        <div class="scoreboard">
+          <div class="team-score" data-team="0"></div>
+          <div class="round-info">
+            <div id="mzCounter" class="counter"></div>
+            <button id="mzUndo" class="btn tonal small"><span class="ms" aria-hidden="true">undo</span><span data-i18n="game.undo">تراجع</span></button>
+          </div>
+          <div class="team-score" data-team="1"></div>
+        </div>
+        <div id="mzStage" class="g-stage"></div>
+        <div class="actions">
+          <button id="mzSetupBtn" class="btn outlined"><span class="ms" aria-hidden="true">tune</span><span data-i18n="g.settings">الإعدادات</span></button>
+          <button id="mzNewGame" class="btn outlined danger"><span class="ms" aria-hidden="true">restart_alt</span><span class="lbl" data-i18n="game.new">لعبة جديدة</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- سلّم الصعود -->
+    <section id="sullam" class="view hidden">
+      <div id="slSetup" class="panel">
+        <h2><span class="ms" aria-hidden="true">stairs</span><span data-i18n="sl.setupTitle"></span></h2>
+        <div class="team-names">
+          <label class="field"><input id="slName0" maxlength="20" placeholder=" "><span data-i18n="sj.team0">الفريق الأول</span></label>
+          <label class="field"><input id="slName1" maxlength="20" placeholder=" "><span data-i18n="sj.team1">الفريق الثاني</span></label>
+        </div>
+        <div class="g-options">
+          <label class="field"><select id="slRule"><option value="one" data-i18n="sl.ruleOne">ينزل درجة وحدة</option><option value="safe" data-i18n="sl.ruleSafe">يرجع لآخر نقطة أمان</option></select><span data-i18n="sl.rule"></span></label>
+        </div>
+        <p class="hint g-note" data-i18n="sl.safeNote"></p>
+        <p class="hint pick-hint"><span data-i18n="g.pickCats">الفقرات المستخدمة:</span> <span class="count-badge"><b id="slPickCount">0</b></span></p>
+        <div id="slCats" class="cat-grid"></div>
+        <button id="slStart" class="btn filled big g-start"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="sj.start">ابدأ اللعب</span></button>
+      </div>
+      <div id="slGame" class="hidden">
+        <div class="scoreboard">
+          <div class="team-score" data-team="0"></div>
+          <div class="round-info">
+            <div id="slCounter" class="counter"></div>
+            <button id="slUndo" class="btn tonal small"><span class="ms" aria-hidden="true">undo</span><span data-i18n="game.undo">تراجع</span></button>
+          </div>
+          <div class="team-score" data-team="1"></div>
+        </div>
+        <div id="slLadders" class="sl-ladders"></div>
+        <div id="slPick" class="sl-pick"></div>
+        <div class="actions">
+          <button id="slSetupBtn" class="btn outlined"><span class="ms" aria-hidden="true">tune</span><span data-i18n="g.settings">الإعدادات</span></button>
+          <button id="slNewGame" class="btn outlined danger"><span class="ms" aria-hidden="true">restart_alt</span><span class="lbl" data-i18n="game.new">لعبة جديدة</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- خمّن الكلمة -->
+    <section id="khamin" class="view hidden">
+      <div id="khSetup" class="panel">
+        <h2><span class="ms" aria-hidden="true">psychology_alt</span><span data-i18n="kh.setupTitle"></span></h2>
+        <div class="team-names">
+          <label class="field"><input id="khName0" maxlength="20" placeholder=" "><span data-i18n="sj.team0">الفريق الأول</span></label>
+          <label class="field"><input id="khName1" maxlength="20" placeholder=" "><span data-i18n="sj.team1">الفريق الثاني</span></label>
+        </div>
+        <div class="g-options">
+          <label class="field"><select id="khTotal"><option value="5">5</option><option value="8">8</option><option value="10">10</option><option value="12">12</option><option value="15">15</option><option value="20">20</option></select><span data-i18n="kh.words"></span></label>
+        </div>
+        <button id="khStart" class="btn filled big g-start"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="sj.start">ابدأ اللعب</span></button>
+      </div>
+      <div id="khGame" class="hidden">
+        <div class="scoreboard">
+          <div class="team-score" data-team="0"></div>
+          <div class="round-info">
+            <div id="khCounter" class="counter"></div>
+            <button id="khUndo" class="btn tonal small"><span class="ms" aria-hidden="true">undo</span><span data-i18n="game.undo">تراجع</span></button>
+          </div>
+          <div class="team-score" data-team="1"></div>
+        </div>
+        <div id="khStage" class="g-stage"></div>
+        <div class="actions">
+          <button id="khSetupBtn" class="btn outlined"><span class="ms" aria-hidden="true">tune</span><span data-i18n="g.settings">الإعدادات</span></button>
+          <button id="khNewGame" class="btn outlined danger"><span class="ms" aria-hidden="true">restart_alt</span><span class="lbl" data-i18n="game.new">لعبة جديدة</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- إكس أو بالأسئلة -->
+    <section id="xo" class="view hidden">
+      <div id="xoSetup" class="panel">
+        <h2><span class="ms" aria-hidden="true">grid_3x3</span><span data-i18n="xo.setupTitle"></span></h2>
+        <div class="team-names">
+          <label class="field"><input id="xoName0" maxlength="20" placeholder=" "><span data-i18n="sj.team0">الفريق الأول</span></label>
+          <label class="field"><input id="xoName1" maxlength="20" placeholder=" "><span data-i18n="sj.team1">الفريق الثاني</span></label>
+        </div>
+        <div class="g-options">
+          <label class="field"><select id="xoSize"><option value="3">3 × 3</option><option value="4">4 × 4</option></select><span data-i18n="xo.size"></span></label>
+        </div>
+        <p class="hint pick-hint"><span data-i18n="g.pickCats">الفقرات المستخدمة:</span> <span class="count-badge"><b id="xoPickCount">0</b></span></p>
+        <div id="xoCats" class="cat-grid"></div>
+        <button id="xoStart" class="btn filled big g-start"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="sj.start">ابدأ اللعب</span></button>
+      </div>
+      <div id="xoGame" class="hidden">
+        <div class="scoreboard">
+          <div class="team-score" data-team="0"></div>
+          <div class="round-info">
+            <div id="xoCounter" class="counter"></div>
+            <button id="xoUndo" class="btn tonal small"><span class="ms" aria-hidden="true">undo</span><span data-i18n="game.undo">تراجع</span></button>
+          </div>
+          <div class="team-score" data-team="1"></div>
+        </div>
+        <div class="xo-top"><div id="xoTurn" class="xo-turn"></div></div>
+        <div id="xoBoard" class="xo-board"></div>
+        <div class="actions">
+          <button id="xoNext" class="btn filled hidden"><span class="ms" aria-hidden="true">refresh</span><span data-i18n="hr.nextRound">جولة جديدة</span></button>
+          <button id="xoSetupBtn" class="btn outlined"><span class="ms" aria-hidden="true">tune</span><span data-i18n="g.settings">الإعدادات</span></button>
+          <button id="xoReset" class="btn outlined danger"><span class="ms" aria-hidden="true">restart_alt</span><span class="lbl" data-i18n="xo.resetWins">تصفير النتيجة</span></button>
+        </div>
+      </div>
+    </section>
+    <!-- مافيا -->
+    <section id="mafia" class="view hidden">
+      <div id="mfBox"></div>
+    </section>
+
+    <!-- شاشة اللاعب في الجوال (غرفة اللعب) -->
+    <section id="player" class="view hidden">
+      <div id="playerBox"></div>
+    </section>
+  </main>
+
+  <!-- نافذة السؤال -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div id="mTag" class="m-tag"></div>
+      <div id="mText" class="m-text" dir="auto"></div>
+      <div id="mNote" class="m-note hint hidden"></div>
+      <div id="mTimer" class="m-timer hidden"></div>
+      <div id="mAnswer" class="m-answer hidden" dir="auto"></div>
+      <button id="mReveal" class="btn tonal"><span class="ms" aria-hidden="true">visibility</span><span class="lbl">إظهار الإجابة</span></button>
+      <div id="mTeams" class="m-teams"></div>
+      <button id="mBack" class="btn text"><span class="ms" aria-hidden="true">close</span><span data-i18n="modal.back">رجوع بدون استهلاك السؤال (Esc)</span></button>
+    </div>
+  </div>
+
+  <div id="snackbar" class="snackbar" role="status" aria-live="polite"><span class="snack-text"></span><button class="snack-action btn text"></button></div>
+
+  <div id="loadError" class="load-error hidden" data-i18n-html="error.server">
+    ما قدرنا نوصل للسيرفر (backend). شغّلوا <b>start.bat</b> وافتحوا <b>http://localhost:8080</b> بدل فتح الملف مباشرة.
+  </div>
+
+  <script src="js/vendor/qrcode.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

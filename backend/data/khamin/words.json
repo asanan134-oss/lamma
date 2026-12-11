@@ -1,0 +1,3406 @@
+{
+  "version": 2,
+  "note": "كل كلمة لها 5 تلميحات مرتبة من الأصعب للأسهل، و level = easy | medium | hard. الـ id ثابت ولا يتغير.",
+  "words": [
+    {
+      "id": "kh-001",
+      "level": "easy",
+      "word": "القمر",
+      "hints": [
+        "يتغير شكله خلال الشهر",
+        "يرتبط بالمد والجزر",
+        "مشى عليه الإنسان سنة 1969",
+        "نشوفه بالليل غالبًا",
+        "أول ما يطلع يكون هلال"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Moon",
+          "hints": [
+            "Its shape changes throughout the month",
+            "It is linked to the tides",
+            "People walked on it in 1969",
+            "We mostly see it at night",
+            "It starts the month as a crescent"
+          ]
+        },
+        "pt": {
+          "word": "Lua",
+          "hints": [
+            "Sua forma muda ao longo do mês",
+            "Está ligado às marés",
+            "O ser humano andou nele em 1969",
+            "Nós o vemos principalmente à noite",
+            "Começa o mês como crescente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-002",
+      "level": "easy",
+      "word": "الجمل",
+      "hints": [
+        "له رموش طويلة تحميه من الغبار",
+        "يقدر يعيش أيامًا بدون ماء",
+        "تُقام له مسابقات جمال وسباقات",
+        "له سنام أو سنامين",
+        "يلقبونه سفينة الصحراء"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Camel",
+          "hints": [
+            "It has long eyelashes that protect it from dust",
+            "It can survive for days without water",
+            "There are beauty contests and races for it",
+            "It has one or two humps",
+            "It is called the ship of the desert"
+          ]
+        },
+        "pt": {
+          "word": "Camelo",
+          "hints": [
+            "Tem cílios longos que o protegem da poeira",
+            "Pode viver dias sem água",
+            "Há concursos de beleza e corridas para ele",
+            "Tem uma ou duas corcovas",
+            "É chamado de navio do deserto"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-003",
+      "level": "medium",
+      "word": "القهوة",
+      "hints": [
+        "أصلها حبوب تُحمَّص",
+        "يقال إن راعي غنم في الحبشة اكتشفها",
+        "فيها مادة تخليك صاحي",
+        "تُقدَّم مع التمر في الضيافة",
+        "تنشرب بالفنجال ومن أنواعها الإسبريسو"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Coffee",
+          "hints": [
+            "It comes from roasted beans",
+            "Legend says an Ethiopian goat herder discovered it",
+            "It contains a substance that keeps you awake",
+            "It is served with dates to guests",
+            "Drunk from a small cup; espresso is one kind"
+          ]
+        },
+        "pt": {
+          "word": "Café",
+          "hints": [
+            "Vem de grãos torrados",
+            "Diz a lenda que um pastor etíope a descobriu",
+            "Contém uma substância que te mantém acordado",
+            "É servida com tâmaras às visitas",
+            "Bebida em xícara; o espresso é um tipo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-004",
+      "level": "easy",
+      "word": "كرة القدم",
+      "hints": [
+        "فيها 22 لاعبًا في الملعب",
+        "مدة المباراة 90 دقيقة",
+        "فيها بطاقات صفراء وحمراء",
+        "كأس العالم أشهر بطولاتها",
+        "تنلعب بالقدم والهدف تدخل المرمى"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Football",
+          "hints": [
+            "There are 22 players on the field",
+            "A match lasts 90 minutes",
+            "It has yellow and red cards",
+            "The World Cup is its most famous tournament",
+            "Played with the feet; the aim is to score goals"
+          ]
+        },
+        "pt": {
+          "word": "Futebol",
+          "hints": [
+            "Há 22 jogadores em campo",
+            "Uma partida dura 90 minutos",
+            "Tem cartões amarelos e vermelhos",
+            "A Copa do Mundo é seu torneio mais famoso",
+            "Jogado com os pés; o objetivo é fazer gols"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-005",
+      "level": "medium",
+      "word": "النخلة",
+      "hints": [
+        "جذعها طويل وما فيه أغصان",
+        "تعيش في الحر وتتحمل الجفاف",
+        "موجودة في شعار السعودية",
+        "من سعفها يسوون السلال",
+        "ثمرتها التمر"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Palm tree",
+          "hints": [
+            "Its tall trunk has no branches",
+            "It lives in heat and tolerates drought",
+            "It appears on Saudi Arabia's emblem",
+            "Its fronds are woven into baskets",
+            "Its fruit is the date"
+          ]
+        },
+        "pt": {
+          "word": "Palmeira",
+          "hints": [
+            "Seu tronco alto não tem galhos",
+            "Vive no calor e tolera a seca",
+            "Aparece no emblema da Arábia Saudita",
+            "Com suas folhas se fazem cestos",
+            "Seu fruto é a tâmara"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-006",
+      "level": "easy",
+      "word": "الجوال",
+      "hints": [
+        "أول نموذج له طلع في السبعينات",
+        "تشحنه كل يوم تقريبًا",
+        "فيه كاميرا وشاشة لمس",
+        "تشيله بجيبك أغلب الوقت",
+        "تتصل فيه وترسل رسائل"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Mobile phone",
+          "hints": [
+            "The first prototype appeared in the 1970s",
+            "You charge it almost every day",
+            "It has a camera and a touchscreen",
+            "You carry it in your pocket most of the time",
+            "You make calls and send messages with it"
+          ]
+        },
+        "pt": {
+          "word": "Celular",
+          "hints": [
+            "O primeiro protótipo surgiu nos anos 1970",
+            "Você o carrega quase todo dia",
+            "Tem câmera e tela sensível ao toque",
+            "Você o leva no bolso quase sempre",
+            "Você faz ligações e manda mensagens com ele"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-007",
+      "level": "hard",
+      "word": "الأهرامات",
+      "hints": [
+        "بُنيت قبل أكثر من 4500 سنة",
+        "من عجائب الدنيا السبع القديمة",
+        "جنبها تمثال أبو الهول",
+        "كانت مقابر للفراعنة",
+        "موجودة في الجيزة بمصر وشكلها مثلث"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Pyramids",
+          "hints": [
+            "They were built over 4,500 years ago",
+            "One of the Seven Wonders of the Ancient World",
+            "The Sphinx stands next to them",
+            "They were tombs for pharaohs",
+            "In Giza, Egypt, with a triangular shape"
+          ]
+        },
+        "pt": {
+          "word": "Pirâmides",
+          "hints": [
+            "Foram construídas há mais de 4.500 anos",
+            "Uma das Sete Maravilhas do Mundo Antigo",
+            "A Esfinge fica ao lado delas",
+            "Eram túmulos de faraós",
+            "Ficam em Gizé, no Egito, e têm forma triangular"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-008",
+      "level": "easy",
+      "word": "المطر",
+      "hints": [
+        "الناس يستبشرون فيه",
+        "أحيانًا يجي قبله برق ورعد",
+        "بعده أحيانًا يطلع قوس قزح",
+        "تحتاج مظلة عشانه",
+        "ماء ينزل من السحاب"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Rain",
+          "hints": [
+            "People welcome it as a blessing",
+            "Thunder and lightning sometimes come first",
+            "A rainbow sometimes appears after it",
+            "You need an umbrella because of it",
+            "Water falling from the clouds"
+          ]
+        },
+        "pt": {
+          "word": "Chuva",
+          "hints": [
+            "As pessoas o recebem como bênção",
+            "Às vezes vem depois de raios e trovões",
+            "Às vezes aparece um arco-íris depois",
+            "Você precisa de guarda-chuva por causa dela",
+            "Água que cai das nuvens"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-009",
+      "level": "medium",
+      "word": "البطريق",
+      "hints": [
+        "طائر لكنه ما يطير",
+        "سبّاح ماهر جدًا",
+        "في بعض أنواعه الأب يحضن البيضة",
+        "يعيش في القطب الجنوبي",
+        "أبيض وأسود كأنه لابس بدلة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Penguin",
+          "hints": [
+            "A bird that cannot fly",
+            "An excellent swimmer",
+            "In some species the father keeps the egg warm",
+            "It lives in Antarctica",
+            "Black and white, as if wearing a tuxedo"
+          ]
+        },
+        "pt": {
+          "word": "Pinguim",
+          "hints": [
+            "Uma ave que não voa",
+            "Um nadador excelente",
+            "Em algumas espécies o pai choca o ovo",
+            "Vive na Antártida",
+            "Preto e branco, como se usasse smoking"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-010",
+      "level": "hard",
+      "word": "الشطرنج",
+      "hints": [
+        "لعبة قديمة أصلها من الهند",
+        "تنلعب على 64 مربعًا",
+        "فيها قلعة وفيل وحصان",
+        "الهدف تحاصر الملك",
+        "تنتهي غالبًا بـ «كش مات»"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Chess",
+          "hints": [
+            "An ancient game that came from India",
+            "Played on 64 squares",
+            "It has a rook, a bishop and a knight",
+            "The goal is to trap the king",
+            "It usually ends with \"checkmate\""
+          ]
+        },
+        "pt": {
+          "word": "Xadrez",
+          "hints": [
+            "Um jogo antigo originário da Índia",
+            "Jogado em 64 casas",
+            "Tem torre, bispo e cavalo",
+            "O objetivo é encurralar o rei",
+            "Geralmente termina com \"xeque-mate\""
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-011",
+      "level": "medium",
+      "word": "الطائرة",
+      "hints": [
+        "أول رحلة ناجحة لها كانت سنة 1903",
+        "فيها قمرة قيادة",
+        "تحتاج مدرج عشان تقلع",
+        "لها جناحين ومحركات",
+        "تسافر فيها من مطار لمطار"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Airplane",
+          "hints": [
+            "Its first successful flight was in 1903",
+            "It has a cockpit",
+            "It needs a runway to take off",
+            "It has two wings and engines",
+            "You travel in it from airport to airport"
+          ]
+        },
+        "pt": {
+          "word": "Avião",
+          "hints": [
+            "Seu primeiro voo bem-sucedido foi em 1903",
+            "Tem uma cabine de comando",
+            "Precisa de uma pista para decolar",
+            "Tem duas asas e motores",
+            "Você viaja nele de aeroporto a aeroporto"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-012",
+      "level": "medium",
+      "word": "العسل",
+      "hints": [
+        "ما يخرب حتى لو مرّت عليه سنين",
+        "ذُكر في القرآن أن فيه شفاء",
+        "من أشهر أنواعه السدر",
+        "حلو ولزج",
+        "يصنعه النحل"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Honey",
+          "hints": [
+            "It doesn't spoil even after years",
+            "The Quran says it holds a cure",
+            "Sidr is one of its famous kinds",
+            "Sweet and sticky",
+            "Bees make it"
+          ]
+        },
+        "pt": {
+          "word": "Mel",
+          "hints": [
+            "Não estraga mesmo depois de anos",
+            "O Alcorão diz que nele há cura",
+            "Sidr é um dos seus tipos famosos",
+            "Doce e pegajoso",
+            "As abelhas o produzem"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-013",
+      "level": "hard",
+      "word": "الساعة",
+      "hints": [
+        "بعضها يشتغل بالبطارية",
+        "فيها عقارب",
+        "بيغ بن في لندن من أشهرها",
+        "فيه نوع تلبسه على يدك",
+        "تعرف منها الوقت"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Clock",
+          "hints": [
+            "Some run on batteries",
+            "It has hands",
+            "Big Ben in London is a famous one",
+            "One kind is worn on the wrist",
+            "It tells you the time"
+          ]
+        },
+        "pt": {
+          "word": "Relógio",
+          "hints": [
+            "Alguns funcionam com pilha",
+            "Tem ponteiros",
+            "O Big Ben, em Londres, é um dos mais famosos",
+            "Um tipo é usado no pulso",
+            "Mostra as horas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-014",
+      "level": "medium",
+      "word": "الثلج",
+      "hints": [
+        "كل بلورة منه شكلها مختلف",
+        "يغطي قمم الجبال العالية",
+        "الأطفال يسوون منه رجّال",
+        "يتزلجون عليه",
+        "أبيض وبارد وينزل في الشتاء"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Snow",
+          "hints": [
+            "Every crystal of it has a different shape",
+            "It covers high mountain peaks",
+            "Kids build a man out of it",
+            "People ski on it",
+            "White and cold, it falls in winter"
+          ]
+        },
+        "pt": {
+          "word": "Neve",
+          "hints": [
+            "Cada cristal dela tem uma forma diferente",
+            "Cobre os picos das montanhas altas",
+            "As crianças fazem um boneco com ela",
+            "As pessoas esquiam nela",
+            "Branca e fria, cai no inverno"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-015",
+      "level": "hard",
+      "word": "المكتبة",
+      "hints": [
+        "مكتبة الإسكندرية القديمة من أشهرها",
+        "تحتاج بطاقة عشان تستعير منها",
+        "لازم تكون فيها هادي",
+        "فيها رفوف مرتبة حسب المواضيع",
+        "مكان مليان كتب للقراءة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Library",
+          "hints": [
+            "The ancient one in Alexandria is famous",
+            "You need a card to borrow from it",
+            "You must keep quiet in it",
+            "Its shelves are sorted by subject",
+            "A place full of books to read"
+          ]
+        },
+        "pt": {
+          "word": "Biblioteca",
+          "hints": [
+            "A antiga de Alexandria é famosa",
+            "Você precisa de um cartão para pegar emprestado",
+            "Você precisa ficar em silêncio nela",
+            "Suas prateleiras são organizadas por assunto",
+            "Um lugar cheio de livros para ler"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-016",
+      "level": "hard",
+      "word": "الصقر",
+      "hints": [
+        "من أسرع المخلوقات وقت الانقضاض",
+        "يغطّون رأسه بالبرقع",
+        "رمز وطني في عدة دول خليجية",
+        "يستخدمونه في الصيد",
+        "طائر جارح يوقف على يد صاحبه"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Falcon",
+          "hints": [
+            "One of the fastest creatures when diving",
+            "Its head is covered with a hood",
+            "A national symbol in several Gulf countries",
+            "It is used for hunting",
+            "A bird of prey that perches on its owner's hand"
+          ]
+        },
+        "pt": {
+          "word": "Falcão",
+          "hints": [
+            "Uma das criaturas mais rápidas no mergulho",
+            "Sua cabeça é coberta com um capuz",
+            "Símbolo nacional em vários países do Golfo",
+            "É usado para caçar",
+            "Ave de rapina que pousa na mão do dono"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-017",
+      "level": "easy",
+      "word": "الشمس",
+      "hints": [
+        "عمرها تقريبًا 4.6 مليار سنة",
+        "ضوءها يوصلنا بعد 8 دقائق",
+        "نجم في وسط مجموعتنا",
+        "تلبس نظارة عشانها",
+        "تشرق من الشرق وتغرب من الغرب"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Sun",
+          "hints": [
+            "It is about 4.6 billion years old",
+            "Its light reaches us in about 8 minutes",
+            "A star at the center of our system",
+            "You wear sunglasses because of it",
+            "It rises in the east and sets in the west"
+          ]
+        },
+        "pt": {
+          "word": "Sol",
+          "hints": [
+            "Tem cerca de 4,6 bilhões de anos",
+            "Sua luz chega até nós em cerca de 8 minutos",
+            "Uma estrela no centro do nosso sistema",
+            "Você usa óculos escuros por causa dele",
+            "Nasce no leste e se põe no oeste"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-018",
+      "level": "medium",
+      "word": "الدراجة",
+      "hints": [
+        "ما تحتاج وقود",
+        "فيها جنزير وبدّالات",
+        "طواف فرنسا أشهر سباقاتها",
+        "الأطفال يتعلمونها بعجلات مساعدة",
+        "مركبة لها عجلتين"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Bicycle",
+          "hints": [
+            "It needs no fuel",
+            "It has a chain and pedals",
+            "The Tour de France is its most famous race",
+            "Kids learn it with training wheels",
+            "A vehicle with two wheels"
+          ]
+        },
+        "pt": {
+          "word": "Bicicleta",
+          "hints": [
+            "Não precisa de combustível",
+            "Tem corrente e pedais",
+            "A Volta da França é sua corrida mais famosa",
+            "As crianças aprendem com rodinhas",
+            "Um veículo de duas rodas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-019",
+      "level": "hard",
+      "word": "الخيمة",
+      "hints": [
+        "كانت بيت البدو قديمًا",
+        "تحتاج أوتاد وحبال",
+        "تنصبها في الكشتات والرحلات",
+        "تقدر تفكها وتشيلها معك",
+        "تنام فيها وقت التخييم"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Tent",
+          "hints": [
+            "It was the Bedouins' home in the old days",
+            "It needs pegs and ropes",
+            "You set it up on camping trips",
+            "You can take it down and carry it",
+            "You sleep in it when camping"
+          ]
+        },
+        "pt": {
+          "word": "Barraca",
+          "hints": [
+            "Era a casa dos beduínos antigamente",
+            "Precisa de estacas e cordas",
+            "Você a monta em acampamentos",
+            "Pode desmontá-la e levá-la",
+            "Você dorme nela quando acampa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-020",
+      "level": "easy",
+      "word": "البيتزا",
+      "hints": [
+        "أصلها من نابولي",
+        "تنخبز في فرن حار جدًا",
+        "مارغريتا من أشهر أنواعها",
+        "تتقطّع مثلثات",
+        "عجينة عليها صلصة طماطم وجبن"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Pizza",
+          "hints": [
+            "It originated in Naples",
+            "It is baked in a very hot oven",
+            "Margherita is a famous kind",
+            "It is cut into triangles",
+            "Dough with tomato sauce and cheese"
+          ]
+        },
+        "pt": {
+          "word": "Pizza",
+          "hints": [
+            "Originou-se em Nápoles",
+            "É assada em forno muito quente",
+            "Margherita é um tipo famoso",
+            "É cortada em triângulos",
+            "Massa com molho de tomate e queijo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-021",
+      "level": "easy",
+      "word": "الأسد",
+      "hints": [
+        "يعيش في مجموعات اسمها الزمرة",
+        "الأنثى هي اللي تصطاد غالبًا",
+        "زئيره يُسمع من بعيد كيلومترات",
+        "الذكر له لبدة كبيرة حول رأسه",
+        "يلقبونه ملك الغابة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Lion",
+          "hints": [
+            "It lives in groups called prides",
+            "The female usually does the hunting",
+            "Its roar can be heard kilometers away",
+            "The male has a big mane around its head",
+            "It is called the king of the jungle"
+          ]
+        },
+        "pt": {
+          "word": "Leão",
+          "hints": [
+            "Vive em grupos chamados alcateias",
+            "A fêmea é quem costuma caçar",
+            "Seu rugido é ouvido a quilômetros",
+            "O macho tem uma grande juba em volta da cabeça",
+            "É chamado de rei da selva"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-022",
+      "level": "easy",
+      "word": "الفيل",
+      "hints": [
+        "يقدر يسمع بأقدامه عن طريق اهتزاز الأرض",
+        "ذاكرته قوية جدًا",
+        "أكبر حيوان يمشي على اليابسة",
+        "له أنياب من العاج",
+        "يشرب ويرش الماء بخرطومه"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Elephant",
+          "hints": [
+            "It can 'hear' through its feet by feeling ground vibrations",
+            "It has a very strong memory",
+            "The largest animal walking on land",
+            "It has ivory tusks",
+            "It drinks and sprays water with its trunk"
+          ]
+        },
+        "pt": {
+          "word": "Elefante",
+          "hints": [
+            "Consegue 'ouvir' pelos pés sentindo as vibrações do chão",
+            "Tem uma memória muito forte",
+            "O maior animal que anda em terra",
+            "Tem presas de marfim",
+            "Bebe e borrifa água com a tromba"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-023",
+      "level": "easy",
+      "word": "الزرافة",
+      "hints": [
+        "لسانها لونه أزرق غامق",
+        "تنام دقائق قليلة في اليوم",
+        "جلدها فيه بقع بنية",
+        "تاكل أوراق الشجر العالية",
+        "أطول حيوان في العالم برقبتها الطويلة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Giraffe",
+          "hints": [
+            "Its tongue is dark blue",
+            "It sleeps only a few minutes a day",
+            "Its skin has brown patches",
+            "It eats leaves from tall trees",
+            "The tallest animal, with a very long neck"
+          ]
+        },
+        "pt": {
+          "word": "Girafa",
+          "hints": [
+            "Sua língua é azul escura",
+            "Dorme só alguns minutos por dia",
+            "Sua pele tem manchas marrons",
+            "Come folhas de árvores altas",
+            "O animal mais alto, com um pescoço muito longo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-024",
+      "level": "easy",
+      "word": "القطة",
+      "hints": [
+        "كان المصريون القدماء يقدسونها",
+        "تنام أكثر من نص يومها",
+        "لها شوارب تساعدها تقيس المسافات",
+        "تطارد الفأر",
+        "تقول مياو"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Cat",
+          "hints": [
+            "Ancient Egyptians held it sacred",
+            "It sleeps more than half the day",
+            "Its whiskers help it measure gaps",
+            "It chases mice",
+            "It says meow"
+          ]
+        },
+        "pt": {
+          "word": "Gato",
+          "hints": [
+            "Os antigos egípcios a veneravam",
+            "Dorme mais da metade do dia",
+            "Seus bigodes ajudam a medir espaços",
+            "Caça ratos",
+            "Faz miau"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-025",
+      "level": "easy",
+      "word": "الموز",
+      "hints": [
+        "نبتته في الحقيقة عشبة عملاقة مو شجرة",
+        "غني بالبوتاسيوم",
+        "ينمو في عناقيد",
+        "لونه أخضر وبعدين يصير أصفر",
+        "القرود تحبه وتقشره"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Banana",
+          "hints": [
+            "Its plant is actually a giant herb, not a tree",
+            "It is rich in potassium",
+            "It grows in bunches",
+            "It turns from green to yellow",
+            "Monkeys love to peel and eat it"
+          ]
+        },
+        "pt": {
+          "word": "Banana",
+          "hints": [
+            "Sua planta é na verdade uma erva gigante, não uma árvore",
+            "É rico em potássio",
+            "Cresce em cachos",
+            "Fica de verde para amarelo",
+            "Os macacos adoram descascá-la e comê-la"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-026",
+      "level": "easy",
+      "word": "التمر",
+      "hints": [
+        "من أنواعه الخلاص والسكري والعجوة",
+        "قبل ما ينضج يسمونه بلح ورطب",
+        "يفطرون عليه في رمضان",
+        "يُقدّم مع القهوة العربية",
+        "ثمرة النخلة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Dates",
+          "hints": [
+            "Varieties include Khalas, Sukkari and Ajwa",
+            "Before fully ripe it is called balah and rutab",
+            "People break their Ramadan fast with it",
+            "It is served with Arabic coffee",
+            "The fruit of the palm tree"
+          ]
+        },
+        "pt": {
+          "word": "Tâmaras",
+          "hints": [
+            "Variedades incluem Khalas, Sukkari e Ajwa",
+            "Antes de maduro chama-se balah e rutab",
+            "As pessoas quebram o jejum do Ramadã com ele",
+            "É servido com café árabe",
+            "O fruto da palmeira"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-027",
+      "level": "easy",
+      "word": "الحليب",
+      "hints": [
+        "يُصنع منه الجبن والزبادي",
+        "غني بالكالسيوم للعظام",
+        "أول غذاء للطفل الرضيع",
+        "نحصل عليه من البقرة والناقة",
+        "مشروب أبيض"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Milk",
+          "hints": [
+            "Cheese and yogurt are made from it",
+            "Rich in calcium for the bones",
+            "A baby's first food",
+            "We get it from cows and camels",
+            "A white drink"
+          ]
+        },
+        "pt": {
+          "word": "Leite",
+          "hints": [
+            "Dele se faz queijo e iogurte",
+            "Rico em cálcio para os ossos",
+            "O primeiro alimento do bebê",
+            "Vem da vaca e da camela",
+            "Uma bebida branca"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-028",
+      "level": "easy",
+      "word": "البرتقال",
+      "hints": [
+        "موطنه الأصلي جنوب شرق آسيا",
+        "البرازيل أكبر منتج له في العالم",
+        "غني بفيتامين سي",
+        "نعصره ونشربه على الفطور",
+        "فاكهة لها نفس اسم لونها"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Orange",
+          "hints": [
+            "It originally comes from Southeast Asia",
+            "Brazil is its largest producer in the world",
+            "Rich in vitamin C",
+            "We squeeze it and drink it at breakfast",
+            "A fruit with the same name as its color"
+          ]
+        },
+        "pt": {
+          "word": "Laranja",
+          "hints": [
+            "É originária do Sudeste Asiático",
+            "O Brasil é o maior produtor do mundo",
+            "Rica em vitamina C",
+            "Espremos e bebemos no café da manhã",
+            "Uma fruta que tem o mesmo nome da sua cor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-029",
+      "level": "easy",
+      "word": "الكعبة",
+      "hints": [
+        "بناها إبراهيم وابنه إسماعيل عليهما السلام",
+        "في أحد أركانها الحجر الأسود",
+        "يغطيها قماش أسود مطرّز بالذهب",
+        "يطوف حولها الحجاج",
+        "قبلة المسلمين في الصلاة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Kaaba",
+          "hints": [
+            "Built by Abraham and his son Ishmael",
+            "The Black Stone is in one of its corners",
+            "It is covered with black cloth embroidered in gold",
+            "Pilgrims walk around it",
+            "Muslims face it when praying"
+          ]
+        },
+        "pt": {
+          "word": "Caaba",
+          "hints": [
+            "Construída por Abraão e seu filho Ismael",
+            "A Pedra Negra fica em um dos seus cantos",
+            "É coberta por um pano preto bordado em ouro",
+            "Os peregrinos circulam ao seu redor",
+            "Os muçulmanos se voltam para ela ao rezar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-030",
+      "level": "easy",
+      "word": "السعودية",
+      "hints": [
+        "فيها صحراء الربع الخالي",
+        "من أكبر منتجي النفط في العالم",
+        "علمها أخضر وفيه سيف",
+        "عاصمتها الرياض",
+        "فيها مكة المكرمة والمدينة المنورة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Saudi Arabia",
+          "hints": [
+            "The Empty Quarter desert is there",
+            "One of the world's largest oil producers",
+            "Its flag is green with a sword",
+            "Its capital is Riyadh",
+            "Mecca and Medina are there"
+          ]
+        },
+        "pt": {
+          "word": "Arábia Saudita",
+          "hints": [
+            "Lá fica o deserto Rub al-Khali",
+            "Um dos maiores produtores de petróleo do mundo",
+            "Sua bandeira é verde com uma espada",
+            "Sua capital é Riad",
+            "Lá ficam Meca e Medina"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-031",
+      "level": "easy",
+      "word": "مصر",
+      "hints": [
+        "فيها قناة تربط بحرين",
+        "يسمونها أم الدنيا",
+        "يمر فيها نهر النيل",
+        "عاصمتها القاهرة",
+        "فيها الأهرامات وأبو الهول"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Egypt",
+          "hints": [
+            "A canal there links two seas",
+            "It is called the mother of the world",
+            "The Nile River flows through it",
+            "Its capital is Cairo",
+            "The Pyramids and the Sphinx are there"
+          ]
+        },
+        "pt": {
+          "word": "Egito",
+          "hints": [
+            "Um canal lá liga dois mares",
+            "É chamada de mãe do mundo",
+            "O rio Nilo passa por lá",
+            "Sua capital é o Cairo",
+            "Lá ficam as Pirâmides e a Esfinge"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-032",
+      "level": "easy",
+      "word": "الثلاجة",
+      "hints": [
+        "اختُرعت نسختها المنزلية بدايات القرن العشرين",
+        "نلصق عليها مغناطيسات للزينة",
+        "تشتغل طول اليوم بدون ما نطفيها",
+        "فيها فريزر للثلج",
+        "نحفظ فيها الأكل باردًا"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Refrigerator",
+          "hints": [
+            "Its home version was invented in the early 20th century",
+            "We stick decorative magnets on it",
+            "It runs all day without being switched off",
+            "It has a freezer for ice",
+            "We keep food cold in it"
+          ]
+        },
+        "pt": {
+          "word": "Geladeira",
+          "hints": [
+            "Sua versão doméstica foi inventada no início do século XX",
+            "Colamos ímãs decorativos nela",
+            "Funciona o dia todo sem ser desligada",
+            "Tem um congelador para gelo",
+            "Guardamos comida gelada nela"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-033",
+      "level": "easy",
+      "word": "التلفزيون",
+      "hints": [
+        "أول بث ملون له كان في الخمسينات",
+        "زمان كان له هوائي فوق السطح",
+        "نغيّر قنواته بالريموت",
+        "نتابع فيه الأخبار والمباريات",
+        "شاشة كبيرة في الصالة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Television",
+          "hints": [
+            "Its first color broadcasts were in the 1950s",
+            "It used to need an antenna on the roof",
+            "We change its channels with a remote",
+            "We watch news and matches on it",
+            "A big screen in the living room"
+          ]
+        },
+        "pt": {
+          "word": "Televisão",
+          "hints": [
+            "Suas primeiras transmissões em cores foram nos anos 1950",
+            "Antigamente precisava de uma antena no telhado",
+            "Mudamos seus canais com o controle remoto",
+            "Assistimos notícias e jogos nela",
+            "Uma tela grande na sala"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-034",
+      "level": "easy",
+      "word": "السيارة",
+      "hints": [
+        "كارل بنز صنع أول وحدة بمحرك بنزين",
+        "لها رخصة ولوحة أرقام",
+        "فيها حزام أمان",
+        "تمشي على أربع كفرات",
+        "نسوقها ونعبي لها بنزين"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Car",
+          "hints": [
+            "Karl Benz built the first one with a petrol engine",
+            "It needs a license and a number plate",
+            "It has seatbelts",
+            "It runs on four tires",
+            "We drive it and fill it with petrol"
+          ]
+        },
+        "pt": {
+          "word": "Carro",
+          "hints": [
+            "Karl Benz construiu a primeira com motor a gasolina",
+            "Precisa de licença e placa",
+            "Tem cinto de segurança",
+            "Anda sobre quatro pneus",
+            "Dirigimos e enchemos de gasolina"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-035",
+      "level": "easy",
+      "word": "المدرسة",
+      "hints": [
+        "فيها طابور صباحي",
+        "لها جرس يعلن نهاية الحصة",
+        "فيها فسحة",
+        "فيها معلمين وفصول",
+        "يروح لها الطلاب كل صباح يتعلمون"
+      ],
+      "i18n": {
+        "en": {
+          "word": "School",
+          "hints": [
+            "It has a morning assembly",
+            "A bell announces the end of each class",
+            "It has a recess break",
+            "It has teachers and classrooms",
+            "Students go there every morning to learn"
+          ]
+        },
+        "pt": {
+          "word": "Escola",
+          "hints": [
+            "Tem uma fila de formação pela manhã",
+            "Um sinal anuncia o fim de cada aula",
+            "Tem recreio",
+            "Tem professores e salas de aula",
+            "Os alunos vão lá toda manhã para aprender"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-036",
+      "level": "easy",
+      "word": "المستشفى",
+      "hints": [
+        "فيه قسم اسمه العناية المركزة",
+        "فيه غرف عمليات",
+        "الإسعاف توصل له المرضى",
+        "فيه أطباء وممرضين",
+        "نروح له لما نمرض"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Hospital",
+          "hints": [
+            "It has an intensive care unit",
+            "It has operating rooms",
+            "Ambulances bring patients to it",
+            "It has doctors and nurses",
+            "We go there when we are sick"
+          ]
+        },
+        "pt": {
+          "word": "Hospital",
+          "hints": [
+            "Tem uma unidade de terapia intensiva",
+            "Tem salas de cirurgia",
+            "As ambulâncias levam pacientes para lá",
+            "Tem médicos e enfermeiros",
+            "Vamos lá quando ficamos doentes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-037",
+      "level": "easy",
+      "word": "الكتاب",
+      "hints": [
+        "غوتنبرغ سهّل طباعته",
+        "له غلاف وفهرس",
+        "يقولون عنه خير جليس",
+        "نلقاه في المكتبة",
+        "فيه صفحات نقلبها ونقراها"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Book",
+          "hints": [
+            "Gutenberg made it easier to print",
+            "It has a cover and a table of contents",
+            "It is called the best companion",
+            "We find it in the library",
+            "It has pages we turn and read"
+          ]
+        },
+        "pt": {
+          "word": "Livro",
+          "hints": [
+            "Gutenberg facilitou sua impressão",
+            "Tem capa e sumário",
+            "Dizem que é o melhor companheiro",
+            "Encontramos na biblioteca",
+            "Tem páginas que viramos e lemos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-038",
+      "level": "easy",
+      "word": "النظارة",
+      "hints": [
+        "ظهرت في إيطاليا في القرن الثالث عشر",
+        "فيه منها نوع شمسي",
+        "لها عدستين",
+        "نحطها على الأنف والأذنين",
+        "تساعد اللي نظره ضعيف يشوف"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Glasses",
+          "hints": [
+            "They appeared in Italy in the 13th century",
+            "There is a sun version of them",
+            "They have two lenses",
+            "We rest them on our nose and ears",
+            "They help people with weak eyesight see"
+          ]
+        },
+        "pt": {
+          "word": "Óculos",
+          "hints": [
+            "Surgiram na Itália no século XIII",
+            "Existe uma versão para o sol",
+            "Têm duas lentes",
+            "Apoiamos no nariz e nas orelhas",
+            "Ajudam quem tem a vista fraca a enxergar"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-039",
+      "level": "easy",
+      "word": "السباحة",
+      "hints": [
+        "مايكل فيلبس أشهر أبطالها",
+        "من أنواعها الفراشة والصدر والحرة",
+        "نلبس فيها نظارة وقبعة",
+        "رياضة نمارسها في المسبح",
+        "نتحرك في الماء بأيدينا ورجولنا"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Swimming",
+          "hints": [
+            "Michael Phelps is its most famous champion",
+            "Styles include butterfly, breaststroke and freestyle",
+            "You wear goggles and a cap for it",
+            "A sport done in a pool",
+            "We move through water with our arms and legs"
+          ]
+        },
+        "pt": {
+          "word": "Natação",
+          "hints": [
+            "Michael Phelps é seu campeão mais famoso",
+            "Estilos incluem borboleta, peito e livre",
+            "Usa-se óculos e touca",
+            "Um esporte praticado na piscina",
+            "Nos movemos na água com braços e pernas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-040",
+      "level": "easy",
+      "word": "كرة السلة",
+      "hints": [
+        "اخترعها معلم رياضة في أمريكا سنة 1891",
+        "الرمية من بعيد تحسب ثلاث نقاط",
+        "مايكل جوردان أشهر لاعبيها",
+        "كل فريق فيه خمس لاعبين في الملعب",
+        "نرمي الكرة في طوق عالي فيه شبكة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Basketball",
+          "hints": [
+            "A PE teacher in America invented it in 1891",
+            "A long shot counts three points",
+            "Michael Jordan is its most famous player",
+            "Each team has five players on court",
+            "You throw the ball into a high hoop"
+          ]
+        },
+        "pt": {
+          "word": "Basquete",
+          "hints": [
+            "Um professor de educação física nos EUA a inventou em 1891",
+            "Um arremesso de longe vale três pontos",
+            "Michael Jordan é seu jogador mais famoso",
+            "Cada time tem cinco jogadores em quadra",
+            "Joga-se a bola numa cesta alta"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-041",
+      "level": "easy",
+      "word": "الشاورما",
+      "hints": [
+        "أصلها من الدونر التركي",
+        "لها صوص ثوم مشهور",
+        "اللحم يدور قدام النار",
+        "تنلف في خبز",
+        "ساندويتش دجاج أو لحم ينقص من سيخ عمودي"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Shawarma",
+          "hints": [
+            "It comes from the Turkish döner",
+            "It has a famous garlic sauce",
+            "The meat turns in front of the fire",
+            "It is wrapped in bread",
+            "A chicken or meat sandwich sliced from a vertical spit"
+          ]
+        },
+        "pt": {
+          "word": "Shawarma",
+          "hints": [
+            "Vem do döner turco",
+            "Tem um famoso molho de alho",
+            "A carne gira em frente ao fogo",
+            "É enrolada no pão",
+            "Sanduíche de frango ou carne cortado de um espeto vertical"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-042",
+      "level": "easy",
+      "word": "الأرز",
+      "hints": [
+        "يُزرع في حقول مغمورة بالماء",
+        "نصف سكان العالم يعتمدون عليه",
+        "منه بسمتي وياسمين",
+        "أساس الكبسة والمندي",
+        "حبوب بيضاء صغيرة نطبخها كل يوم"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Rice",
+          "hints": [
+            "It grows in flooded fields",
+            "Half the world's people depend on it",
+            "Varieties include basmati and jasmine",
+            "The base of kabsa and mandi",
+            "Small white grains we cook every day"
+          ]
+        },
+        "pt": {
+          "word": "Arroz",
+          "hints": [
+            "Cresce em campos alagados",
+            "Metade da população mundial depende dele",
+            "Há variedades como basmati e jasmim",
+            "A base da kabsa e do mandi",
+            "Pequenos grãos brancos que cozinhamos todo dia"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-043",
+      "level": "easy",
+      "word": "قوس قزح",
+      "hints": [
+        "يتكون لما الضوء ينكسر في قطرات الماء",
+        "لازم تكون الشمس وراك عشان تشوفه",
+        "فيه سبعة ألوان",
+        "يطلع بعد المطر",
+        "شكل ملوّن نص دائري في السماء"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Rainbow",
+          "hints": [
+            "It forms when light bends in water droplets",
+            "The sun must be behind you to see it",
+            "It has seven colors",
+            "It appears after rain",
+            "A colorful arc in the sky"
+          ]
+        },
+        "pt": {
+          "word": "Arco-íris",
+          "hints": [
+            "Forma-se quando a luz se curva em gotas de água",
+            "O sol precisa estar atrás de você para vê-lo",
+            "Tem sete cores",
+            "Aparece depois da chuva",
+            "Um arco colorido no céu"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-044",
+      "level": "easy",
+      "word": "الفراشة",
+      "hints": [
+        "تتذوق بأرجلها",
+        "تمر بمرحلة الشرنقة",
+        "أصلها كانت يرقة",
+        "تتنقل بين الزهور",
+        "حشرة أجنحتها ملونة وجميلة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Butterfly",
+          "hints": [
+            "It tastes with its feet",
+            "It goes through a cocoon stage",
+            "It started as a caterpillar",
+            "It flies from flower to flower",
+            "An insect with beautiful colorful wings"
+          ]
+        },
+        "pt": {
+          "word": "Borboleta",
+          "hints": [
+            "Sente o gosto com os pés",
+            "Passa pela fase de casulo",
+            "Começou como lagarta",
+            "Voa de flor em flor",
+            "Um inseto com lindas asas coloridas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-045",
+      "level": "easy",
+      "word": "الكمبيوتر",
+      "hints": [
+        "أوله كان يملأ غرفة كاملة",
+        "فيه معالج وذاكرة",
+        "نستخدمه بالكيبورد والماوس",
+        "فيه نوع محمول اسمه لابتوب",
+        "جهاز نكتب ونلعب ونتصفح فيه الإنترنت"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Computer",
+          "hints": [
+            "The first ones filled an entire room",
+            "It has a processor and memory",
+            "We use it with a keyboard and mouse",
+            "There is a portable kind called a laptop",
+            "A device for typing, gaming and browsing the internet"
+          ]
+        },
+        "pt": {
+          "word": "Computador",
+          "hints": [
+            "Os primeiros ocupavam uma sala inteira",
+            "Tem processador e memória",
+            "Usamos com teclado e mouse",
+            "Existe um tipo portátil chamado laptop",
+            "Aparelho para digitar, jogar e navegar na internet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-046",
+      "level": "easy",
+      "word": "المظلة",
+      "hints": [
+        "في الأصل كانت تُستخدم للظل في الصين ومصر",
+        "الإنجليز مشهورين بحملها",
+        "تنفتح وتنطوي",
+        "لها يد وقماش مشدود على أسلاك",
+        "نحملها عشان المطر ما يبللنا"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Umbrella",
+          "hints": [
+            "Originally used for shade in China and Egypt",
+            "The English are famous for carrying it",
+            "It opens and folds",
+            "It has a handle and cloth stretched on ribs",
+            "We carry it to stay dry in the rain"
+          ]
+        },
+        "pt": {
+          "word": "Guarda-chuva",
+          "hints": [
+            "Originalmente usado para sombra na China e no Egito",
+            "Os ingleses são famosos por carregá-lo",
+            "Abre e fecha",
+            "Tem cabo e tecido esticado em varetas",
+            "Carregamos para não nos molhar na chuva"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-047",
+      "level": "easy",
+      "word": "الحصان",
+      "hints": [
+        "يقدر ينام وهو واقف",
+        "العربي منه من أجمل السلالات",
+        "نلبسه حدوة في رجوله",
+        "صوته صهيل",
+        "نركبه في سباقات الفروسية"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Horse",
+          "hints": [
+            "It can sleep standing up",
+            "The Arabian is one of its most beautiful breeds",
+            "We put horseshoes on its feet",
+            "Its sound is a neigh",
+            "We ride it in equestrian races"
+          ]
+        },
+        "pt": {
+          "word": "Cavalo",
+          "hints": [
+            "Consegue dormir em pé",
+            "O árabe é uma de suas raças mais bonitas",
+            "Colocamos ferraduras nos seus pés",
+            "Seu som é o relincho",
+            "Montamos nele em corridas de hipismo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-048",
+      "level": "medium",
+      "word": "الدلفين",
+      "hints": [
+        "ينام بنص مخه ويخلي النص الثاني صاحي",
+        "يعرف مكان الأشياء بالصدى",
+        "يتنفس هواء مع إنه يعيش في البحر",
+        "من أذكى الحيوانات ويحب اللعب",
+        "حيوان بحري يقفز من الماء ويسوي عروض"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Dolphin",
+          "hints": [
+            "It sleeps with half its brain while the other half stays awake",
+            "It finds things using echoes",
+            "It breathes air even though it lives in the sea",
+            "One of the smartest, most playful animals",
+            "A sea animal that jumps out of the water in shows"
+          ]
+        },
+        "pt": {
+          "word": "Golfinho",
+          "hints": [
+            "Dorme com metade do cérebro enquanto a outra metade fica acordada",
+            "Localiza coisas usando o eco",
+            "Respira ar mesmo vivendo no mar",
+            "Um dos animais mais inteligentes e brincalhões",
+            "Um animal marinho que salta da água em shows"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-049",
+      "level": "medium",
+      "word": "التمساح",
+      "hints": [
+        "ما يقدر يطلّع لسانه",
+        "يبلع حجارة تساعده على الغطس",
+        "عاش من زمن الديناصورات",
+        "يقولون إنه يبكي دموع كاذبة",
+        "زاحف كبير بفك قوي يعيش في الأنهار"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Crocodile",
+          "hints": [
+            "It cannot stick out its tongue",
+            "It swallows stones to help it dive",
+            "It has existed since the time of dinosaurs",
+            "It is said to cry fake tears",
+            "A big reptile with strong jaws living in rivers"
+          ]
+        },
+        "pt": {
+          "word": "Crocodilo",
+          "hints": [
+            "Não consegue pôr a língua para fora",
+            "Engole pedras para ajudar a mergulhar",
+            "Existe desde a época dos dinossauros",
+            "Dizem que chora lágrimas falsas",
+            "Um grande réptil de mandíbulas fortes que vive em rios"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-050",
+      "level": "medium",
+      "word": "اليابان",
+      "hints": [
+        "تتكون من أكثر من ستة آلاف جزيرة",
+        "فيها جبل فوجي",
+        "بلد السوشي والساموراي",
+        "علمها أبيض وفي نصه دائرة حمراء",
+        "يسمونها بلاد الشمس المشرقة وعاصمتها طوكيو"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Japan",
+          "hints": [
+            "It is made up of over six thousand islands",
+            "Mount Fuji is there",
+            "The land of sushi and samurai",
+            "Its flag is white with a red circle in the middle",
+            "The land of the rising sun, capital Tokyo"
+          ]
+        },
+        "pt": {
+          "word": "Japão",
+          "hints": [
+            "É formado por mais de seis mil ilhas",
+            "Lá fica o Monte Fuji",
+            "Terra do sushi e dos samurais",
+            "Sua bandeira é branca com um círculo vermelho no meio",
+            "Terra do sol nascente, capital Tóquio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-051",
+      "level": "medium",
+      "word": "البرازيل",
+      "hints": [
+        "لغتها الرسمية البرتغالية",
+        "فيها أغلب غابات الأمازون",
+        "مشهورة بالكرنفال والسامبا",
+        "فيها تمثال المسيح على جبل في ريو",
+        "فازت بكأس العالم خمس مرات وهي بلد بيليه"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Brazil",
+          "hints": [
+            "Its official language is Portuguese",
+            "Most of the Amazon rainforest is there",
+            "Famous for carnival and samba",
+            "The Christ statue on a mountain in Rio is there",
+            "Five-time World Cup winner, home of Pelé"
+          ]
+        },
+        "pt": {
+          "word": "Brasil",
+          "hints": [
+            "Sua língua oficial é o português",
+            "A maior parte da Amazônia fica lá",
+            "Famosa pelo carnaval e pelo samba",
+            "Lá fica a estátua do Cristo numa montanha do Rio",
+            "Pentacampeã da Copa do Mundo, terra do Pelé"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-052",
+      "level": "medium",
+      "word": "برج إيفل",
+      "hints": [
+        "انبنى لمعرض عالمي سنة 1889",
+        "كان المفروض يُهدم بعد عشرين سنة",
+        "مصنوع من الحديد",
+        "يضوي ويلمع بالليل",
+        "أشهر معلم في باريس"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Eiffel Tower",
+          "hints": [
+            "It was built for a world fair in 1889",
+            "It was meant to be torn down after twenty years",
+            "It is made of iron",
+            "It sparkles with lights at night",
+            "The most famous landmark in Paris"
+          ]
+        },
+        "pt": {
+          "word": "Torre Eiffel",
+          "hints": [
+            "Foi construída para uma exposição mundial em 1889",
+            "Era para ser demolida depois de vinte anos",
+            "É feita de ferro",
+            "Brilha com luzes à noite",
+            "O monumento mais famoso de Paris"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-053",
+      "level": "medium",
+      "word": "الكبسة",
+      "hints": [
+        "بهاراتها فيها الهيل والقرنفل واللومي",
+        "تنطبخ باللحم أو الدجاج",
+        "تُقدّم في صينية كبيرة للعزايم",
+        "أساسها الرز",
+        "الطبق الشعبي الأشهر في السعودية"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Kabsa",
+          "hints": [
+            "Its spices include cardamom, cloves and dried lime",
+            "It is cooked with meat or chicken",
+            "It is served on a big tray at gatherings",
+            "Rice is its base",
+            "The most famous popular dish in Saudi Arabia"
+          ]
+        },
+        "pt": {
+          "word": "Kabsa",
+          "hints": [
+            "Seus temperos incluem cardamomo, cravo e limão seco",
+            "É feita com carne ou frango",
+            "É servida numa bandeja grande em reuniões",
+            "O arroz é a base",
+            "O prato típico mais famoso da Arábia Saudita"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-054",
+      "level": "medium",
+      "word": "الفلافل",
+      "hints": [
+        "في مصر يسمونها طعمية",
+        "تنعجن مع الكزبرة والبقدونس",
+        "تنعمل من الحمص أو الفول",
+        "كرات صغيرة مقلية بالزيت",
+        "ساندويتش فطور شعبي مع الطحينة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Falafel",
+          "hints": [
+            "In Egypt they call it ta'ameya",
+            "It is mixed with coriander and parsley",
+            "It is made from chickpeas or fava beans",
+            "Small balls deep-fried in oil",
+            "A popular breakfast sandwich with tahini"
+          ]
+        },
+        "pt": {
+          "word": "Falafel",
+          "hints": [
+            "No Egito chamam de taamia",
+            "É misturado com coentro e salsa",
+            "É feito de grão-de-bico ou fava",
+            "Bolinhos fritos em óleo",
+            "Sanduíche popular de café da manhã com tahine"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-055",
+      "level": "medium",
+      "word": "الزعفران",
+      "hints": [
+        "كيلو منه يحتاج أكثر من مية ألف زهرة",
+        "إيران أكبر منتج له",
+        "أغلى بهار في العالم",
+        "خيوط حمراء صغيرة",
+        "يعطي الرز والقهوة لون أصفر"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Saffron",
+          "hints": [
+            "One kilo needs over a hundred thousand flowers",
+            "Iran is its biggest producer",
+            "The most expensive spice in the world",
+            "Small red threads",
+            "It gives rice and coffee a yellow color"
+          ]
+        },
+        "pt": {
+          "word": "Açafrão",
+          "hints": [
+            "Um quilo precisa de mais de cem mil flores",
+            "O Irã é o maior produtor",
+            "A especiaria mais cara do mundo",
+            "Pequenos fios vermelhos",
+            "Dá cor amarela ao arroz e ao café"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-056",
+      "level": "medium",
+      "word": "كريستيانو رونالدو",
+      "hints": [
+        "ولد في جزيرة ماديرا",
+        "فاز بدوري الأبطال مع فريقين مختلفين",
+        "الهداف التاريخي للمنتخبات",
+        "لعب لريال مدريد ومانشستر يونايتد",
+        "نجم البرتغال ولعب في النصر، ويحتفل بـ «سيو»"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Cristiano Ronaldo",
+          "hints": [
+            "He was born on the island of Madeira",
+            "He won the Champions League with two different clubs",
+            "The all-time top scorer in international football",
+            "He played for Real Madrid and Manchester United",
+            "Portugal's star who played for Al Nassr, celebrates with 'Siu'"
+          ]
+        },
+        "pt": {
+          "word": "Cristiano Ronaldo",
+          "hints": [
+            "Nasceu na ilha da Madeira",
+            "Ganhou a Liga dos Campeões com dois clubes diferentes",
+            "O maior artilheiro da história das seleções",
+            "Jogou no Real Madrid e no Manchester United",
+            "Craque de Portugal que jogou no Al Nassr, comemora com 'Siu'"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-057",
+      "level": "medium",
+      "word": "ليونيل ميسي",
+      "hints": [
+        "عالج نقص هرمون النمو وهو صغير",
+        "فاز بالكرة الذهبية أكثر من أي لاعب",
+        "لعب لباريس سان جيرمان وإنتر ميامي",
+        "فاز بكأس العالم 2022 في قطر",
+        "أسطورة برشلونة ونجم الأرجنتين"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Lionel Messi",
+          "hints": [
+            "He was treated for growth hormone deficiency as a child",
+            "He won the Ballon d'Or more than anyone",
+            "He played for PSG and Inter Miami",
+            "He won the 2022 World Cup in Qatar",
+            "Barcelona legend and Argentina's star"
+          ]
+        },
+        "pt": {
+          "word": "Lionel Messi",
+          "hints": [
+            "Tratou deficiência de hormônio de crescimento na infância",
+            "Ganhou a Bola de Ouro mais que qualquer um",
+            "Jogou no PSG e no Inter Miami",
+            "Ganhou a Copa de 2022 no Catar",
+            "Lenda do Barcelona e craque da Argentina"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-058",
+      "level": "medium",
+      "word": "برج خليفة",
+      "hints": [
+        "افتُتح سنة 2010",
+        "فيه أكثر من مية وستين طابق",
+        "تنطلق منه ألعاب نارية في رأس السنة",
+        "أطول مبنى في العالم",
+        "أشهر معلم في دبي"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Burj Khalifa",
+          "hints": [
+            "It opened in 2010",
+            "It has more than 160 floors",
+            "New Year's fireworks are launched from it",
+            "The tallest building in the world",
+            "Dubai's most famous landmark"
+          ]
+        },
+        "pt": {
+          "word": "Burj Khalifa",
+          "hints": [
+            "Foi inaugurado em 2010",
+            "Tem mais de 160 andares",
+            "Fogos de Ano Novo são lançados dele",
+            "O prédio mais alto do mundo",
+            "O monumento mais famoso de Dubai"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-059",
+      "level": "medium",
+      "word": "البحر الميت",
+      "hints": [
+        "ماءه أملح من البحر بحوالي عشر مرات",
+        "أخفض نقطة على اليابسة",
+        "طينه يُستخدم للعلاج والتجميل",
+        "يطل عليه الأردن وفلسطين",
+        "ما فيه أسماك والناس تطفو فيه بسهولة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Dead Sea",
+          "hints": [
+            "Its water is about ten times saltier than the ocean",
+            "The lowest point on land",
+            "Its mud is used for therapy and beauty",
+            "Jordan and Palestine overlook it",
+            "No fish live in it and people float easily"
+          ]
+        },
+        "pt": {
+          "word": "Mar Morto",
+          "hints": [
+            "Sua água é cerca de dez vezes mais salgada que o oceano",
+            "O ponto mais baixo em terra",
+            "Sua lama é usada para tratamento e beleza",
+            "A Jordânia e a Palestina ficam às suas margens",
+            "Não tem peixes e as pessoas boiam facilmente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-060",
+      "level": "medium",
+      "word": "البركان",
+      "hints": [
+        "دمّر مدينة بومبي الرومانية",
+        "أيسلندا وإندونيسيا مليانة منه",
+        "يطلع منه رماد ودخان",
+        "له فوهة في القمة",
+        "جبل يثور ويقذف حمم"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Volcano",
+          "hints": [
+            "It destroyed the Roman city of Pompeii",
+            "Iceland and Indonesia are full of them",
+            "Ash and smoke come out of it",
+            "It has a crater at the top",
+            "A mountain that erupts and spits lava"
+          ]
+        },
+        "pt": {
+          "word": "Vulcão",
+          "hints": [
+            "Destruiu a cidade romana de Pompeia",
+            "A Islândia e a Indonésia estão cheias deles",
+            "Sai cinza e fumaça dele",
+            "Tem uma cratera no topo",
+            "Uma montanha que entra em erupção e cospe lava"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-061",
+      "level": "medium",
+      "word": "القطار",
+      "hints": [
+        "أوله كان يشتغل بالبخار",
+        "له نوع سريع في اليابان اسمه الطلقة",
+        "يوقف في محطات",
+        "يتكون من عربات ورا بعض",
+        "يمشي على سكة حديد"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Train",
+          "hints": [
+            "The first ones ran on steam",
+            "Japan has a fast one called the bullet",
+            "It stops at stations",
+            "It is made of carriages in a row",
+            "It runs on a railway"
+          ]
+        },
+        "pt": {
+          "word": "Trem",
+          "hints": [
+            "Os primeiros funcionavam a vapor",
+            "O Japão tem um rápido chamado trem-bala",
+            "Para em estações",
+            "É formado por vagões em fila",
+            "Anda sobre trilhos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-062",
+      "level": "medium",
+      "word": "الغواصة",
+      "hints": [
+        "تستخدم السونار عشان تشوف",
+        "فيها خزانات تمتلي ماء عشان تنزل",
+        "لها منظار يطلع فوق الماء",
+        "تُستخدم كثير في الجيوش",
+        "سفينة تمشي تحت الماء"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Submarine",
+          "hints": [
+            "It uses sonar to 'see'",
+            "Its tanks fill with water to dive",
+            "It has a periscope that rises above water",
+            "Navies use it a lot",
+            "A ship that travels underwater"
+          ]
+        },
+        "pt": {
+          "word": "Submarino",
+          "hints": [
+            "Usa sonar para 'enxergar'",
+            "Seus tanques se enchem de água para mergulhar",
+            "Tem um periscópio que sobe acima da água",
+            "É muito usado pelas marinhas",
+            "Um navio que anda debaixo d'água"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-063",
+      "level": "medium",
+      "word": "التنس",
+      "hints": [
+        "نظام نقاطه 15 و30 و40",
+        "ويمبلدون أعرق بطولاته",
+        "نادال وفيدرر وديوكوفيتش من أساطيره",
+        "الكرة صفراء صغيرة",
+        "نضرب الكرة بمضرب فوق شبكة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Tennis",
+          "hints": [
+            "Its scoring goes 15, 30, 40",
+            "Wimbledon is its oldest tournament",
+            "Nadal, Federer and Djokovic are legends of it",
+            "The ball is small and yellow",
+            "You hit the ball with a racket over a net"
+          ]
+        },
+        "pt": {
+          "word": "Tênis",
+          "hints": [
+            "Sua contagem é 15, 30, 40",
+            "Wimbledon é seu torneio mais tradicional",
+            "Nadal, Federer e Djokovic são lendas dele",
+            "A bola é pequena e amarela",
+            "Bate-se a bola com raquete por cima da rede"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-064",
+      "level": "medium",
+      "word": "كأس العالم",
+      "hints": [
+        "أول نسخة كانت في الأوروغواي سنة 1930",
+        "قطر استضافته سنة 2022",
+        "البرازيل فازت فيه أكثر من أي منتخب",
+        "ينظمه الفيفا",
+        "أكبر بطولة كرة قدم وتصير كل أربع سنين"
+      ],
+      "i18n": {
+        "en": {
+          "word": "World Cup",
+          "hints": [
+            "The first edition was in Uruguay in 1930",
+            "Qatar hosted it in 2022",
+            "Brazil has won it more than any team",
+            "FIFA organizes it",
+            "The biggest football tournament, held every four years"
+          ]
+        },
+        "pt": {
+          "word": "Copa do Mundo",
+          "hints": [
+            "A primeira edição foi no Uruguai em 1930",
+            "O Catar sediou em 2022",
+            "O Brasil venceu mais que qualquer seleção",
+            "A FIFA organiza",
+            "O maior torneio de futebol, a cada quatro anos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-065",
+      "level": "medium",
+      "word": "الإنترنت",
+      "hints": [
+        "بدأ كمشروع عسكري أمريكي في الستينات",
+        "تيم بيرنرز لي اخترع صفحات الويب فوقه",
+        "نوصل له بالواي فاي",
+        "فيه مواقع وإيميلات",
+        "الشبكة اللي تربط أجهزة العالم كلها"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Internet",
+          "hints": [
+            "It began as a US military project in the 1960s",
+            "Tim Berners-Lee invented web pages on top of it",
+            "We connect to it with Wi-Fi",
+            "It has websites and emails",
+            "The network linking devices all over the world"
+          ]
+        },
+        "pt": {
+          "word": "Internet",
+          "hints": [
+            "Começou como projeto militar dos EUA nos anos 1960",
+            "Tim Berners-Lee inventou as páginas web sobre ela",
+            "Nos conectamos a ela pelo Wi-Fi",
+            "Tem sites e e-mails",
+            "A rede que liga aparelhos do mundo todo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-066",
+      "level": "medium",
+      "word": "الروبوت",
+      "hints": [
+        "كلمته جات من مسرحية تشيكية سنة 1920",
+        "يشتغل في مصانع السيارات",
+        "فيه منه نوع يكنس البيت",
+        "يتحكم فيه برنامج",
+        "آلة تتحرك وتشتغل بدال الإنسان"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Robot",
+          "hints": [
+            "Its name comes from a 1920 Czech play",
+            "It works in car factories",
+            "One kind vacuums the house",
+            "It is controlled by a program",
+            "A machine that moves and works in place of people"
+          ]
+        },
+        "pt": {
+          "word": "Robô",
+          "hints": [
+            "Seu nome vem de uma peça tcheca de 1920",
+            "Trabalha em fábricas de carros",
+            "Um tipo aspira a casa",
+            "É controlado por um programa",
+            "Uma máquina que se move e trabalha no lugar das pessoas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-067",
+      "level": "medium",
+      "word": "البوصلة",
+      "hints": [
+        "الصينيين اخترعوها",
+        "البحارة اعتمدوا عليها قبل الأقمار الصناعية",
+        "فيها إبرة ممغنطة",
+        "فيها الاتجاهات الأربعة",
+        "أداة تأشر دايم على الشمال"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Compass",
+          "hints": [
+            "The Chinese invented it",
+            "Sailors relied on it before satellites",
+            "It has a magnetic needle",
+            "It shows the four directions",
+            "A tool that always points north"
+          ]
+        },
+        "pt": {
+          "word": "Bússola",
+          "hints": [
+            "Os chineses a inventaram",
+            "Os navegadores dependiam dela antes dos satélites",
+            "Tem uma agulha magnética",
+            "Mostra as quatro direções",
+            "Um instrumento que sempre aponta para o norte"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-068",
+      "level": "medium",
+      "word": "المغناطيس",
+      "hints": [
+        "الأرض نفسها تتصرف مثله",
+        "الأقطاب المختلفة تتجاذب والمتشابهة تتنافر",
+        "له قطب شمالي وجنوبي",
+        "نلصقه على الثلاجة",
+        "يجذب الحديد"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Magnet",
+          "hints": [
+            "The Earth itself behaves like one",
+            "Opposite poles attract, like poles repel",
+            "It has a north and a south pole",
+            "We stick it on the fridge",
+            "It attracts iron"
+          ]
+        },
+        "pt": {
+          "word": "Ímã",
+          "hints": [
+            "A própria Terra se comporta como um",
+            "Polos opostos se atraem, iguais se repelem",
+            "Tem polo norte e polo sul",
+            "Colamos na geladeira",
+            "Atrai o ferro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-069",
+      "level": "medium",
+      "word": "النحلة",
+      "hints": [
+        "ترقص عشان تدل أخواتها على الزهور",
+        "تموت بعد ما تلسع",
+        "بيتها خلايا سداسية من الشمع",
+        "عندهم ملكة واحدة",
+        "حشرة تصنع العسل"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Bee",
+          "hints": [
+            "It dances to show others where flowers are",
+            "It dies after it stings",
+            "Its home has hexagonal wax cells",
+            "They have one queen",
+            "An insect that makes honey"
+          ]
+        },
+        "pt": {
+          "word": "Abelha",
+          "hints": [
+            "Dança para mostrar às outras onde estão as flores",
+            "Morre depois de picar",
+            "Sua casa tem células hexagonais de cera",
+            "Têm uma única rainha",
+            "Um inseto que faz mel"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-070",
+      "level": "medium",
+      "word": "الأخطبوط",
+      "hints": [
+        "عنده ثلاث قلوب ودمه أزرق",
+        "يغير لونه يتخفى",
+        "يرش حبر ويهرب",
+        "ما عنده عظام",
+        "حيوان بحري له ثمان أذرع"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Octopus",
+          "hints": [
+            "It has three hearts and blue blood",
+            "It changes color to hide",
+            "It squirts ink and escapes",
+            "It has no bones",
+            "A sea animal with eight arms"
+          ]
+        },
+        "pt": {
+          "word": "Polvo",
+          "hints": [
+            "Tem três corações e sangue azul",
+            "Muda de cor para se esconder",
+            "Solta tinta e foge",
+            "Não tem ossos",
+            "Um animal marinho com oito braços"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-071",
+      "level": "medium",
+      "word": "الهند",
+      "hints": [
+        "فيها أكثر من عشرين لغة رسمية",
+        "مشهورة بأفلام بوليوود",
+        "فيها تاج محل",
+        "مشهورة بالكاري والبهارات والكريكت",
+        "أكثر دولة سكانًا في العالم وعاصمتها نيودلهي"
+      ],
+      "i18n": {
+        "en": {
+          "word": "India",
+          "hints": [
+            "It has over twenty official languages",
+            "Famous for Bollywood films",
+            "The Taj Mahal is there",
+            "Known for curry, spices and cricket",
+            "The most populous country, capital New Delhi"
+          ]
+        },
+        "pt": {
+          "word": "Índia",
+          "hints": [
+            "Tem mais de vinte línguas oficiais",
+            "Famosa pelos filmes de Bollywood",
+            "Lá fica o Taj Mahal",
+            "Conhecida pelo curry, especiarias e críquete",
+            "O país mais populoso do mundo, capital Nova Délhi"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-072",
+      "level": "medium",
+      "word": "الشاي",
+      "hints": [
+        "تقول الأسطورة إن ورقة طاحت في ماء إمبراطور صيني",
+        "الإنجليز يشربونه الساعة خمسة",
+        "منه أخضر وأحمر",
+        "نحط فيه نعناع أو حليب",
+        "مشروب ساخن من أوراق مجففة نشربه بالبيالة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Tea",
+          "hints": [
+            "Legend says a leaf fell into a Chinese emperor's water",
+            "The English drink it at five o'clock",
+            "It comes green or black",
+            "We add mint or milk to it",
+            "A hot drink from dried leaves, served in small glasses"
+          ]
+        },
+        "pt": {
+          "word": "Chá",
+          "hints": [
+            "A lenda diz que uma folha caiu na água de um imperador chinês",
+            "Os ingleses bebem às cinco horas",
+            "Existe verde e preto",
+            "Colocamos hortelã ou leite",
+            "Bebida quente de folhas secas, servida em copinhos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-073",
+      "level": "medium",
+      "word": "الخريطة",
+      "hints": [
+        "الإدريسي رسم واحدة مشهورة للملك روجر",
+        "لها مقياس رسم",
+        "فيها خطوط طول وعرض",
+        "صارت في جوالك مع جي بي إس",
+        "رسمة توضح الدول والمدن والطرق"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Map",
+          "hints": [
+            "Al-Idrisi drew a famous one for King Roger",
+            "It has a scale",
+            "It has lines of longitude and latitude",
+            "Now it is on your phone with GPS",
+            "A drawing that shows countries, cities and roads"
+          ]
+        },
+        "pt": {
+          "word": "Mapa",
+          "hints": [
+            "Al-Idrisi desenhou um famoso para o rei Rogério",
+            "Tem uma escala",
+            "Tem linhas de longitude e latitude",
+            "Agora está no celular com GPS",
+            "Um desenho que mostra países, cidades e estradas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-074",
+      "level": "hard",
+      "word": "سور الصين العظيم",
+      "hints": [
+        "استخدموا في بنائه رز لزج مع الجير",
+        "بُني على مراحل عبر مئات السنين",
+        "طوله آلاف الكيلومترات",
+        "بُني لحماية دولة من الغزاة من الشمال",
+        "أطول بناء دفاعي في العالم وموجود في الصين"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Great Wall of China",
+          "hints": [
+            "Sticky rice mixed with lime was used to build it",
+            "It was built in stages over hundreds of years",
+            "It is thousands of kilometers long",
+            "Built to protect a country from northern invaders",
+            "The longest structure ever built, in China"
+          ]
+        },
+        "pt": {
+          "word": "Grande Muralha da China",
+          "hints": [
+            "Usaram arroz grudento misturado com cal para construí-la",
+            "Foi construída em etapas ao longo de séculos",
+            "Tem milhares de quilômetros de extensão",
+            "Construída para proteger um país de invasores do norte",
+            "A maior construção já feita, na China"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-075",
+      "level": "hard",
+      "word": "البتراء",
+      "hints": [
+        "كانت عاصمة الأنباط",
+        "يسمونها المدينة الوردية",
+        "ندخلها من ممر ضيق اسمه السيق",
+        "أشهر مبنى فيها الخزنة",
+        "مدينة منحوتة في الصخر في الأردن"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Petra",
+          "hints": [
+            "It was the capital of the Nabataeans",
+            "It is called the rose city",
+            "You enter through a narrow gorge called the Siq",
+            "Its most famous building is the Treasury",
+            "A city carved into rock in Jordan"
+          ]
+        },
+        "pt": {
+          "word": "Petra",
+          "hints": [
+            "Foi a capital dos nabateus",
+            "É chamada de cidade rosa",
+            "Entra-se por um desfiladeiro estreito chamado Siq",
+            "Seu prédio mais famoso é o Tesouro",
+            "Uma cidade esculpida na rocha na Jordânia"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-076",
+      "level": "hard",
+      "word": "تاج محل",
+      "hints": [
+        "بناه شاه جهان",
+        "استغرق بناؤه أكثر من عشرين سنة",
+        "ضريح لزوجة الإمبراطور",
+        "مبني من الرخام الأبيض",
+        "أشهر معلم في الهند ورمز للحب"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Taj Mahal",
+          "hints": [
+            "Shah Jahan built it",
+            "It took over twenty years to build",
+            "A tomb for the emperor's wife",
+            "It is made of white marble",
+            "India's most famous landmark and a symbol of love"
+          ]
+        },
+        "pt": {
+          "word": "Taj Mahal",
+          "hints": [
+            "Shah Jahan o construiu",
+            "Levou mais de vinte anos para ser construído",
+            "Um mausoléu para a esposa do imperador",
+            "É feito de mármore branco",
+            "O monumento mais famoso da Índia e símbolo do amor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-077",
+      "level": "hard",
+      "word": "ألبرت أينشتاين",
+      "hints": [
+        "عُرض عليه يصير رئيس إسرائيل ورفض",
+        "أخذ نوبل على تفسير الظاهرة الكهروضوئية",
+        "معادلته الشهيرة E = mc²",
+        "صاحب النظرية النسبية",
+        "عالم فيزياء شعره أبيض منكوش واسمه صار يعني عبقري"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Albert Einstein",
+          "hints": [
+            "He was offered the presidency of Israel and refused",
+            "He won the Nobel for explaining the photoelectric effect",
+            "His famous equation is E = mc²",
+            "He came up with the theory of relativity",
+            "A physicist with wild white hair whose name means genius"
+          ]
+        },
+        "pt": {
+          "word": "Albert Einstein",
+          "hints": [
+            "Ofereceram-lhe a presidência de Israel e recusou",
+            "Ganhou o Nobel por explicar o efeito fotoelétrico",
+            "Sua famosa equação é E = mc²",
+            "Criou a teoria da relatividade",
+            "Físico de cabelo branco desgrenhado cujo nome virou sinônimo de gênio"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-078",
+      "level": "hard",
+      "word": "ابن سينا",
+      "hints": [
+        "ولد قرب بخارى",
+        "كتب الشفاء في الفلسفة",
+        "الغرب يعرفه باسم لاتيني",
+        "كتابه القانون في الطب دُرّس في أوروبا قرون",
+        "عالم مسلم يلقبونه الشيخ الرئيس وأبو الطب الحديث"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Avicenna",
+          "hints": [
+            "He was born near Bukhara",
+            "He wrote 'The Book of Healing' on philosophy",
+            "The West knows him by a Latin name",
+            "His Canon of Medicine was taught in Europe for centuries",
+            "A Muslim scholar called the father of modern medicine"
+          ]
+        },
+        "pt": {
+          "word": "Avicena",
+          "hints": [
+            "Nasceu perto de Bukhara",
+            "Escreveu 'O Livro da Cura' sobre filosofia",
+            "O Ocidente o conhece por um nome latino",
+            "Seu Cânone da Medicina foi ensinado na Europa por séculos",
+            "Sábio muçulmano chamado de pai da medicina moderna"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-079",
+      "level": "hard",
+      "word": "إسحاق نيوتن",
+      "hints": [
+        "كان مسؤول عن سك العملة في إنجلترا",
+        "اخترع التلسكوب العاكس",
+        "حلّل الضوء الأبيض لألوان بالمنشور",
+        "وضع قوانين الحركة الثلاثة",
+        "طاحت عليه تفاحة واكتشف الجاذبية"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Isaac Newton",
+          "hints": [
+            "He was in charge of England's Royal Mint",
+            "He invented the reflecting telescope",
+            "He split white light into colors with a prism",
+            "He set out the three laws of motion",
+            "An apple fell and he discovered gravity"
+          ]
+        },
+        "pt": {
+          "word": "Isaac Newton",
+          "hints": [
+            "Foi responsável pela Casa da Moeda da Inglaterra",
+            "Inventou o telescópio refletor",
+            "Decompôs a luz branca em cores com um prisma",
+            "Formulou as três leis do movimento",
+            "Uma maçã caiu e ele descobriu a gravidade"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-080",
+      "level": "hard",
+      "word": "توماس إديسون",
+      "hints": [
+        "كان أصم تقريبًا",
+        "سجّل أكثر من ألف براءة اختراع",
+        "اخترع الفونوغراف لتسجيل الصوت",
+        "قال: ما فشلت، اكتشفت عشرة آلاف طريقة ما تنفع",
+        "المخترع الأمريكي اللي طوّر المصباح الكهربائي"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Thomas Edison",
+          "hints": [
+            "He was almost deaf",
+            "He registered over a thousand patents",
+            "He invented the phonograph for recording sound",
+            "He said: I have not failed, I found 10,000 ways that won't work",
+            "The American inventor who developed the light bulb"
+          ]
+        },
+        "pt": {
+          "word": "Thomas Edison",
+          "hints": [
+            "Era quase surdo",
+            "Registrou mais de mil patentes",
+            "Inventou o fonógrafo para gravar som",
+            "Disse: não falhei, achei 10 mil maneiras que não funcionam",
+            "O inventor americano que desenvolveu a lâmpada"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-081",
+      "level": "hard",
+      "word": "الجاذبية",
+      "hints": [
+        "تخلي الوقت يمشي أبطأ قربها حسب أينشتاين",
+        "هي السبب في المد والجزر",
+        "تخلي الكواكب تدور حول الشمس",
+        "على القمر أضعف بست مرات",
+        "القوة اللي تخلي الأشياء تطيح على الأرض"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Gravity",
+          "hints": [
+            "Einstein said it makes time run slower",
+            "It causes the tides",
+            "It keeps the planets orbiting the sun",
+            "It is six times weaker on the moon",
+            "The force that makes things fall to the ground"
+          ]
+        },
+        "pt": {
+          "word": "Gravidade",
+          "hints": [
+            "Einstein disse que ela faz o tempo passar mais devagar",
+            "Ela causa as marés",
+            "Mantém os planetas girando em volta do sol",
+            "Na lua é seis vezes mais fraca",
+            "A força que faz as coisas caírem no chão"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-082",
+      "level": "hard",
+      "word": "الحمض النووي",
+      "hints": [
+        "روزاليند فرانكلين صوّرته بالأشعة السينية",
+        "شكله سلّم ملتوي",
+        "موجود في نواة كل خلية",
+        "يستخدمونه في تحديد الأب والتحقيقات الجنائية",
+        "فيه الشفرة الوراثية لكل كائن، اختصاره DNA"
+      ],
+      "i18n": {
+        "en": {
+          "word": "DNA",
+          "hints": [
+            "Rosalind Franklin photographed it with X-rays",
+            "It is shaped like a twisted ladder",
+            "It is in the nucleus of every cell",
+            "It is used in paternity tests and crime investigations",
+            "Holds the genetic code of every living thing"
+          ]
+        },
+        "pt": {
+          "word": "DNA",
+          "hints": [
+            "Rosalind Franklin o fotografou com raios X",
+            "Tem forma de escada torcida",
+            "Está no núcleo de cada célula",
+            "É usado em testes de paternidade e investigações criminais",
+            "Contém o código genético de todo ser vivo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-083",
+      "level": "hard",
+      "word": "الذكاء الاصطناعي",
+      "hints": [
+        "آلان تورنغ وضع له اختبار مشهور",
+        "مصطلحه ظهر في مؤتمر سنة 1956",
+        "يتعلم من كمية بيانات ضخمة",
+        "هزم بطل العالم في الشطرنج",
+        "برامج تفكر وتتكلم مثل الإنسان، مثل المساعدات الذكية"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Artificial intelligence",
+          "hints": [
+            "Alan Turing proposed a famous test for it",
+            "The term appeared at a 1956 conference",
+            "It learns from huge amounts of data",
+            "It beat the world chess champion",
+            "Programs that think and talk like humans, like smart assistants"
+          ]
+        },
+        "pt": {
+          "word": "Inteligência artificial",
+          "hints": [
+            "Alan Turing propôs um teste famoso para ela",
+            "O termo surgiu numa conferência de 1956",
+            "Aprende com enormes quantidades de dados",
+            "Venceu o campeão mundial de xadrez",
+            "Programas que pensam e falam como humanos, como assistentes inteligentes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-084",
+      "level": "hard",
+      "word": "القمر الصناعي",
+      "hints": [
+        "أوله اسمه سبوتنيك",
+        "فيه آلاف منه يدورون فوقنا الحين",
+        "يساعد في توقع الطقس",
+        "يوصّل لنا قنوات الدش وإشارة GPS",
+        "جهاز يطلقونه بصاروخ ويدور حول الأرض"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Satellite",
+          "hints": [
+            "The first one was called Sputnik",
+            "Thousands of them orbit above us now",
+            "It helps forecast the weather",
+            "It brings us dish TV channels and GPS signals",
+            "A device launched by rocket to orbit the Earth"
+          ]
+        },
+        "pt": {
+          "word": "Satélite",
+          "hints": [
+            "O primeiro se chamava Sputnik",
+            "Milhares deles orbitam acima de nós agora",
+            "Ajuda na previsão do tempo",
+            "Traz canais de TV por antena parabólica e sinal de GPS",
+            "Um aparelho lançado por foguete que orbita a Terra"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-085",
+      "level": "hard",
+      "word": "الأمازون",
+      "hints": [
+        "ما فيه ولا جسر يقطعه",
+        "فيه دلافين وردية",
+        "يحمل ماء أكثر من أي نهر ثاني",
+        "يمر بغابة يسمونها رئة الأرض",
+        "أكبر نهر في أمريكا الجنوبية وله اسم متجر مشهور"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Amazon River",
+          "hints": [
+            "No bridge crosses it",
+            "Pink dolphins live in it",
+            "It carries more water than any other river",
+            "It flows through a forest called the lungs of the Earth",
+            "South America's biggest river, shares its name with a famous store"
+          ]
+        },
+        "pt": {
+          "word": "Amazonas",
+          "hints": [
+            "Nenhuma ponte o atravessa",
+            "Golfinhos cor-de-rosa vivem nele",
+            "Leva mais água que qualquer outro rio",
+            "Passa por uma floresta chamada pulmão da Terra",
+            "O maior rio da América do Sul, com nome de loja famosa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-086",
+      "level": "hard",
+      "word": "البرتغال",
+      "hints": [
+        "فيها أقدم مكتبة ما زالت تشتغل في العالم",
+        "مشهورة بالفادو وبلاط الأزوليجو",
+        "منها انطلق فاسكو دا غاما للهند",
+        "لغتها صارت لغة البرازيل",
+        "عاصمتها لشبونة وبلد رونالدو"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Portugal",
+          "hints": [
+            "It has the world's oldest bookshop still operating",
+            "Famous for fado and azulejo tiles",
+            "Vasco da Gama sailed from there to India",
+            "Its language became Brazil's language",
+            "Capital Lisbon, Ronaldo's country"
+          ]
+        },
+        "pt": {
+          "word": "Portugal",
+          "hints": [
+            "Tem a livraria mais antiga do mundo ainda em funcionamento",
+            "Famosa pelo fado e pelos azulejos",
+            "Vasco da Gama partiu de lá para a Índia",
+            "Sua língua virou a língua do Brasil",
+            "Capital Lisboa, país do Ronaldo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-087",
+      "level": "hard",
+      "word": "أستراليا",
+      "hints": [
+        "فيها الحاجز المرجاني العظيم",
+        "عاصمتها كانبيرا مو سيدني",
+        "دولة وقارة في نفس الوقت",
+        "فيها دار أوبرا سيدني",
+        "بلد الكنغر والكوالا"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Australia",
+          "hints": [
+            "The Great Barrier Reef is there",
+            "Its capital is Canberra, not Sydney",
+            "It is both a country and a continent",
+            "The Sydney Opera House is there",
+            "The land of kangaroos and koalas"
+          ]
+        },
+        "pt": {
+          "word": "Austrália",
+          "hints": [
+            "Lá fica a Grande Barreira de Coral",
+            "Sua capital é Camberra, não Sydney",
+            "É país e continente ao mesmo tempo",
+            "Lá fica a Ópera de Sydney",
+            "A terra dos cangurus e coalas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-088",
+      "level": "hard",
+      "word": "الحرباء",
+      "hints": [
+        "لسانها أطول من جسمها",
+        "كل عين تتحرك لحالها",
+        "رجولها تمسك الأغصان مثل الملقط",
+        "تمشي ببطء شديد",
+        "زاحف يغير لونه"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Chameleon",
+          "hints": [
+            "Its tongue is longer than its body",
+            "Each eye moves on its own",
+            "Its feet grip branches like tongs",
+            "It moves very slowly",
+            "A reptile that changes its color"
+          ]
+        },
+        "pt": {
+          "word": "Camaleão",
+          "hints": [
+            "Sua língua é maior que o corpo",
+            "Cada olho se move sozinho",
+            "Seus pés agarram galhos como pinças",
+            "Anda muito devagar",
+            "Um réptil que muda de cor"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-089",
+      "level": "hard",
+      "word": "الألعاب الأولمبية",
+      "hints": [
+        "بدأت في اليونان القديمة قبل آلاف السنين",
+        "بيير دي كوبرتان أحياها من جديد",
+        "فيها شعلة تنتقل بين المدن",
+        "رمزها خمس حلقات ملونة",
+        "أكبر حدث رياضي كل أربع سنين بميداليات ذهبية"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Olympic Games",
+          "hints": [
+            "They began in ancient Greece thousands of years ago",
+            "Pierre de Coubertin revived them",
+            "A torch is carried from city to city",
+            "Its symbol is five colored rings",
+            "The biggest sports event every four years, with gold medals"
+          ]
+        },
+        "pt": {
+          "word": "Jogos Olímpicos",
+          "hints": [
+            "Começaram na Grécia antiga há milhares de anos",
+            "Pierre de Coubertin os reviveu",
+            "Uma tocha é levada de cidade em cidade",
+            "Seu símbolo são cinco anéis coloridos",
+            "O maior evento esportivo a cada quatro anos, com medalhas de ouro"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-090",
+      "level": "hard",
+      "word": "الفورمولا 1",
+      "hints": [
+        "مايكل شوماخر ولويس هاميلتون أبطالها بسبعة ألقاب",
+        "تغيير الكفرات فيها ياخذ ثانيتين",
+        "فيها سباق في جدة وأبوظبي والبحرين",
+        "فيراري من أشهر فرقها",
+        "أسرع سباق سيارات في العالم"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Formula 1",
+          "hints": [
+            "Schumacher and Hamilton each won it seven times",
+            "Tire changes take about two seconds",
+            "It has races in Jeddah, Abu Dhabi and Bahrain",
+            "Ferrari is one of its most famous teams",
+            "The fastest car racing series in the world"
+          ]
+        },
+        "pt": {
+          "word": "Fórmula 1",
+          "hints": [
+            "Schumacher e Hamilton venceram sete vezes cada",
+            "A troca de pneus leva cerca de dois segundos",
+            "Tem corridas em Jidá, Abu Dhabi e Bahrein",
+            "A Ferrari é uma de suas equipes mais famosas",
+            "A corrida de carros mais rápida do mundo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-091",
+      "level": "hard",
+      "word": "الغولف",
+      "hints": [
+        "انضربت كرته على سطح القمر",
+        "بدأ في اسكتلندا",
+        "تايغر وودز أشهر لاعبيه",
+        "ملعبه فيه 18 حفرة",
+        "نضرب كرة بيضاء صغيرة بعصا عشان تدخل الحفرة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Golf",
+          "hints": [
+            "Its ball was hit on the moon",
+            "It started in Scotland",
+            "Tiger Woods is its most famous player",
+            "Its course has 18 holes",
+            "You hit a small white ball with a club into a hole"
+          ]
+        },
+        "pt": {
+          "word": "Golfe",
+          "hints": [
+            "Sua bola foi tacada na lua",
+            "Começou na Escócia",
+            "Tiger Woods é seu jogador mais famoso",
+            "Seu campo tem 18 buracos",
+            "Bate-se uma bolinha branca com um taco até o buraco"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-092",
+      "level": "hard",
+      "word": "الكاميرا",
+      "hints": [
+        "ابن الهيثم شرح فكرة الغرفة المظلمة",
+        "زمان كانت تحتاج فيلم وتحميض",
+        "فيها عدسة وفلاش",
+        "صارت موجودة في كل جوال",
+        "نصوّر فيها صور وفيديو"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Camera",
+          "hints": [
+            "Ibn al-Haytham explained the 'dark room' principle",
+            "It used to need film and developing",
+            "It has a lens and a flash",
+            "Now it is in every phone",
+            "We take photos and videos with it"
+          ]
+        },
+        "pt": {
+          "word": "Câmera",
+          "hints": [
+            "Ibn al-Haytham explicou o princípio do 'quarto escuro'",
+            "Antes precisava de filme e revelação",
+            "Tem lente e flash",
+            "Agora está em todo celular",
+            "Tiramos fotos e vídeos com ela"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-093",
+      "level": "hard",
+      "word": "البيانو",
+      "hints": [
+        "اخترعه إيطالي اسمه كريستوفوري",
+        "في داخله مطارق صغيرة تضرب أوتار",
+        "بيتهوفن وموزارت كتبوا له مقطوعات",
+        "فيه 88 مفتاح",
+        "آلة موسيقية مفاتيحها بيضاء وسوداء"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Piano",
+          "hints": [
+            "An Italian named Cristofori invented it",
+            "Inside, small hammers strike strings",
+            "Beethoven and Mozart wrote pieces for it",
+            "It has 88 keys",
+            "An instrument with black and white keys"
+          ]
+        },
+        "pt": {
+          "word": "Piano",
+          "hints": [
+            "Um italiano chamado Cristofori o inventou",
+            "Por dentro, martelinhos batem nas cordas",
+            "Beethoven e Mozart compuseram para ele",
+            "Tem 88 teclas",
+            "Um instrumento de teclas brancas e pretas"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-094",
+      "level": "hard",
+      "word": "المجهر",
+      "hints": [
+        "ليفينهوك شاف فيه البكتيريا أول مرة",
+        "فيه نوع إلكتروني يكبّر ملايين المرات",
+        "نحط العينة على شريحة زجاج",
+        "موجود في مختبرات الأحياء",
+        "جهاز يكبّر الأشياء الصغيرة اللي ما نشوفها بالعين"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Microscope",
+          "hints": [
+            "Leeuwenhoek first saw bacteria through it",
+            "An electron version magnifies millions of times",
+            "You put the sample on a glass slide",
+            "It is found in biology labs",
+            "A device that enlarges tiny things we cannot see"
+          ]
+        },
+        "pt": {
+          "word": "Microscópio",
+          "hints": [
+            "Leeuwenhoek viu bactérias nele pela primeira vez",
+            "Uma versão eletrônica amplia milhões de vezes",
+            "Coloca-se a amostra numa lâmina de vidro",
+            "Fica nos laboratórios de biologia",
+            "Aparelho que amplia coisas minúsculas que não vemos"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-095",
+      "level": "hard",
+      "word": "التلسكوب",
+      "hints": [
+        "فيه واحد اسمه هابل يدور حول الأرض",
+        "جاليليو شاف فيه أقمار المشتري",
+        "فيه عدسات أو مرايا",
+        "يحطونه في المراصد",
+        "جهاز نشوف فيه النجوم والكواكب البعيدة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Telescope",
+          "hints": [
+            "One called Hubble orbits the Earth",
+            "Galileo saw Jupiter's moons through it",
+            "It uses lenses or mirrors",
+            "It is placed in observatories",
+            "A device to see distant stars and planets"
+          ]
+        },
+        "pt": {
+          "word": "Telescópio",
+          "hints": [
+            "Um chamado Hubble orbita a Terra",
+            "Galileu viu as luas de Júpiter com ele",
+            "Usa lentes ou espelhos",
+            "Fica nos observatórios",
+            "Aparelho para ver estrelas e planetas distantes"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-096",
+      "level": "hard",
+      "word": "كسوف الشمس",
+      "hints": [
+        "في الكلي منه تقدر تشوف هالة الشمس",
+        "فيه صلاة خاصة له",
+        "لازم نظارة خاصة عشان نشوفه",
+        "يصير النهار مظلم لدقائق",
+        "القمر يمر قدام الشمس ويغطيها"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Solar eclipse",
+          "hints": [
+            "In the total one you can see the sun's corona",
+            "There is a special prayer for it",
+            "You need special glasses to watch it",
+            "Daytime goes dark for a few minutes",
+            "The moon passes in front of the sun and covers it"
+          ]
+        },
+        "pt": {
+          "word": "Eclipse solar",
+          "hints": [
+            "No total dá para ver a coroa do sol",
+            "Há uma oração especial para ele",
+            "Precisa de óculos especiais para ver",
+            "O dia escurece por alguns minutos",
+            "A lua passa na frente do sol e o cobre"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-097",
+      "level": "hard",
+      "word": "الزلزال",
+      "hints": [
+        "نقيسه بمقياس ريختر",
+        "يصير بسبب حركة الصفائح",
+        "ممكن يسبب تسونامي",
+        "المباني تهتز وممكن تطيح",
+        "الأرض ترتجف فجأة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Earthquake",
+          "hints": [
+            "It is measured on the Richter scale",
+            "It is caused by moving tectonic plates",
+            "It can cause a tsunami",
+            "Buildings shake and may collapse",
+            "The ground suddenly shakes"
+          ]
+        },
+        "pt": {
+          "word": "Terremoto",
+          "hints": [
+            "É medido na escala Richter",
+            "É causado pelo movimento das placas tectônicas",
+            "Pode causar um tsunami",
+            "Os prédios tremem e podem desabar",
+            "O chão treme de repente"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-098",
+      "level": "hard",
+      "word": "الصحراء الكبرى",
+      "hints": [
+        "قبل آلاف السنين كانت خضراء وفيها بحيرات",
+        "رمالها توصل للأمازون مع الرياح",
+        "يعيش فيها الطوارق",
+        "تغطي أغلب شمال أفريقيا",
+        "أكبر منطقة رملية حارة في العالم"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Sahara Desert",
+          "hints": [
+            "Thousands of years ago it was green with lakes",
+            "Its dust reaches the Amazon with the wind",
+            "The Tuareg people live there",
+            "It covers most of North Africa",
+            "The largest hot sandy region in the world"
+          ]
+        },
+        "pt": {
+          "word": "Deserto do Saara",
+          "hints": [
+            "Há milhares de anos era verde e tinha lagos",
+            "Sua poeira chega à Amazônia com o vento",
+            "O povo tuaregue vive lá",
+            "Cobre a maior parte do norte da África",
+            "A maior região de areia quente do mundo"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-099",
+      "level": "hard",
+      "word": "محمد علي كلاي",
+      "hints": [
+        "رفض يشارك في حرب فيتنام وسحبوا لقبه",
+        "أشعل الشعلة الأولمبية في أتلانتا 1996",
+        "اسمه الأصلي كاسيوس كلاي",
+        "قال: أطير كالفراشة وألسع كالنحلة",
+        "أشهر ملاكم في التاريخ"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Muhammad Ali",
+          "hints": [
+            "He refused to fight in Vietnam and lost his title",
+            "He lit the Olympic flame in Atlanta 1996",
+            "His original name was Cassius Clay",
+            "He said: float like a butterfly, sting like a bee",
+            "The most famous boxer in history"
+          ]
+        },
+        "pt": {
+          "word": "Muhammad Ali",
+          "hints": [
+            "Recusou lutar no Vietnã e perdeu o título",
+            "Acendeu a pira olímpica em Atlanta 1996",
+            "Seu nome original era Cassius Clay",
+            "Disse: flutue como borboleta, ferroe como abelha",
+            "O boxeador mais famoso da história"
+          ]
+        }
+      }
+    },
+    {
+      "id": "kh-100",
+      "level": "hard",
+      "word": "الموناليزا",
+      "hints": [
+        "انسرقت سنة 1911 ورجعت بعد سنتين",
+        "محمية ورا زجاج مضاد للرصاص",
+        "معروضة في متحف اللوفر",
+        "رسمها ليوناردو دا فينشي",
+        "أشهر لوحة في العالم لامرأة تبتسم ابتسامة غامضة"
+      ],
+      "i18n": {
+        "en": {
+          "word": "Mona Lisa",
+          "hints": [
+            "It was stolen in 1911 and returned two years later",
+            "It is protected behind bulletproof glass",
+            "It hangs in the Louvre",
+            "Leonardo da Vinci painted it",
+            "The world's most famous painting of a woman with a mysterious smile"
+          ]
+        },
+        "pt": {
+          "word": "Mona Lisa",
+          "hints": [
+            "Foi roubada em 1911 e devolvida dois anos depois",
+            "Fica protegida atrás de vidro à prova de balas",
+            "Está exposta no Louvre",
+            "Leonardo da Vinci a pintou",
+            "A pintura mais famosa do mundo, de uma mulher com sorriso misterioso"
+          ]
+        }
+      }
+    }
+  ]
+}

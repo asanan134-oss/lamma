@@ -1,0 +1,147 @@
+{
+  "category": "movies",
+  "name": "أفلام ومسلسلات",
+  "type": "question",
+  "questions": [
+    {
+      "id": "movies-100-01",
+      "category": "movies",
+      "points": 100,
+      "question": "ما اسم الأسد الصغير بطل فيلم «الأسد الملك»؟",
+      "answer": "سيمبا"
+    },
+    {
+      "id": "movies-100-02",
+      "category": "movies",
+      "points": 100,
+      "question": "ما اسم دمية راعي البقر بطل فيلم «حكاية لعبة» (Toy Story)؟",
+      "answer": "وودي"
+    },
+    {
+      "id": "movies-100-03",
+      "category": "movies",
+      "points": 100,
+      "question": "ما اسم الفأر الشهير في رسوم ديزني؟",
+      "answer": "ميكي ماوس"
+    },
+    {
+      "id": "movies-100-04",
+      "category": "movies",
+      "points": 100,
+      "question": "ما لون الشخصية الكرتونية «شريك»؟",
+      "answer": "أخضر"
+    },
+    {
+      "id": "movies-100-05",
+      "category": "movies",
+      "points": 100,
+      "question": "ما اسم القط والفأر في الكرتون الشهير؟",
+      "answer": "توم وجيري"
+    },
+    {
+      "id": "movies-200-01",
+      "category": "movies",
+      "points": 200,
+      "question": "من أخرج فيلم «تايتانيك» عام 1997؟",
+      "answer": "جيمس كاميرون"
+    },
+    {
+      "id": "movies-200-02",
+      "category": "movies",
+      "points": 200,
+      "question": "ما المسلسل السعودي الكوميدي الشهير الذي قام ببطولته ناصر القصبي وعبدالله السدحان؟",
+      "answer": "طاش ما طاش"
+    },
+    {
+      "id": "movies-200-03",
+      "category": "movies",
+      "points": 200,
+      "question": "ما اسم السمكة البرتقالية المفقودة في فيلم «البحث عن نيمو»؟",
+      "answer": "نيمو"
+    },
+    {
+      "id": "movies-200-04",
+      "category": "movies",
+      "points": 200,
+      "question": "ما اسم الصبي الساحر بطل سلسلة أفلام شهيرة بنظارة وندبة على جبينه؟",
+      "answer": "هاري بوتر"
+    },
+    {
+      "id": "movies-200-05",
+      "category": "movies",
+      "points": 200,
+      "question": "ما اسم الكرتون الياباني عن لاعب كرة قدم اسمه ماجد؟",
+      "answer": "كابتن ماجد"
+    },
+    {
+      "id": "movies-300-01",
+      "category": "movies",
+      "points": 300,
+      "question": "ما فيلم مصطفى العقاد عام 1976 عن بداية الدعوة الإسلامية؟",
+      "answer": "الرسالة"
+    },
+    {
+      "id": "movies-300-02",
+      "category": "movies",
+      "points": 300,
+      "question": "ما الفيلم الذي فاز بـ 11 جائزة أوسكار عام 2004 وهو الجزء الأخير من ثلاثية؟",
+      "answer": "سيد الخواتم: عودة الملك"
+    },
+    {
+      "id": "movies-300-03",
+      "category": "movies",
+      "points": 300,
+      "question": "ما اسم البطل الخارق الأخضر الضخم في أفلام مارفل؟",
+      "answer": "هالك"
+    },
+    {
+      "id": "movies-300-04",
+      "category": "movies",
+      "points": 300,
+      "question": "ما اسم المسلسل الكرتوني الإسفنجي الذي يعيش في أناناسة تحت البحر؟",
+      "answer": "سبونج بوب"
+    },
+    {
+      "id": "movies-400-01",
+      "category": "movies",
+      "points": 400,
+      "question": "ما اسم الكوكب الصحراوي في رواية وفيلم «Dune»؟",
+      "answer": "أراكيس"
+    },
+    {
+      "id": "movies-400-02",
+      "category": "movies",
+      "points": 400,
+      "question": "من أدّى دور «الجوكر» في فيلم The Dark Knight عام 2008؟",
+      "answer": "هيث ليدجر"
+    },
+    {
+      "id": "movies-400-03",
+      "category": "movies",
+      "points": 400,
+      "question": "من أدى دور «جاك» في فيلم «تايتانيك»؟",
+      "answer": "ليوناردو دي كابريو"
+    },
+    {
+      "id": "movies-500-01",
+      "category": "movies",
+      "points": 500,
+      "question": "ما أول فيلم قدّمته السعودية رسميًا للمنافسة على أوسكار أفضل فيلم أجنبي؟",
+      "answer": "وجدة"
+    },
+    {
+      "id": "movies-500-02",
+      "category": "movies",
+      "points": 500,
+      "question": "ما الاستوديو الياباني الذي أنتج فيلم «المخطوفة» (Spirited Away)؟",
+      "answer": "استوديو جيبلي"
+    },
+    {
+      "id": "movies-500-03",
+      "category": "movies",
+      "points": 500,
+      "question": "ما اسم المدينة الخيالية التي يحميها باتمان؟",
+      "answer": "غوثام"
+    }
+  ]
+}

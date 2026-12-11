@@ -1,0 +1,147 @@
+{
+  "category": "islamic",
+  "name": "ثقافة إسلامية",
+  "type": "question",
+  "questions": [
+    {
+      "id": "islamic-100-01",
+      "category": "islamic",
+      "points": 100,
+      "question": "كم عدد أركان الإسلام؟",
+      "answer": "5 أركان"
+    },
+    {
+      "id": "islamic-100-02",
+      "category": "islamic",
+      "points": 100,
+      "question": "ما أطول سورة في القرآن الكريم؟",
+      "answer": "سورة البقرة"
+    },
+    {
+      "id": "islamic-100-03",
+      "category": "islamic",
+      "points": 100,
+      "question": "ما أول سورة في القرآن الكريم؟",
+      "answer": "سورة الفاتحة"
+    },
+    {
+      "id": "islamic-100-04",
+      "category": "islamic",
+      "points": 100,
+      "question": "كم عدد الصلوات المفروضة في اليوم؟",
+      "answer": "5 صلوات"
+    },
+    {
+      "id": "islamic-100-05",
+      "category": "islamic",
+      "points": 100,
+      "question": "ما قبلة المسلمين في الصلاة؟",
+      "answer": "الكعبة المشرفة"
+    },
+    {
+      "id": "islamic-200-01",
+      "category": "islamic",
+      "points": 200,
+      "question": "كم عدد سور القرآن الكريم؟",
+      "answer": "114 سورة"
+    },
+    {
+      "id": "islamic-200-02",
+      "category": "islamic",
+      "points": 200,
+      "question": "ما السورة التي لا تبدأ بالبسملة؟",
+      "answer": "سورة التوبة"
+    },
+    {
+      "id": "islamic-200-03",
+      "category": "islamic",
+      "points": 200,
+      "question": "ما آخر سورة في القرآن الكريم؟",
+      "answer": "سورة الناس"
+    },
+    {
+      "id": "islamic-200-04",
+      "category": "islamic",
+      "points": 200,
+      "question": "كم عدد أركان الإيمان؟",
+      "answer": "6 أركان"
+    },
+    {
+      "id": "islamic-200-05",
+      "category": "islamic",
+      "points": 200,
+      "question": "ما اسم والدة النبي محمد ﷺ؟",
+      "answer": "آمنة بنت وهب"
+    },
+    {
+      "id": "islamic-300-01",
+      "category": "islamic",
+      "points": 300,
+      "question": "من أول من أسلم من الصبيان؟",
+      "answer": "علي بن أبي طالب رضي الله عنه"
+    },
+    {
+      "id": "islamic-300-02",
+      "category": "islamic",
+      "points": 300,
+      "question": "في أي سنة هجرية وقعت غزوة بدر؟",
+      "answer": "السنة الثانية للهجرة"
+    },
+    {
+      "id": "islamic-300-03",
+      "category": "islamic",
+      "points": 300,
+      "question": "ما اسم الغار الذي نزل فيه الوحي أول مرة؟",
+      "answer": "غار حراء"
+    },
+    {
+      "id": "islamic-300-04",
+      "category": "islamic",
+      "points": 300,
+      "question": "من النبي الذي ابتلعه الحوت؟",
+      "answer": "يونس عليه السلام"
+    },
+    {
+      "id": "islamic-400-01",
+      "category": "islamic",
+      "points": 400,
+      "question": "من الصحابي الملقب بـ«أمين هذه الأمة»؟",
+      "answer": "أبو عبيدة بن الجراح رضي الله عنه"
+    },
+    {
+      "id": "islamic-400-02",
+      "category": "islamic",
+      "points": 400,
+      "question": "ما السورة التي تحتوي على بسملتين؟",
+      "answer": "سورة النمل"
+    },
+    {
+      "id": "islamic-400-03",
+      "category": "islamic",
+      "points": 400,
+      "question": "ما السورة التي تسمى «قلب القرآن»؟",
+      "answer": "سورة يس"
+    },
+    {
+      "id": "islamic-500-01",
+      "category": "islamic",
+      "points": 500,
+      "question": "من الصحابي الذي اهتز لموته عرش الرحمن؟",
+      "answer": "سعد بن معاذ رضي الله عنه"
+    },
+    {
+      "id": "islamic-500-02",
+      "category": "islamic",
+      "points": 500,
+      "question": "ما اسم الصحابي الذي كتب الوحي وجمع القرآن في عهد أبي بكر رضي الله عنه؟",
+      "answer": "زيد بن ثابت رضي الله عنه"
+    },
+    {
+      "id": "islamic-500-03",
+      "category": "islamic",
+      "points": 500,
+      "question": "ما السورة التي تعدل ثلث القرآن؟",
+      "answer": "سورة الإخلاص"
+    }
+  ]
+}

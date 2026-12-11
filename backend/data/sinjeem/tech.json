@@ -1,0 +1,147 @@
+{
+  "category": "tech",
+  "name": "تقنية",
+  "type": "question",
+  "questions": [
+    {
+      "id": "tech-100-01",
+      "category": "tech",
+      "points": 100,
+      "question": "ما الشركة المصنعة لهواتف آيفون؟",
+      "answer": "أبل"
+    },
+    {
+      "id": "tech-100-02",
+      "category": "tech",
+      "points": 100,
+      "question": "ما الاختصار الإنجليزي لـ«وحدة المعالجة المركزية»؟",
+      "answer": "CPU"
+    },
+    {
+      "id": "tech-100-03",
+      "category": "tech",
+      "points": 100,
+      "question": "ما اسم محرك البحث الأشهر في العالم؟",
+      "answer": "جوجل"
+    },
+    {
+      "id": "tech-100-04",
+      "category": "tech",
+      "points": 100,
+      "question": "ما التطبيق المشهور بالرسائل والشعار الأخضر؟",
+      "answer": "واتساب"
+    },
+    {
+      "id": "tech-100-05",
+      "category": "tech",
+      "points": 100,
+      "question": "ما الجهاز الذي نستخدمه لتحريك المؤشر على شاشة الكمبيوتر؟",
+      "answer": "الفأرة (الماوس)"
+    },
+    {
+      "id": "tech-200-01",
+      "category": "tech",
+      "points": 200,
+      "question": "من أسس شركة مايكروسوفت مع بول ألن؟",
+      "answer": "بيل غيتس"
+    },
+    {
+      "id": "tech-200-02",
+      "category": "tech",
+      "points": 200,
+      "question": "ما لغة البرمجة التي سُمّيت على اسم فرقة كوميدية بريطانية؟",
+      "answer": "بايثون"
+    },
+    {
+      "id": "tech-200-03",
+      "category": "tech",
+      "points": 200,
+      "question": "ما اسم منصة الفيديو الأشهر المملوكة لجوجل؟",
+      "answer": "يوتيوب"
+    },
+    {
+      "id": "tech-200-04",
+      "category": "tech",
+      "points": 200,
+      "question": "ما الاختصار المستخدم للشبكة اللاسلكية في البيت؟",
+      "answer": "Wi-Fi (واي فاي)"
+    },
+    {
+      "id": "tech-200-05",
+      "category": "tech",
+      "points": 200,
+      "question": "ما اسم المساعد الصوتي في أجهزة أبل؟",
+      "answer": "سيري"
+    },
+    {
+      "id": "tech-300-01",
+      "category": "tech",
+      "points": 300,
+      "question": "كم «بت» في البايت الواحد؟",
+      "answer": "8"
+    },
+    {
+      "id": "tech-300-02",
+      "category": "tech",
+      "points": 300,
+      "question": "ما نظام تشغيل الهواتف الذي تطوره جوجل؟",
+      "answer": "أندرويد"
+    },
+    {
+      "id": "tech-300-03",
+      "category": "tech",
+      "points": 300,
+      "question": "ما الشركة التي تصنع جهاز الألعاب «إكس بوكس»؟",
+      "answer": "مايكروسوفت"
+    },
+    {
+      "id": "tech-300-04",
+      "category": "tech",
+      "points": 300,
+      "question": "ماذا يعني اختصار USB بالعربي تقريبًا؟",
+      "answer": "الناقل التسلسلي العام"
+    },
+    {
+      "id": "tech-400-01",
+      "category": "tech",
+      "points": 400,
+      "question": "ماذا يعني الاختصار HTTP؟",
+      "answer": "بروتوكول نقل النص التشعبي (Hypertext Transfer Protocol)"
+    },
+    {
+      "id": "tech-400-02",
+      "category": "tech",
+      "points": 400,
+      "question": "في أي عام تأسست شركة جوجل؟",
+      "answer": "1998"
+    },
+    {
+      "id": "tech-400-03",
+      "category": "tech",
+      "points": 400,
+      "question": "ما اسم الذاكرة المؤقتة في الكمبيوتر التي تُمسح عند إطفائه؟",
+      "answer": "الرام (RAM)"
+    },
+    {
+      "id": "tech-500-01",
+      "category": "tech",
+      "points": 500,
+      "question": "كم عدد العناوين الممكنة في IPv4 تقريبًا؟",
+      "answer": "نحو 4.3 مليار عنوان (2 أس 32)"
+    },
+    {
+      "id": "tech-500-02",
+      "category": "tech",
+      "points": 500,
+      "question": "ما اسم متصفح الويب الرسومي الذي انتشر عام 1993 ومهّد لانتشار الإنترنت؟",
+      "answer": "موزاييك (Mosaic)"
+    },
+    {
+      "id": "tech-500-03",
+      "category": "tech",
+      "points": 500,
+      "question": "ما اسم لغة البرمجة التي تشغّل التفاعل في صفحات الويب داخل المتصفح؟",
+      "answer": "جافاسكربت"
+    }
+  ]
+}

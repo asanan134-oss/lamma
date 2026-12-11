@@ -1,0 +1,147 @@
+{
+  "category": "football",
+  "name": "كرة القدم",
+  "type": "question",
+  "questions": [
+    {
+      "id": "football-100-01",
+      "category": "football",
+      "points": 100,
+      "question": "كم لاعبًا لكل فريق داخل الملعب في مباراة كرة القدم؟",
+      "answer": "11 لاعبًا"
+    },
+    {
+      "id": "football-100-02",
+      "category": "football",
+      "points": 100,
+      "question": "ما الدولة التي استضافت كأس العالم 2022؟",
+      "answer": "قطر"
+    },
+    {
+      "id": "football-100-03",
+      "category": "football",
+      "points": 100,
+      "question": "كم مدة مباراة كرة القدم الأصلية بدون وقت إضافي؟",
+      "answer": "90 دقيقة"
+    },
+    {
+      "id": "football-100-04",
+      "category": "football",
+      "points": 100,
+      "question": "ما لون البطاقة التي تعني طرد اللاعب؟",
+      "answer": "الحمراء"
+    },
+    {
+      "id": "football-100-05",
+      "category": "football",
+      "points": 100,
+      "question": "من اللاعب الأرجنتيني الذي قاد بلاده للفوز بكأس العالم 2022؟",
+      "answer": "ليونيل ميسي"
+    },
+    {
+      "id": "football-200-01",
+      "category": "football",
+      "points": 200,
+      "question": "من هو الهداف التاريخي لبطولات كأس العالم؟",
+      "answer": "ميروسلاف كلوزه (16 هدفًا)"
+    },
+    {
+      "id": "football-200-02",
+      "category": "football",
+      "points": 200,
+      "question": "ما النادي الإسباني الملقب بـ«الملكي»؟",
+      "answer": "ريال مدريد"
+    },
+    {
+      "id": "football-200-03",
+      "category": "football",
+      "points": 200,
+      "question": "ما النادي الإنجليزي الذي يلعب فيه المصري محمد صلاح؟",
+      "answer": "ليفربول"
+    },
+    {
+      "id": "football-200-04",
+      "category": "football",
+      "points": 200,
+      "question": "من أي دولة اللاعب كريستيانو رونالدو؟",
+      "answer": "البرتغال"
+    },
+    {
+      "id": "football-200-05",
+      "category": "football",
+      "points": 200,
+      "question": "ما المنتخب الذي فاز بكأس العالم 2018؟",
+      "answer": "فرنسا"
+    },
+    {
+      "id": "football-300-01",
+      "category": "football",
+      "points": 300,
+      "question": "ما المنتخب الذي فاز بأول نسخة من كأس العالم عام 1930؟",
+      "answer": "الأوروغواي"
+    },
+    {
+      "id": "football-300-02",
+      "category": "football",
+      "points": 300,
+      "question": "في أي عام شارك المنتخب السعودي لأول مرة في كأس العالم؟",
+      "answer": "1994"
+    },
+    {
+      "id": "football-300-03",
+      "category": "football",
+      "points": 300,
+      "question": "ما المنتخب الذي هزمته السعودية 2-1 في افتتاح مشوارها بكأس العالم 2022؟",
+      "answer": "الأرجنتين"
+    },
+    {
+      "id": "football-300-04",
+      "category": "football",
+      "points": 300,
+      "question": "ما النادي الإسباني الذي لعب فيه ميسي معظم مسيرته؟",
+      "answer": "برشلونة"
+    },
+    {
+      "id": "football-400-01",
+      "category": "football",
+      "points": 400,
+      "question": "من سجّل هدف السعودية الشهير في مرمى بلجيكا في كأس العالم 1994؟",
+      "answer": "سعيد العويران"
+    },
+    {
+      "id": "football-400-02",
+      "category": "football",
+      "points": 400,
+      "question": "ما المنتخب الوحيد الذي شارك في جميع نسخ كأس العالم؟",
+      "answer": "البرازيل"
+    },
+    {
+      "id": "football-400-03",
+      "category": "football",
+      "points": 400,
+      "question": "كم مرة فاز المنتخب البرازيلي بكأس العالم؟",
+      "answer": "5 مرات"
+    },
+    {
+      "id": "football-500-01",
+      "category": "football",
+      "points": 500,
+      "question": "من المدرب الذي قاد اليونان للفوز ببطولة أمم أوروبا 2004؟",
+      "answer": "أوتو ريهاغل"
+    },
+    {
+      "id": "football-500-02",
+      "category": "football",
+      "points": 500,
+      "question": "كم مرة فاز المنتخب الإيطالي بكأس العالم؟",
+      "answer": "4 مرات (1934، 1938، 1982، 2006)"
+    },
+    {
+      "id": "football-500-03",
+      "category": "football",
+      "points": 500,
+      "question": "ما النادي الذي يملك أكبر عدد من ألقاب دوري أبطال أوروبا؟",
+      "answer": "ريال مدريد"
+    }
+  ]
+}

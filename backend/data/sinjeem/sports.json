@@ -1,0 +1,147 @@
+{
+  "category": "sports",
+  "name": "رياضة",
+  "type": "question",
+  "questions": [
+    {
+      "id": "sports-100-01",
+      "category": "sports",
+      "points": 100,
+      "question": "كم عدد لاعبي فريق كرة السلة داخل الملعب؟",
+      "answer": "5 لاعبين"
+    },
+    {
+      "id": "sports-100-02",
+      "category": "sports",
+      "points": 100,
+      "question": "في أي لعبة تُقال عبارة «كش ملك»؟",
+      "answer": "الشطرنج"
+    },
+    {
+      "id": "sports-100-03",
+      "category": "sports",
+      "points": 100,
+      "question": "في أي رياضة يُستخدم المضرب والشبكة والكرة الصفراء الصغيرة؟",
+      "answer": "التنس"
+    },
+    {
+      "id": "sports-100-04",
+      "category": "sports",
+      "points": 100,
+      "question": "ما الرياضة التي يلعبها الملاكم محمد علي كلاي؟",
+      "answer": "الملاكمة"
+    },
+    {
+      "id": "sports-100-05",
+      "category": "sports",
+      "points": 100,
+      "question": "كم عدد اللاعبين في فريق كرة اليد داخل الملعب؟",
+      "answer": "7 لاعبين"
+    },
+    {
+      "id": "sports-200-01",
+      "category": "sports",
+      "points": 200,
+      "question": "كل كم سنة تقام الألعاب الأولمبية الصيفية؟",
+      "answer": "كل 4 سنوات"
+    },
+    {
+      "id": "sports-200-02",
+      "category": "sports",
+      "points": 200,
+      "question": "كم طول سباق الماراثون؟",
+      "answer": "42.195 كيلومترًا"
+    },
+    {
+      "id": "sports-200-03",
+      "category": "sports",
+      "points": 200,
+      "question": "ما لون الحزام الأعلى عادة في الكاراتيه؟",
+      "answer": "الأسود"
+    },
+    {
+      "id": "sports-200-04",
+      "category": "sports",
+      "points": 200,
+      "question": "كم عدد حلقات العلم الأولمبي؟",
+      "answer": "5 حلقات"
+    },
+    {
+      "id": "sports-200-05",
+      "category": "sports",
+      "points": 200,
+      "question": "في أي رياضة يُستخدم مصطلح «الضربة القاضية»؟",
+      "answer": "الملاكمة"
+    },
+    {
+      "id": "sports-300-01",
+      "category": "sports",
+      "points": 300,
+      "question": "من صاحب الرقم القياسي العالمي في سباق 100 متر؟",
+      "answer": "يوسين بولت (9.58 ثانية)"
+    },
+    {
+      "id": "sports-300-02",
+      "category": "sports",
+      "points": 300,
+      "question": "في أي مدينة أقيمت أول ألعاب أولمبية حديثة عام 1896؟",
+      "answer": "أثينا"
+    },
+    {
+      "id": "sports-300-03",
+      "category": "sports",
+      "points": 300,
+      "question": "كم نقطة تُحسب للرمية من خارج القوس في كرة السلة؟",
+      "answer": "3 نقاط"
+    },
+    {
+      "id": "sports-300-04",
+      "category": "sports",
+      "points": 300,
+      "question": "في أي دولة أقيمت الألعاب الأولمبية 2020 (التي أُجلت لعام 2021)؟",
+      "answer": "اليابان (طوكيو)"
+    },
+    {
+      "id": "sports-400-01",
+      "category": "sports",
+      "points": 400,
+      "question": "كم عدد لاعبي فريق الكريكيت؟",
+      "answer": "11 لاعبًا"
+    },
+    {
+      "id": "sports-400-02",
+      "category": "sports",
+      "points": 400,
+      "question": "ما الرياضة التي تُلعب على ظهور الخيل بمضرب وكرة وتتكون من أشواط تسمى «تشكرز»؟",
+      "answer": "البولو"
+    },
+    {
+      "id": "sports-400-03",
+      "category": "sports",
+      "points": 400,
+      "question": "كم عدد قطع الشطرنج لكل لاعب في بداية المباراة؟",
+      "answer": "16 قطعة"
+    },
+    {
+      "id": "sports-500-01",
+      "category": "sports",
+      "points": 500,
+      "question": "ما أقدم بطولات الغراند سلام في التنس؟",
+      "answer": "ويمبلدون (1877)"
+    },
+    {
+      "id": "sports-500-02",
+      "category": "sports",
+      "points": 500,
+      "question": "كم ميدالية ذهبية أولمبية حققها السباح مايكل فيلبس؟",
+      "answer": "23 ميدالية"
+    },
+    {
+      "id": "sports-500-03",
+      "category": "sports",
+      "points": 500,
+      "question": "في أي مدينة ستقام الألعاب الأولمبية الصيفية 2028؟",
+      "answer": "لوس أنجلوس"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "category": "general",
+  "name": "معلومات عامة",
+  "type": "question",
+  "questions": [
+    {
+      "id": "general-100-01",
+      "category": "general",
+      "points": 100,
+      "question": "كم عدد أيام السنة الكبيسة؟",
+      "answer": "366 يومًا"
+    },
+    {
+      "id": "general-100-02",
+      "category": "general",
+      "points": 100,
+      "question": "ما لون «الصندوق الأسود» في الطائرات فعليًا؟",
+      "answer": "برتقالي"
+    },
+    {
+      "id": "general-100-03",
+      "category": "general",
+      "points": 100,
+      "question": "كم عدد أيام الأسبوع؟",
+      "answer": "7 أيام"
+    },
+    {
+      "id": "general-100-04",
+      "category": "general",
+      "points": 100,
+      "question": "كم عدد ساعات اليوم؟",
+      "answer": "24 ساعة"
+    },
+    {
+      "id": "general-100-05",
+      "category": "general",
+      "points": 100,
+      "question": "ما لون السماء في يوم صافٍ؟",
+      "answer": "أزرق"
+    },
+    {
+      "id": "general-200-01",
+      "category": "general",
+      "points": 200,
+      "question": "ما العملة الرسمية لليابان؟",
+      "answer": "الين"
+    },
+    {
+      "id": "general-200-02",
+      "category": "general",
+      "points": 200,
+      "question": "كم عدد الدول الأعضاء في مجلس التعاون الخليجي؟",
+      "answer": "6 دول"
+    },
+    {
+      "id": "general-200-03",
+      "category": "general",
+      "points": 200,
+      "question": "ما الشهر الهجري الذي يصوم فيه المسلمون؟",
+      "answer": "رمضان"
+    },
+    {
+      "id": "general-200-04",
+      "category": "general",
+      "points": 200,
+      "question": "كم دقيقة في الساعة؟",
+      "answer": "60 دقيقة"
+    },
+    {
+      "id": "general-200-05",
+      "category": "general",
+      "points": 200,
+      "question": "ما الآلة التي نقيس بها درجة الحرارة؟",
+      "answer": "الترمومتر (ميزان الحرارة)"
+    },
+    {
+      "id": "general-300-01",
+      "category": "general",
+      "points": 300,
+      "question": "ما المعدن الأكثر وفرة في القشرة الأرضية؟",
+      "answer": "الألمنيوم"
+    },
+    {
+      "id": "general-300-02",
+      "category": "general",
+      "points": 300,
+      "question": "ما أطول نهر في أوروبا؟",
+      "answer": "نهر الفولغا"
+    },
+    {
+      "id": "general-300-03",
+      "category": "general",
+      "points": 300,
+      "question": "كم لونًا في قوس قزح؟",
+      "answer": "7 ألوان"
+    },
+    {
+      "id": "general-300-04",
+      "category": "general",
+      "points": 300,
+      "question": "ما الحيوان المرسوم على شعار شركة فيراري؟",
+      "answer": "الحصان"
+    },
+    {
+      "id": "general-400-01",
+      "category": "general",
+      "points": 400,
+      "question": "ما اللغة الرسمية في البرازيل؟",
+      "answer": "البرتغالية"
+    },
+    {
+      "id": "general-400-02",
+      "category": "general",
+      "points": 400,
+      "question": "كم عدد المفاتيح في البيانو القياسي؟",
+      "answer": "88 مفتاحًا"
+    },
+    {
+      "id": "general-400-03",
+      "category": "general",
+      "points": 400,
+      "question": "ما أكثر لغة يتحدثها الناس كلغة أم في العالم؟",
+      "answer": "الصينية (الماندرين)"
+    },
+    {
+      "id": "general-500-01",
+      "category": "general",
+      "points": 500,
+      "question": "ما الدولة صاحبة أكبر عدد من المناطق الزمنية في العالم (مع أقاليمها)؟",
+      "answer": "فرنسا (12 منطقة زمنية)"
+    },
+    {
+      "id": "general-500-02",
+      "category": "general",
+      "points": 500,
+      "question": "ما أقدم جامعة ما زالت تعمل في العالم بحسب موسوعة غينيس؟",
+      "answer": "جامعة القرويين في فاس"
+    },
+    {
+      "id": "general-500-03",
+      "category": "general",
+      "points": 500,
+      "question": "كم سنة في القرن الواحد؟ وكم في الألفية؟",
+      "answer": "100 سنة، و1000 سنة"
+    }
+  ]
+}

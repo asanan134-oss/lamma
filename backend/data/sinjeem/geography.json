@@ -1,0 +1,147 @@
+{
+  "category": "geography",
+  "name": "جغرافيا",
+  "type": "question",
+  "questions": [
+    {
+      "id": "geography-100-01",
+      "category": "geography",
+      "points": 100,
+      "question": "ما أكبر قارة في العالم مساحة؟",
+      "answer": "آسيا"
+    },
+    {
+      "id": "geography-100-02",
+      "category": "geography",
+      "points": 100,
+      "question": "ما أكبر محيط في العالم؟",
+      "answer": "المحيط الهادئ"
+    },
+    {
+      "id": "geography-100-03",
+      "category": "geography",
+      "points": 100,
+      "question": "في أي قارة تقع مصر؟",
+      "answer": "أفريقيا"
+    },
+    {
+      "id": "geography-100-04",
+      "category": "geography",
+      "points": 100,
+      "question": "ما البحر الذي يقع غرب السعودية؟",
+      "answer": "البحر الأحمر"
+    },
+    {
+      "id": "geography-100-05",
+      "category": "geography",
+      "points": 100,
+      "question": "ما الدولة التي فيها برج إيفل؟",
+      "answer": "فرنسا"
+    },
+    {
+      "id": "geography-200-01",
+      "category": "geography",
+      "points": 200,
+      "question": "ما أطول نهر في العالم بحسب أغلب المصادر؟",
+      "answer": "نهر النيل"
+    },
+    {
+      "id": "geography-200-02",
+      "category": "geography",
+      "points": 200,
+      "question": "ما أعلى قمة جبلية في العالم؟",
+      "answer": "إيفرست"
+    },
+    {
+      "id": "geography-200-03",
+      "category": "geography",
+      "points": 200,
+      "question": "ما النهر الذي يمر في العراق مع دجلة؟",
+      "answer": "الفرات"
+    },
+    {
+      "id": "geography-200-04",
+      "category": "geography",
+      "points": 200,
+      "question": "ما أكبر دولة في العالم مساحة؟",
+      "answer": "روسيا"
+    },
+    {
+      "id": "geography-200-05",
+      "category": "geography",
+      "points": 200,
+      "question": "في أي دولة يقع سور الصين العظيم؟",
+      "answer": "الصين"
+    },
+    {
+      "id": "geography-300-01",
+      "category": "geography",
+      "points": 300,
+      "question": "ما أكبر صحراء رملية متصلة في العالم؟",
+      "answer": "الربع الخالي"
+    },
+    {
+      "id": "geography-300-02",
+      "category": "geography",
+      "points": 300,
+      "question": "ما الدولة التي سُمّيت باسم خط الاستواء؟",
+      "answer": "الإكوادور"
+    },
+    {
+      "id": "geography-300-03",
+      "category": "geography",
+      "points": 300,
+      "question": "ما القارة التي تقع فيها البرازيل؟",
+      "answer": "أمريكا الجنوبية"
+    },
+    {
+      "id": "geography-300-04",
+      "category": "geography",
+      "points": 300,
+      "question": "ما المضيق الذي يفصل بين المغرب وإسبانيا؟",
+      "answer": "مضيق جبل طارق"
+    },
+    {
+      "id": "geography-400-01",
+      "category": "geography",
+      "points": 400,
+      "question": "ما أصغر دولة في العالم مساحة؟",
+      "answer": "الفاتيكان"
+    },
+    {
+      "id": "geography-400-02",
+      "category": "geography",
+      "points": 400,
+      "question": "ما المسطح المائي الذي يقع عند أخفض نقطة على اليابسة؟",
+      "answer": "البحر الميت"
+    },
+    {
+      "id": "geography-400-03",
+      "category": "geography",
+      "points": 400,
+      "question": "ما الدولة الأكثر سكانًا في العالم حاليًا؟",
+      "answer": "الهند"
+    },
+    {
+      "id": "geography-500-01",
+      "category": "geography",
+      "points": 500,
+      "question": "ما الدولة التي تملك أطول ساحل في العالم؟",
+      "answer": "كندا"
+    },
+    {
+      "id": "geography-500-02",
+      "category": "geography",
+      "points": 500,
+      "question": "ما أعمق بحيرة في العالم؟",
+      "answer": "بحيرة بايكال"
+    },
+    {
+      "id": "geography-500-03",
+      "category": "geography",
+      "points": 500,
+      "question": "ما أعلى قمة جبلية في أفريقيا؟",
+      "answer": "كليمنجارو"
+    }
+  ]
+}

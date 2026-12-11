@@ -1,0 +1,167 @@
+{
+  "category": "challenges",
+  "name": "تحديات خفيفة",
+  "type": "challenge",
+  "questions": [
+    {
+      "id": "challenges-100-01",
+      "category": "challenges",
+      "points": 100,
+      "question": "اذكر 5 دول عربية خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: السعودية، مصر، الأردن، الكويت، المغرب"
+    },
+    {
+      "id": "challenges-100-02",
+      "category": "challenges",
+      "points": 100,
+      "question": "اذكر 5 ألوان خلال 5 ثوانٍ",
+      "seconds": 5,
+      "answer": "مثل: أحمر، أزرق، أخضر، أصفر، أسود"
+    },
+    {
+      "id": "challenges-100-03",
+      "category": "challenges",
+      "points": 100,
+      "question": "اذكر 5 أسماء أولاد خلال 5 ثوانٍ",
+      "seconds": 5,
+      "answer": "مثل: محمد، أحمد، خالد، فهد، علي"
+    },
+    {
+      "id": "challenges-100-04",
+      "category": "challenges",
+      "points": 100,
+      "question": "اذكر 4 أيام من أيام الأسبوع خلال 5 ثوانٍ",
+      "seconds": 5,
+      "answer": "مثل: السبت، الأحد، الاثنين، الثلاثاء"
+    },
+    {
+      "id": "challenges-100-05",
+      "category": "challenges",
+      "points": 100,
+      "question": "عُدّ من 1 إلى 15 خلال 5 ثوانٍ",
+      "seconds": 5,
+      "answer": "1، 2، 3 ... 15 بدون أخطاء"
+    },
+    {
+      "id": "challenges-200-01",
+      "category": "challenges",
+      "points": 200,
+      "question": "اذكر 6 فواكه خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: تفاح، موز، برتقال، عنب، رمان، مانجو"
+    },
+    {
+      "id": "challenges-200-02",
+      "category": "challenges",
+      "points": 200,
+      "question": "عُدّ تنازليًا من 20 إلى 1 خلال 8 ثوانٍ",
+      "seconds": 8,
+      "answer": "20، 19، 18 ... 1 بدون أخطاء"
+    },
+    {
+      "id": "challenges-200-03",
+      "category": "challenges",
+      "points": 200,
+      "question": "اذكر 6 خضروات خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: طماطم، خيار، جزر، بصل، بطاطس، خس"
+    },
+    {
+      "id": "challenges-200-04",
+      "category": "challenges",
+      "points": 200,
+      "question": "اذكر 5 أنواع سيارات خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: تويوتا، هيونداي، نيسان، فورد، مرسيدس"
+    },
+    {
+      "id": "challenges-200-05",
+      "category": "challenges",
+      "points": 200,
+      "question": "اذكر 6 حيوانات تعيش في الغابة خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: أسد، نمر، فيل، قرد، زرافة، دب"
+    },
+    {
+      "id": "challenges-300-01",
+      "category": "challenges",
+      "points": 300,
+      "question": "اذكر 8 عواصم عربية خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: الرياض، القاهرة، عمّان، بغداد، دمشق، الدوحة، مسقط، تونس"
+    },
+    {
+      "id": "challenges-300-02",
+      "category": "challenges",
+      "points": 300,
+      "question": "اذكر 6 حيوانات تعيش في البحر خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: حوت، قرش، أخطبوط، دلفين، سلطعون، فقمة"
+    },
+    {
+      "id": "challenges-300-03",
+      "category": "challenges",
+      "points": 300,
+      "question": "اذكر 6 مهن خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: طبيب، مهندس، معلم، طيار، شرطي، نجار"
+    },
+    {
+      "id": "challenges-300-04",
+      "category": "challenges",
+      "points": 300,
+      "question": "اذكر 5 لاعبي كرة قدم مشهورين خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: ميسي، رونالدو، محمد صلاح، نيمار، مبابي"
+    },
+    {
+      "id": "challenges-400-01",
+      "category": "challenges",
+      "points": 400,
+      "question": "اذكر 7 دول أفريقية خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: نيجيريا، كينيا، غانا، السنغال، إثيوبيا، تنزانيا، الكاميرون"
+    },
+    {
+      "id": "challenges-400-02",
+      "category": "challenges",
+      "points": 400,
+      "question": "قل الحروف العربية من الياء إلى الألف (بالعكس) خلال 20 ثانية",
+      "seconds": 20,
+      "answer": "ي و ه ن م ل ك ق ف غ ع ظ ط ض ص ش س ز ر ذ د خ ح ج ث ت ب ا"
+    },
+    {
+      "id": "challenges-400-03",
+      "category": "challenges",
+      "points": 400,
+      "question": "اذكر 7 دول أوروبية خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: فرنسا، ألمانيا، إيطاليا، إسبانيا، بريطانيا، هولندا، البرتغال"
+    },
+    {
+      "id": "challenges-500-01",
+      "category": "challenges",
+      "points": 500,
+      "question": "اذكر 10 عناصر كيميائية خلال 15 ثانية",
+      "seconds": 15,
+      "answer": "مثل: هيدروجين، أكسجين، كربون، نيتروجين، حديد، ذهب، فضة، نحاس، صوديوم، كالسيوم"
+    },
+    {
+      "id": "challenges-500-02",
+      "category": "challenges",
+      "points": 500,
+      "question": "اذكر 5 سور قرآنية تبدأ بحروف مقطعة خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: البقرة، آل عمران، يونس، مريم، طه، يس، ص، ق"
+    },
+    {
+      "id": "challenges-500-03",
+      "category": "challenges",
+      "points": 500,
+      "question": "اذكر 8 دول آسيوية خلال 10 ثوانٍ",
+      "seconds": 10,
+      "answer": "مثل: الصين، اليابان، الهند، كوريا، إندونيسيا، ماليزيا، باكستان، تايلاند"
+    }
+  ]
+}

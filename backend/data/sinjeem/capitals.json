@@ -1,0 +1,247 @@
+{
+  "category": "capitals",
+  "name": "عواصم",
+  "type": "question",
+  "questions": [
+    {
+      "id": "capitals-100-01",
+      "category": "capitals",
+      "points": 100,
+      "question": "ما عاصمة فرنسا؟",
+      "answer": "باريس",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of France?",
+          "answer": "Paris"
+        },
+        "pt": {
+          "question": "Qual é a capital da França?",
+          "answer": "Paris"
+        }
+      }
+    },
+    {
+      "id": "capitals-100-02",
+      "category": "capitals",
+      "points": 100,
+      "question": "ما عاصمة مصر؟",
+      "answer": "القاهرة",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Egypt?",
+          "answer": "Cairo"
+        },
+        "pt": {
+          "question": "Qual é a capital do Egito?",
+          "answer": "Cairo"
+        }
+      }
+    },
+    {
+      "id": "capitals-100-03",
+      "category": "capitals",
+      "points": 100,
+      "question": "ما عاصمة السعودية؟",
+      "answer": "الرياض"
+    },
+    {
+      "id": "capitals-100-04",
+      "category": "capitals",
+      "points": 100,
+      "question": "ما عاصمة الإمارات؟",
+      "answer": "أبوظبي"
+    },
+    {
+      "id": "capitals-100-05",
+      "category": "capitals",
+      "points": 100,
+      "question": "ما عاصمة بريطانيا؟",
+      "answer": "لندن"
+    },
+    {
+      "id": "capitals-200-01",
+      "category": "capitals",
+      "points": 200,
+      "question": "ما عاصمة تركيا؟",
+      "answer": "أنقرة",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Turkey?",
+          "answer": "Ankara"
+        },
+        "pt": {
+          "question": "Qual é a capital da Turquia?",
+          "answer": "Ancara"
+        }
+      }
+    },
+    {
+      "id": "capitals-200-02",
+      "category": "capitals",
+      "points": 200,
+      "question": "ما عاصمة المغرب؟",
+      "answer": "الرباط",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Morocco?",
+          "answer": "Rabat"
+        },
+        "pt": {
+          "question": "Qual é a capital do Marrocos?",
+          "answer": "Rabat"
+        }
+      }
+    },
+    {
+      "id": "capitals-200-03",
+      "category": "capitals",
+      "points": 200,
+      "question": "ما عاصمة إيطاليا؟",
+      "answer": "روما"
+    },
+    {
+      "id": "capitals-200-04",
+      "category": "capitals",
+      "points": 200,
+      "question": "ما عاصمة اليابان؟",
+      "answer": "طوكيو"
+    },
+    {
+      "id": "capitals-200-05",
+      "category": "capitals",
+      "points": 200,
+      "question": "ما عاصمة العراق؟",
+      "answer": "بغداد"
+    },
+    {
+      "id": "capitals-300-01",
+      "category": "capitals",
+      "points": 300,
+      "question": "ما عاصمة أستراليا؟",
+      "answer": "كانبرا",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Australia?",
+          "answer": "Canberra"
+        },
+        "pt": {
+          "question": "Qual é a capital da Austrália?",
+          "answer": "Camberra"
+        }
+      }
+    },
+    {
+      "id": "capitals-300-02",
+      "category": "capitals",
+      "points": 300,
+      "question": "ما عاصمة كندا؟",
+      "answer": "أوتاوا",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Canada?",
+          "answer": "Ottawa"
+        },
+        "pt": {
+          "question": "Qual é a capital do Canadá?",
+          "answer": "Ottawa"
+        }
+      }
+    },
+    {
+      "id": "capitals-300-03",
+      "category": "capitals",
+      "points": 300,
+      "question": "ما عاصمة سلطنة عُمان؟",
+      "answer": "مسقط"
+    },
+    {
+      "id": "capitals-300-04",
+      "category": "capitals",
+      "points": 300,
+      "question": "ما عاصمة روسيا؟",
+      "answer": "موسكو"
+    },
+    {
+      "id": "capitals-400-01",
+      "category": "capitals",
+      "points": 400,
+      "question": "ما عاصمة نيجيريا؟",
+      "answer": "أبوجا",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Nigeria?",
+          "answer": "Abuja"
+        },
+        "pt": {
+          "question": "Qual é a capital da Nigéria?",
+          "answer": "Abuja"
+        }
+      }
+    },
+    {
+      "id": "capitals-400-02",
+      "category": "capitals",
+      "points": 400,
+      "question": "ما عاصمة كازاخستان؟",
+      "answer": "أستانا",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Kazakhstan?",
+          "answer": "Astana"
+        },
+        "pt": {
+          "question": "Qual é a capital do Cazaquistão?",
+          "answer": "Astana"
+        }
+      }
+    },
+    {
+      "id": "capitals-400-03",
+      "category": "capitals",
+      "points": 400,
+      "question": "ما عاصمة البرازيل؟",
+      "answer": "برازيليا"
+    },
+    {
+      "id": "capitals-500-01",
+      "category": "capitals",
+      "points": 500,
+      "question": "ما عاصمة ميانمار؟",
+      "answer": "نايبيداو",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Myanmar?",
+          "answer": "Naypyidaw"
+        },
+        "pt": {
+          "question": "Qual é a capital de Mianmar?",
+          "answer": "Naypyidaw"
+        }
+      }
+    },
+    {
+      "id": "capitals-500-02",
+      "category": "capitals",
+      "points": 500,
+      "question": "ما عاصمة بوتان؟",
+      "answer": "تيمفو",
+      "i18n": {
+        "en": {
+          "question": "What is the capital of Bhutan?",
+          "answer": "Thimphu"
+        },
+        "pt": {
+          "question": "Qual é a capital do Butão?",
+          "answer": "Thimphu"
+        }
+      }
+    },
+    {
+      "id": "capitals-500-03",
+      "category": "capitals",
+      "points": 500,
+      "question": "ما عاصمة نيوزيلندا؟",
+      "answer": "ويلنغتون"
+    }
+  ]
+}

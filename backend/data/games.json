@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "sinjeem",
+      "order": 1,
+      "icon": "quiz",
+      "name": "سين جيم",
+      "summary": "لوحة أسئلة من 25 خانة: خمس فقرات تختارونها، وفي كل فقرة أسئلة من 100 إلى 500 نقطة. كل ما زادت النقاط صعب السؤال.",
+      "players": "فريقان، وكل فريق لاعب أو أكثر، ومعهم مقدّم يمسك الجهاز.",
+      "goal": "اجمعوا نقاطًا أكثر من الفريق الثاني بعد آخر سؤال.",
+      "rules": [
+        "اختاروا خمس فقرات بالضبط من 15 فقرة، واضغطوا «ابدأ اللعب».",
+        "الفريق اللي عليه الدور يختار خانة، والمقدّم يقرأ السؤال.",
+        "المقدّم يضغط على الفريق اللي جاوب صح ويأخذ نقاط الخانة، أو «ما أحد جاوب».",
+        "خمس إجابات صح ورا بعض تعطي الفريق عقوبة: يخصم 200 نقطة من المنافس.",
+        "«تحديات خفيفة» مهام بوقت، وفيها مؤقت داخل النافذة.",
+        "«تغيير الفقرات» يبدأ لوحة جديدة والنقاط تبقى، و«لعبة جديدة» يصفّر كل شي."
+      ],
+      "tip": "اتفقوا قبل البداية على مدة الجواب (مثلًا 15 ثانية) وعلى إن أول جواب ينقال هو اللي يُحسب. ولو ضغطتوا على فريق بالغلط، استخدموا «تراجع».",
+      "i18n": {
+        "en": {
+          "name": "Seen Jeem",
+          "summary": "A 25-tile quiz board: pick five categories, each with questions worth 100 to 500 points. The higher the points, the harder the question.",
+          "players": "Two teams of one or more players, plus a host who holds the device.",
+          "goal": "Have more points than the other team after the last question.",
+          "rules": [
+            "Pick exactly five of the 15 categories and press \"Start\".",
+            "The team whose turn it is picks a tile, and the host reads the question.",
+            "The host taps the team that answered correctly to give them the tile's points, or \"Nobody answered\".",
+            "Five correct answers in a row earn a penalty: take 200 points from the other team.",
+            "\"Quick challenges\" are timed tasks, with a timer inside the question window.",
+            "\"Change categories\" starts a new board and keeps the scores; \"New game\" resets everything."
+          ],
+          "tip": "Agree before you start on how long teams have to answer (say 15 seconds) and that the first answer said out loud counts. If you tap the wrong team, use \"Undo\"."
+        },
+        "pt": {
+          "name": "Seen Jeem",
+          "summary": "Um quadro de 25 perguntas: escolham cinco categorias, cada uma com perguntas de 100 a 500 pontos. Quanto mais pontos, mais difícil a pergunta.",
+          "players": "Duas equipes com um ou mais jogadores, e um apresentador que segura o aparelho.",
+          "goal": "Ter mais pontos que a outra equipe depois da última pergunta.",
+          "rules": [
+            "Escolham exatamente cinco das 15 categorias e apertem \"Começar\".",
+            "A equipe da vez escolhe uma casa e o apresentador lê a pergunta.",
+            "O apresentador toca na equipe que acertou para dar os pontos da casa, ou em \"Ninguém acertou\".",
+            "Cinco acertos seguidos dão uma penalidade: tirar 200 pontos da outra equipe.",
+            "\"Desafios rápidos\" são tarefas com tempo, com cronômetro na janela da pergunta.",
+            "\"Trocar categorias\" começa um quadro novo e mantém o placar; \"Novo jogo\" zera tudo."
+          ],
+          "tip": "Combinem antes quanto tempo cada equipe tem para responder (por exemplo 15 segundos) e que vale a primeira resposta dita. Se tocarem na equipe errada, usem \"Desfazer\"."
+        }
+      }
+    },
+    {
+      "id": "huroof",
+      "order": 2,
+      "icon": "hexagon",
+      "name": "حروف مع",
+      "summary": "لوحة من 25 خانة سداسية، وعلى كل خانة حرف. اللي يجاوب على تلميح الحرف يكسب خانته.",
+      "players": "فريقان: الأحمر والأخضر، ومعهم مقدّم يقرأ التلميحات.",
+      "goal": "المباراة من 3 جولات: أول فريق يكسب جولتين يفوز. وتكسب الجولة إذا كمّلت طريقًا متصلًا من خاناتك بين جهتيك.",
+      "rules": [
+        "الأحمر يربط الأعلى بالأسفل، والأخضر يربط اليمين باليسار. ألوان الخلفية توضح جهات كل فريق.",
+        "الفريق اللي عليه الدور يختار حرفًا، والمقدّم يقرأ التلميح. الجواب كلمة تبدأ بنفس الحرف.",
+        "التلميحات بثلاث مستويات: سهل ومتوسط وصعب، ولا يطلع نفس المستوى مرتين ورا بعض. المستوى يظهر للمقدّم كشارة ملونة.",
+        "المقدّم يضغط على الفريق اللي جاوب صح، حتى لو كان المنافس، فتتلوّن الخانة بلونه.",
+        "إذا ما أحد جاوب، الحرف يبقى مفتوحًا لسؤال ثاني بعدين.",
+        "الدور ينتقل للفريق الثاني بعد كل سؤال.",
+        "الخانات المتصلة هي اللي تلمس بعضها بضلع، والطريق ينفع يكون متعرج.",
+        "المباراة أفضل من 3 جولات. إذا صارت النتيجة 1-1، فالجولة الثالثة حاسمة واللي يكسبها يفوز بالمباراة."
+      ],
+      "tip": "اختاروا حروفًا تقطع طريق المنافس، مو بس تكمّل طريقكم. «لوحة جديدة» وسط الجولة تغيّر الحروف بدون ما تحسب جولة.",
+      "i18n": {
+        "en": {
+          "name": "Huroof Ma'",
+          "summary": "A board of 25 hexagonal tiles, each with a letter. Answer the clue for a letter to win its tile.",
+          "players": "Two teams, Red and Green, plus a host who reads the clues.",
+          "goal": "The match is best of 3 rounds: the first team to win 2 rounds wins. You win a round by completing a connected path of your tiles between your two sides.",
+          "rules": [
+            "Red connects top to bottom and Green connects right to left. The background colors show each team's sides.",
+            "The team whose turn it is picks a letter and the host reads the clue. The answer is a word starting with that letter.",
+            "Clues come in three levels: easy, medium and hard, and the same level never comes twice in a row. The host sees the level as a colored badge.",
+            "The host taps the team that answered correctly, even if it's the other team, and the tile takes their color.",
+            "If nobody answers, the letter stays open for another clue later.",
+            "The turn passes to the other team after every question.",
+            "Tiles are connected when they share an edge, and the path can zigzag.",
+            "The match is best of 3. If it's 1-1, round 3 is the decider and its winner takes the match."
+          ],
+          "tip": "Pick letters that block the other team's path, not only ones that extend yours. \"New board\" during a round changes the letters without counting a round. The clues are in Arabic."
+        },
+        "pt": {
+          "name": "Huroof Ma'",
+          "summary": "Um tabuleiro de 25 casas hexagonais, cada uma com uma letra. Quem acerta a dica de uma letra ganha a casa.",
+          "players": "Duas equipes, Vermelha e Verde, e um apresentador que lê as dicas.",
+          "goal": "A partida é melhor de 3 rodadas: a primeira equipe a vencer 2 rodadas vence. Vence-se uma rodada completando um caminho ligado das suas casas entre os seus dois lados.",
+          "rules": [
+            "A Vermelha liga o topo à base e a Verde liga a direita à esquerda. As cores do fundo mostram os lados de cada equipe.",
+            "A equipe da vez escolhe uma letra e o apresentador lê a dica. A resposta é uma palavra que começa com essa letra.",
+            "As dicas têm três níveis: fácil, médio e difícil, e o mesmo nível nunca sai duas vezes seguidas. O apresentador vê o nível num selo colorido.",
+            "O apresentador toca na equipe que acertou, mesmo que seja a outra, e a casa fica com a cor dela.",
+            "Se ninguém acertar, a letra fica aberta para outra dica depois.",
+            "A vez passa para a outra equipe depois de cada pergunta.",
+            "As casas estão ligadas quando partilham um lado, e o caminho pode ser em zigue-zague.",
+            "A partida é melhor de 3. Se ficar 1-1, a rodada 3 é a decisiva e quem a vencer leva a partida."
+          ],
+          "tip": "Escolham letras que bloqueiem o caminho da outra equipe, não só as que aumentam o vosso. \"Novo quadro\" no meio da rodada troca as letras sem contar uma rodada. As dicas estão em árabe."
+        }
+      }
+    },
+    {
+      "id": "mazad",
+      "order": 3,
+      "icon": "gavel",
+      "name": "مزاد الأسئلة",
+      "summary": "قبل ما ينكشف السؤال يطلع موضوعه وصعوبته بس، وكل فريق يراهن بجزء من نقاطه. اللي يراهن أكثر يجاوب.",
+      "players": "فريقان، وكل فريق لاعب أو أكثر، ومعهم مقدّم يمسك الجهاز.",
+      "goal": "يكون عندكم نقاط أكثر من الفريق الثاني بعد آخر جولة.",
+      "rules": [
+        "اختاروا نقاط البداية وعدد الجولات والفقرات، واضغطوا «ابدأ اللعب».",
+        "كل جولة يطلع موضوع ومستوى (سهل أو متوسط أو صعب)، والمستوى ما يتكرر جولتين ورا بعض. المقدّم يقدر يضغط «غيّر الموضوع» قبل الكشف.",
+        "كل فريق يحدد رهانه بأزرار + و− أو «الأدنى» و«½» و«الكل». أقل رهان 50.",
+        "الأعلى رهانًا يجاوب، ولو الرهانين متساويين المقدّم يختار مين يجاوب.",
+        "الإجابة الصح تضيف الرهان، والغلط يخصمه. النقاط ما تنزل تحت الصفر."
+      ],
+      "tip": "خلّوا كل فريق يقول رهانه بصوت عالي بنفس اللحظة (مثلًا بعد العد لثلاثة) عشان ما أحد يعدّل رهانه بعد ما يسمع الثاني.",
+      "i18n": {
+        "en": {
+          "name": "Question Auction",
+          "summary": "Before the question is revealed, only its topic and difficulty are shown, and each team bids part of its points. The highest bidder answers.",
+          "players": "Two teams of one or more players, plus a host who holds the device.",
+          "goal": "Have more points than the other team after the last round.",
+          "rules": [
+            "Choose the starting points, number of rounds and categories, then press \"Start\".",
+            "Each round shows a topic and a level (easy, medium or hard), and the level never repeats two rounds in a row. The host can press \"Change topic\" before revealing.",
+            "Each team sets its bid with + and −, or \"Min\", \"½\" and \"All in\". The minimum bid is 50.",
+            "The highest bidder answers. If the bids are equal, the host picks who answers.",
+            "A right answer adds the bid and a wrong one takes it away. Points never go below zero."
+          ],
+          "tip": "Have both teams call out their bids at the same moment (say, on a count of three) so nobody changes their bid after hearing the other."
+        },
+        "pt": {
+          "name": "Leilão de Perguntas",
+          "summary": "Antes de revelar a pergunta, só aparecem o tema e a dificuldade, e cada equipe aposta parte dos seus pontos. Quem apostar mais responde.",
+          "players": "Duas equipes com um ou mais jogadores, e um apresentador que segura o aparelho.",
+          "goal": "Ter mais pontos que a outra equipe depois da última rodada.",
+          "rules": [
+            "Escolham os pontos iniciais, o número de rodadas e as categorias, e apertem \"Começar\".",
+            "Cada rodada mostra um tema e um nível (fácil, médio ou difícil), e o nível nunca se repete em duas rodadas seguidas. O apresentador pode apertar \"Trocar tema\" antes de revelar.",
+            "Cada equipe define a aposta com + e −, ou \"Mín.\", \"½\" e \"Tudo\". A aposta mínima é 50.",
+            "Quem apostar mais responde. Se as apostas forem iguais, o apresentador escolhe quem responde.",
+            "Acertar soma a aposta e errar a desconta. Os pontos nunca ficam abaixo de zero."
+          ],
+          "tip": "Peçam que as duas equipes digam a aposta ao mesmo tempo (por exemplo, contando até três), para ninguém mudar a aposta depois de ouvir a outra."
+        }
+      }
+    },
+    {
+      "id": "sullam",
+      "order": 4,
+      "icon": "stairs",
+      "name": "سلّم الصعود",
+      "summary": "لكل فريق سلّم من 10 درجات، وكل درجتين سؤالهما أصعب من اللي قبل (من 100 إلى 500).",
+      "players": "فريقان، وكل فريق لاعب أو أكثر، ومعهم مقدّم يمسك الجهاز.",
+      "goal": "أول فريق يوصل الدرجة العاشرة يفوز.",
+      "rules": [
+        "اختاروا الفقرات وطريقة النزول عند الغلط، واضغطوا «ابدأ اللعب».",
+        "الدور يتناوب بعد كل سؤال، والفريق اللي عليه الدور يختار الفقرة أو «عشوائي».",
+        "الإجابة الصح تطلّع الفريق درجة.",
+        "الدرجة 3 و6 نقاط أمان. الغلط ينزّل درجة وحدة أو يرجّع لآخر نقطة أمان حسب الإعداد، وما تنزلون تحت نقطة أمان وصلتوها.",
+        "لو الفريق اللي بدأ وصل القمة والثاني على الدرجة 9، الثاني ياخذ فرصة أخيرة، ولو وصل تصير تعادل."
+      ],
+      "tip": "اختاروا «يرجع لآخر نقطة أمان» لو تبون لعبة فيها توتر أكثر، و«ينزل درجة وحدة» لو فيه أطفال أو لاعبين جدد.",
+      "i18n": {
+        "en": {
+          "name": "The Climb",
+          "summary": "Each team has a 10-step ladder, and every two steps the questions get harder (from 100 to 500).",
+          "players": "Two teams of one or more players, plus a host who holds the device.",
+          "goal": "Be the first team to reach step 10.",
+          "rules": [
+            "Choose the categories and what happens on a wrong answer, then press \"Start\".",
+            "Turns alternate after every question, and the team whose turn it is picks a category or \"Random\".",
+            "A right answer moves the team up one step.",
+            "Steps 3 and 6 are safe points. A wrong answer drops one step or goes back to the last safe point, depending on the setting, and you never fall below a safe point you reached.",
+            "If the starting team reaches the top while the other is on step 9, the other team gets a last chance; if it reaches the top too, it's a tie."
+          ],
+          "tip": "Pick \"Back to the last safe point\" for a tenser game, and \"Drop one step\" when playing with kids or new players."
+        },
+        "pt": {
+          "name": "A Escada",
+          "summary": "Cada equipe tem uma escada de 10 degraus, e a cada dois degraus as perguntas ficam mais difíceis (de 100 a 500).",
+          "players": "Duas equipes com um ou mais jogadores, e um apresentador que segura o aparelho.",
+          "goal": "Ser a primeira equipe a chegar ao degrau 10.",
+          "rules": [
+            "Escolham as categorias e o que acontece ao errar, e apertem \"Começar\".",
+            "A vez alterna depois de cada pergunta, e a equipe da vez escolhe uma categoria ou \"Aleatória\".",
+            "Acertar faz a equipe subir um degrau.",
+            "Os degraus 3 e 6 são pontos seguros. Errar faz descer um degrau ou voltar ao último ponto seguro, conforme a configuração, e vocês nunca caem abaixo de um ponto seguro já alcançado.",
+            "Se a equipe que começou chegar ao topo e a outra estiver no degrau 9, a outra tem uma última chance; se também chegar, é empate."
+          ],
+          "tip": "Escolham \"Volta ao último ponto seguro\" para um jogo mais tenso, e \"Desce um degrau\" quando jogarem com crianças ou iniciantes."
+        }
+      }
+    },
+    {
+      "id": "khamin",
+      "order": 5,
+      "icon": "psychology_alt",
+      "name": "خمّن الكلمة",
+      "summary": "فيه كلمة سرية ومعها 5 تلميحات تنكشف واحد ورا الثاني، من الأصعب للأسهل.",
+      "players": "فريقان، وكل فريق لاعب أو أكثر، ومعهم مقدّم يمسك الجهاز.",
+      "goal": "اجمعوا نقاطًا أكثر بعد آخر كلمة.",
+      "rules": [
+        "اختاروا عدد الكلمات واضغطوا «ابدأ اللعب».",
+        "يطلع أول تلميح، والفريق اللي عليه الدور يخمّن.",
+        "التخمين الصح من التلميح الأول يعطي 5 نقاط، ومن الثاني 4، وهكذا لين نقطة وحدة في الخامس.",
+        "التخمين الغلط يكشف تلميح جديد ويعطي الدور للخصم. بعد آخر تلميح كل فريق له محاولة وحدة.",
+        "الفريق اللي يبدأ يتبدّل مع كل كلمة، والمقدّم يقدر يشوف الكلمة أو يتخطاها.",
+        "الكلمات مخلوطة بين سهلة ومتوسطة وصعبة، وما تجي كلمتين بنفس المستوى ورا بعض."
+      ],
+      "tip": "المقدّم يضغط «إظهار الكلمة للمقدّم» ويبعد الشاشة عن اللاعبين، أو يعرض التلميحات على شاشة كبيرة ويشوف الكلمة من جواله.",
+      "i18n": {
+        "en": {
+          "name": "Guess the Word",
+          "summary": "A secret word comes with 5 clues revealed one after another, from hardest to easiest.",
+          "players": "Two teams of one or more players, plus a host who holds the device.",
+          "goal": "Have more points after the last word.",
+          "rules": [
+            "Choose the number of words and press \"Start\".",
+            "The first clue appears, and the team whose turn it is guesses.",
+            "A right guess on the first clue is worth 5 points, on the second 4, and so on down to 1 point on the fifth.",
+            "A wrong guess reveals a new clue and passes the turn. After the last clue, each team gets one try.",
+            "The starting team switches with every word, and the host can peek at the word or skip it.",
+            "Words mix easy, medium and hard, and two words in a row are never the same level."
+          ],
+          "tip": "The host can press \"Show word to host\" and turn the screen away, or show the clues on a big screen and check the word on their own phone."
+        },
+        "pt": {
+          "name": "Adivinhe a Palavra",
+          "summary": "Uma palavra secreta vem com 5 dicas reveladas uma após a outra, da mais difícil para a mais fácil.",
+          "players": "Duas equipes com um ou mais jogadores, e um apresentador que segura o aparelho.",
+          "goal": "Ter mais pontos depois da última palavra.",
+          "rules": [
+            "Escolham o número de palavras e apertem \"Começar\".",
+            "A primeira dica aparece, e a equipe da vez tenta adivinhar.",
+            "Acertar na primeira dica vale 5 pontos, na segunda 4, e assim por diante até 1 ponto na quinta.",
+            "Errar revela uma nova dica e passa a vez. Depois da última dica, cada equipe tem uma tentativa.",
+            "A equipe que começa troca a cada palavra, e o apresentador pode ver a palavra ou pulá-la.",
+            "As palavras misturam fácil, médio e difícil, e duas palavras seguidas nunca têm o mesmo nível."
+          ],
+          "tip": "O apresentador pode apertar \"Mostrar a palavra ao apresentador\" e virar a tela, ou mostrar as dicas numa tela grande e ver a palavra no próprio celular."
+        }
+      }
+    },
+    {
+      "id": "xo",
+      "order": 6,
+      "icon": "grid_3x3",
+      "name": "إكس أو بالأسئلة",
+      "summary": "لوحة 3×3 أو 4×4، ولكل خانة فقرة. تجاوب صح تحط علامتك ✕ أو ◯.",
+      "players": "فريقان، وكل فريق لاعب أو أكثر، ومعهم مقدّم يمسك الجهاز.",
+      "goal": "كمّلوا صف أو عمود أو قطر كامل بعلامتكم قبل الفريق الثاني.",
+      "rules": [
+        "اختاروا حجم اللوحة والفقرات، واضغطوا «ابدأ اللعب».",
+        "الفريق الأول ✕ والثاني ◯. الفريق اللي عليه الدور يختار خانة.",
+        "الصعوبة تنختار لما تنفتح الخانة: سهل أو متوسط أو صعب، وما يجي نفس المستوى مرتين ورا بعض.",
+        "الإجابة الصح تحط علامة الفريق، والغلط ينقل الدور والخانة تبقى فاضية بسؤال جديد.",
+        "أول من يكمّل خط يفوز بالجولة، واللي يبدأ يتبدّل كل جولة، والنتيجة بعدد الجولات."
+      ],
+      "tip": "فكّروا في الخط قبل الفقرة: الخانة اللي تكمّل لكم خط أو تقطع خط الخصم أهم من الفقرة اللي تحبونها.",
+      "i18n": {
+        "en": {
+          "name": "Quiz Tic-Tac-Toe",
+          "summary": "A 3×3 or 4×4 board where each square has a category. Answer right to place your ✕ or ◯.",
+          "players": "Two teams of one or more players, plus a host who holds the device.",
+          "goal": "Complete a full row, column or diagonal with your mark before the other team.",
+          "rules": [
+            "Choose the board size and categories, then press \"Start\".",
+            "Team 1 is ✕ and Team 2 is ◯. The team whose turn it is picks a square.",
+            "The difficulty is picked when a square is opened: easy, medium or hard, never the same level twice in a row.",
+            "A right answer places the team's mark; a wrong one passes the turn and the square stays open with a new question.",
+            "The first to complete a line wins the round. The starting team switches each round, and the score counts rounds won."
+          ],
+          "tip": "Think about lines before categories: a square that completes your line or blocks the other team's matters more than your favorite category."
+        },
+        "pt": {
+          "name": "Jogo da Velha de Perguntas",
+          "summary": "Um tabuleiro 3×3 ou 4×4 em que cada casa tem uma categoria. Acertem para marcar ✕ ou ◯.",
+          "players": "Duas equipes com um ou mais jogadores, e um apresentador que segura o aparelho.",
+          "goal": "Completar uma linha, coluna ou diagonal inteira com a sua marca antes da outra equipe.",
+          "rules": [
+            "Escolham o tamanho do tabuleiro e as categorias, e apertem \"Começar\".",
+            "A Equipe 1 é ✕ e a Equipe 2 é ◯. A equipe da vez escolhe uma casa.",
+            "A dificuldade é escolhida quando a casa é aberta: fácil, média ou difícil, nunca o mesmo nível duas vezes seguidas.",
+            "Acertar marca a casa; errar passa a vez e a casa fica livre com uma nova pergunta.",
+            "Quem completar uma linha primeiro vence a rodada. A equipe que começa troca a cada rodada, e o placar conta rodadas vencidas."
+          ],
+          "tip": "Pensem nas linhas antes das categorias: uma casa que completa a sua linha ou bloqueia a da outra equipe vale mais que a categoria preferida."
+        }
+      }
+    },
+    {
+      "id": "mafia",
+      "order": 7,
+      "icon": "masks",
+      "name": "مافيا",
+      "summary": "لعبة أدوار سرية: بينكم مافيا مخفية تحاول تقضي على الباقين، والمواطنون يحاولون يكشفونها بالنقاش والتصويت.",
+      "players": "من 5 إلى 15 لاعب. إما كل واحد من جواله عبر غرفة اللعب، أو جهاز واحد مع مقدّم يدير الليل.",
+      "goal": "المواطنون يفوزون لما تطلع كل المافيا، والمافيا تفوز لما يصير عددها يساوي الباقين.",
+      "rules": [
+        "التوزيع تلقائي: مافيا واحد لـ5-7 لاعبين، اثنين لـ8-11، وثلاثة لـ12-15، ومعهم دكتور ومحقق والباقي مواطنين.",
+        "كل لاعب يشوف دوره بسرية: في جواله، أو بتمرير الجهاز في وضع المقدّم. المافيا يعرفون بعض.",
+        "الليل: المافيا تختار ضحية، الدكتور يختار شخص ينقذه (حتى نفسه)، والمحقق يكشف شخص ويعرف هل هو مافيا.",
+        "الصبح: ينعلن مين مات (إلا لو الدكتور أنقذه) وينكشف دوره.",
+        "النهار: الكل يتناقش ثم يصوّت على شخص يطلع. الأكثر أصواتًا يطلع وينكشف دوره، والتعادل ما يطلّع أحد.",
+        "اللي يطلع أو يموت يسكت لين نهاية اللعبة. تتكرر الليالي والأيام لين يفوز فريق."
+      ],
+      "tip": "في وضع الجوالات خلّوا شاشة الكمبيوتر قدام الكل: ما تعرض أي دور، بس تقدم الليل والصبح والتصويت. خلّوا المحقق يلمّح بدل ما يكشف نفسه بسرعة.",
+      "i18n": {
+        "en": {
+          "name": "Mafia",
+          "summary": "A hidden-role game: a secret Mafia tries to eliminate everyone else, while the Citizens try to expose them through discussion and votes.",
+          "players": "5 to 15 players. Either everyone on their phone through a game room, or one device with a narrator running the night.",
+          "goal": "The Citizens win when all Mafia are out; the Mafia wins when they equal the rest.",
+          "rules": [
+            "Roles are dealt automatically: one Mafia for 5-7 players, two for 8-11, three for 12-15, plus a Doctor and a Detective; the rest are Citizens.",
+            "Each player sees their role in secret: on their phone, or by passing the device in narrator mode. The Mafia know each other.",
+            "Night: the Mafia picks a victim, the Doctor picks someone to save (even themselves), and the Detective checks whether someone is Mafia.",
+            "Morning: the victim is announced (unless the Doctor saved them) and their role is revealed.",
+            "Day: everyone discusses, then votes someone out. Most votes is out and their role is revealed; a tie removes nobody.",
+            "Players who are out stay silent until the end. Nights and days repeat until one side wins."
+          ],
+          "tip": "In phone mode, keep the computer screen in front of everyone: it never shows roles, only the night, morning and voting. The Detective should hint rather than reveal themselves too early."
+        },
+        "pt": {
+          "name": "Máfia",
+          "summary": "Um jogo de papéis secretos: uma Máfia escondida tenta eliminar os outros, e os Cidadãos tentam descobri-la com discussão e votação.",
+          "players": "De 5 a 15 jogadores. Cada um no seu celular por uma sala de jogo, ou um aparelho com um narrador conduzindo a noite.",
+          "goal": "Os Cidadãos vencem quando toda a Máfia sai; a Máfia vence quando iguala o resto.",
+          "rules": [
+            "Os papéis são distribuídos automaticamente: uma Máfia para 5-7 jogadores, duas para 8-11, três para 12-15, mais um Médico e um Detetive; o resto são Cidadãos.",
+            "Cada um vê seu papel em segredo: no celular, ou passando o aparelho no modo narrador. A Máfia se conhece.",
+            "Noite: a Máfia escolhe uma vítima, o Médico escolhe alguém para salvar (até a si mesmo) e o Detetive investiga se alguém é Máfia.",
+            "Manhã: a vítima é anunciada (a menos que o Médico a tenha salvado) e seu papel é revelado.",
+            "Dia: todos discutem e votam para eliminar alguém. O mais votado sai e seu papel é revelado; empate não elimina ninguém.",
+            "Quem sai fica em silêncio até o fim. Noites e dias se repetem até um lado vencer."
+          ],
+          "tip": "No modo celular, deixem a tela do computador à vista de todos: ela nunca mostra papéis, só a noite, a manhã e a votação. O Detetive deve dar dicas em vez de se revelar cedo."
+        }
+      }
+    }
+  ]
+}

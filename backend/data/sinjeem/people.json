@@ -1,0 +1,147 @@
+{
+  "category": "people",
+  "name": "شخصيات مشهورة",
+  "type": "question",
+  "questions": [
+    {
+      "id": "people-100-01",
+      "category": "people",
+      "points": 100,
+      "question": "من رسم لوحة الموناليزا؟",
+      "answer": "ليوناردو دافنشي"
+    },
+    {
+      "id": "people-100-02",
+      "category": "people",
+      "points": 100,
+      "question": "من صاحب النظرية النسبية؟",
+      "answer": "ألبرت أينشتاين"
+    },
+    {
+      "id": "people-100-03",
+      "category": "people",
+      "points": 100,
+      "question": "من أول من مشى على سطح القمر؟",
+      "answer": "نيل أرمسترونغ"
+    },
+    {
+      "id": "people-100-04",
+      "category": "people",
+      "points": 100,
+      "question": "من مؤسس شركة مايكروسوفت الأشهر؟",
+      "answer": "بيل غيتس"
+    },
+    {
+      "id": "people-100-05",
+      "category": "people",
+      "points": 100,
+      "question": "من الشاعر الجاهلي صاحب المعلقة التي تبدأ بـ«قفا نبكِ»؟",
+      "answer": "امرؤ القيس"
+    },
+    {
+      "id": "people-200-01",
+      "category": "people",
+      "points": 200,
+      "question": "من الأديب المصري الحاصل على جائزة نوبل للآداب عام 1988؟",
+      "answer": "نجيب محفوظ"
+    },
+    {
+      "id": "people-200-02",
+      "category": "people",
+      "points": 200,
+      "question": "من الشاعر الملقب بـ«أمير الشعراء»؟",
+      "answer": "أحمد شوقي"
+    },
+    {
+      "id": "people-200-03",
+      "category": "people",
+      "points": 200,
+      "question": "من الشاعر الملقب بـ«شاعر النيل»؟",
+      "answer": "حافظ إبراهيم"
+    },
+    {
+      "id": "people-200-04",
+      "category": "people",
+      "points": 200,
+      "question": "من العالم صاحب قوانين الحركة الثلاثة؟",
+      "answer": "إسحاق نيوتن"
+    },
+    {
+      "id": "people-200-05",
+      "category": "people",
+      "points": 200,
+      "question": "من الشاعر العربي الذي قال: «الخيل والليل والبيداء تعرفني»؟",
+      "answer": "المتنبي"
+    },
+    {
+      "id": "people-300-01",
+      "category": "people",
+      "points": 300,
+      "question": "من أول رائد فضاء عربي؟",
+      "answer": "الأمير سلطان بن سلمان (1985)"
+    },
+    {
+      "id": "people-300-02",
+      "category": "people",
+      "points": 300,
+      "question": "من مؤلف «المقدمة» الشهيرة في علم الاجتماع؟",
+      "answer": "ابن خلدون"
+    },
+    {
+      "id": "people-300-03",
+      "category": "people",
+      "points": 300,
+      "question": "من المطربة الملقبة بـ«كوكب الشرق»؟",
+      "answer": "أم كلثوم"
+    },
+    {
+      "id": "people-300-04",
+      "category": "people",
+      "points": 300,
+      "question": "من أول رائد فضاء في التاريخ؟",
+      "answer": "يوري غاغارين"
+    },
+    {
+      "id": "people-400-01",
+      "category": "people",
+      "points": 400,
+      "question": "من أول امرأة تحصل على جائزة نوبل؟",
+      "answer": "ماري كوري"
+    },
+    {
+      "id": "people-400-02",
+      "category": "people",
+      "points": 400,
+      "question": "من الرحالة المغربي صاحب كتاب «تحفة النظار»؟",
+      "answer": "ابن بطوطة"
+    },
+    {
+      "id": "people-400-03",
+      "category": "people",
+      "points": 400,
+      "question": "من الرئيس الأمريكي الذي ألغى العبودية؟",
+      "answer": "أبراهام لينكون"
+    },
+    {
+      "id": "people-500-01",
+      "category": "people",
+      "points": 500,
+      "question": "من الطبيب المسلم مؤلف كتاب «القانون في الطب»؟",
+      "answer": "ابن سينا"
+    },
+    {
+      "id": "people-500-02",
+      "category": "people",
+      "points": 500,
+      "question": "من العالم المسلم الذي اشتُقت من اسمه كلمة «خوارزمية»؟",
+      "answer": "محمد بن موسى الخوارزمي"
+    },
+    {
+      "id": "people-500-03",
+      "category": "people",
+      "points": 500,
+      "question": "من الطبيب الأندلسي الملقب بأبي الجراحة؟",
+      "answer": "الزهراوي"
+    }
+  ]
+}

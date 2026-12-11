@@ -1,0 +1,147 @@
+{
+  "category": "history",
+  "name": "تاريخ",
+  "type": "question",
+  "questions": [
+    {
+      "id": "history-100-01",
+      "category": "history",
+      "points": 100,
+      "question": "في أي عام أُعلن توحيد المملكة العربية السعودية؟",
+      "answer": "1932"
+    },
+    {
+      "id": "history-100-02",
+      "category": "history",
+      "points": 100,
+      "question": "ما الحضارة التي بنت أهرامات الجيزة؟",
+      "answer": "الحضارة المصرية القديمة"
+    },
+    {
+      "id": "history-100-03",
+      "category": "history",
+      "points": 100,
+      "question": "من أول خليفة للمسلمين بعد وفاة النبي ﷺ؟",
+      "answer": "أبو بكر الصديق رضي الله عنه"
+    },
+    {
+      "id": "history-100-04",
+      "category": "history",
+      "points": 100,
+      "question": "في أي مدينة وُلد النبي محمد ﷺ؟",
+      "answer": "مكة المكرمة"
+    },
+    {
+      "id": "history-100-05",
+      "category": "history",
+      "points": 100,
+      "question": "من مؤسس المملكة العربية السعودية الحديثة؟",
+      "answer": "الملك عبدالعزيز آل سعود"
+    },
+    {
+      "id": "history-200-01",
+      "category": "history",
+      "points": 200,
+      "question": "في أي عام انتهت الحرب العالمية الثانية؟",
+      "answer": "1945"
+    },
+    {
+      "id": "history-200-02",
+      "category": "history",
+      "points": 200,
+      "question": "من القائد الذي عبر إلى الأندلس عام 711م؟",
+      "answer": "طارق بن زياد"
+    },
+    {
+      "id": "history-200-03",
+      "category": "history",
+      "points": 200,
+      "question": "في أي عام بدأت الحرب العالمية الأولى؟",
+      "answer": "1914"
+    },
+    {
+      "id": "history-200-04",
+      "category": "history",
+      "points": 200,
+      "question": "ما الدولة التي ألقت القنبلة الذرية على هيروشيما؟",
+      "answer": "الولايات المتحدة"
+    },
+    {
+      "id": "history-200-05",
+      "category": "history",
+      "points": 200,
+      "question": "من الخليفة الملقب بـ«الفاروق»؟",
+      "answer": "عمر بن الخطاب رضي الله عنه"
+    },
+    {
+      "id": "history-300-01",
+      "category": "history",
+      "points": 300,
+      "question": "في أي عام فتح العثمانيون القسطنطينية؟",
+      "answer": "1453"
+    },
+    {
+      "id": "history-300-02",
+      "category": "history",
+      "points": 300,
+      "question": "ما المعركة التي انتصر فيها صلاح الدين على الصليبيين عام 1187م؟",
+      "answer": "معركة حطين"
+    },
+    {
+      "id": "history-300-03",
+      "category": "history",
+      "points": 300,
+      "question": "ما عاصمة الدولة الأموية؟",
+      "answer": "دمشق"
+    },
+    {
+      "id": "history-300-04",
+      "category": "history",
+      "points": 300,
+      "question": "ما عاصمة الدولة العباسية التي بناها أبو جعفر المنصور؟",
+      "answer": "بغداد"
+    },
+    {
+      "id": "history-400-01",
+      "category": "history",
+      "points": 400,
+      "question": "في أي عام سقط جدار برلين؟",
+      "answer": "1989"
+    },
+    {
+      "id": "history-400-02",
+      "category": "history",
+      "points": 400,
+      "question": "من أول رئيس للولايات المتحدة الأمريكية؟",
+      "answer": "جورج واشنطن"
+    },
+    {
+      "id": "history-400-03",
+      "category": "history",
+      "points": 400,
+      "question": "ما اسم السفينة الشهيرة التي غرقت عام 1912؟",
+      "answer": "تيتانيك"
+    },
+    {
+      "id": "history-500-01",
+      "category": "history",
+      "points": 500,
+      "question": "من آخر ملوك المسلمين في غرناطة؟",
+      "answer": "أبو عبدالله محمد الصغير"
+    },
+    {
+      "id": "history-500-02",
+      "category": "history",
+      "points": 500,
+      "question": "في أي عام تدفق النفط تجاريًا من بئر الدمام رقم 7 في السعودية؟",
+      "answer": "1938"
+    },
+    {
+      "id": "history-500-03",
+      "category": "history",
+      "points": 500,
+      "question": "من القائد المغولي الذي أسس أكبر إمبراطورية برية متصلة؟",
+      "answer": "جنكيز خان"
+    }
+  ]
+}

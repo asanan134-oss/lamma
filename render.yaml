@@ -1,0 +1,13 @@
+# نشر لمّة على Render (مجاني): سيرفر واحد يقدّم الواجهة والـ API وغرف اللعب
+services:
+  - type: web
+    name: lamma
+    runtime: node
+    plan: free
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node src/server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "football",
+      "name": "كرة القدم",
+      "type": "question",
+      "file": "football.json",
+      "i18n": {
+        "en": {
+          "name": "Football"
+        },
+        "pt": {
+          "name": "Futebol"
+        }
+      }
+    },
+    {
+      "id": "general",
+      "name": "معلومات عامة",
+      "type": "question",
+      "file": "general.json",
+      "i18n": {
+        "en": {
+          "name": "General knowledge"
+        },
+        "pt": {
+          "name": "Conhecimentos gerais"
+        }
+      }
+    },
+    {
+      "id": "science",
+      "name": "علوم",
+      "type": "question",
+      "file": "science.json",
+      "i18n": {
+        "en": {
+          "name": "Science"
+        },
+        "pt": {
+          "name": "Ciência"
+        }
+      }
+    },
+    {
+      "id": "history",
+      "name": "تاريخ",
+      "type": "question",
+      "file": "history.json",
+      "i18n": {
+        "en": {
+          "name": "History"
+        },
+        "pt": {
+          "name": "História"
+        }
+      }
+    },
+    {
+      "id": "geography",
+      "name": "جغرافيا",
+      "type": "question",
+      "file": "geography.json",
+      "i18n": {
+        "en": {
+          "name": "Geography"
+        },
+        "pt": {
+          "name": "Geografia"
+        }
+      }
+    },
+    {
+      "id": "movies",
+      "name": "أفلام ومسلسلات",
+      "type": "question",
+      "file": "movies.json",
+      "i18n": {
+        "en": {
+          "name": "Movies & TV"
+        },
+        "pt": {
+          "name": "Filmes e séries"
+        }
+      }
+    },
+    {
+      "id": "riddles",
+      "name": "ألغاز",
+      "type": "question",
+      "file": "riddles.json",
+      "i18n": {
+        "en": {
+          "name": "Riddles"
+        },
+        "pt": {
+          "name": "Charadas"
+        }
+      }
+    },
+    {
+      "id": "inventions",
+      "name": "اختراعات",
+      "type": "question",
+      "file": "inventions.json",
+      "i18n": {
+        "en": {
+          "name": "Inventions"
+        },
+        "pt": {
+          "name": "Invenções"
+        }
+      }
+    },
+    {
+      "id": "sports",
+      "name": "رياضة",
+      "type": "question",
+      "file": "sports.json",
+      "i18n": {
+        "en": {
+          "name": "Sports"
+        },
+        "pt": {
+          "name": "Esportes"
+        }
+      }
+    },
+    {
+      "id": "challenges",
+      "name": "تحديات خفيفة",
+      "type": "challenge",
+      "file": "challenges.json",
+      "i18n": {
+        "en": {
+          "name": "Fun challenges"
+        },
+        "pt": {
+          "name": "Desafios divertidos"
+        }
+      }
+    },
+    {
+      "id": "capitals",
+      "name": "عواصم",
+      "type": "question",
+      "file": "capitals.json",
+      "i18n": {
+        "en": {
+          "name": "Capitals"
+        },
+        "pt": {
+          "name": "Capitais"
+        }
+      }
+    },
+    {
+      "id": "animals",
+      "name": "حيوانات",
+      "type": "question",
+      "file": "animals.json",
+      "i18n": {
+        "en": {
+          "name": "Animals"
+        },
+        "pt": {
+          "name": "Animais"
+        }
+      }
+    },
+    {
+      "id": "tech",
+      "name": "تقنية",
+      "type": "question",
+      "file": "tech.json",
+      "i18n": {
+        "en": {
+          "name": "Technology"
+        },
+        "pt": {
+          "name": "Tecnologia"
+        }
+      }
+    },
+    {
+      "id": "people",
+      "name": "شخصيات مشهورة",
+      "type": "question",
+      "file": "people.json",
+      "i18n": {
+        "en": {
+          "name": "Famous people"
+        },
+        "pt": {
+          "name": "Pessoas famosas"
+        }
+      }
+    },
+    {
+      "id": "islamic",
+      "name": "ثقافة إسلامية",
+      "type": "question",
+      "file": "islamic.json",
+      "i18n": {
+        "en": {
+          "name": "Islamic culture"
+        },
+        "pt": {
+          "name": "Cultura islâmica"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "category": "inventions",
+  "name": "اختراعات",
+  "type": "question",
+  "questions": [
+    {
+      "id": "inventions-100-01",
+      "category": "inventions",
+      "points": 100,
+      "question": "من اخترع الهاتف؟",
+      "answer": "ألكسندر غراهام بيل"
+    },
+    {
+      "id": "inventions-100-02",
+      "category": "inventions",
+      "points": 100,
+      "question": "من صاحب اختراع المصباح الكهربائي العملي؟",
+      "answer": "توماس إديسون"
+    },
+    {
+      "id": "inventions-100-03",
+      "category": "inventions",
+      "points": 100,
+      "question": "ما الجهاز الذي نستخدمه لنتكلم مع شخص بعيد؟",
+      "answer": "الهاتف"
+    },
+    {
+      "id": "inventions-100-04",
+      "category": "inventions",
+      "points": 100,
+      "question": "من اكتشف الجاذبية بعد سقوط التفاحة كما تقول القصة الشهيرة؟",
+      "answer": "إسحاق نيوتن"
+    },
+    {
+      "id": "inventions-100-05",
+      "category": "inventions",
+      "points": 100,
+      "question": "ما الاختراع الذي يبرّد الطعام ويحفظه؟",
+      "answer": "الثلاجة"
+    },
+    {
+      "id": "inventions-200-01",
+      "category": "inventions",
+      "points": 200,
+      "question": "من اكتشف البنسلين؟",
+      "answer": "ألكسندر فليمنغ"
+    },
+    {
+      "id": "inventions-200-02",
+      "category": "inventions",
+      "points": 200,
+      "question": "من اخترع الطباعة بالحروف المتحركة في أوروبا؟",
+      "answer": "يوهان غوتنبرغ"
+    },
+    {
+      "id": "inventions-200-03",
+      "category": "inventions",
+      "points": 200,
+      "question": "ما الاختراع الذي يساعدنا على رؤية الأشياء الصغيرة جدًا؟",
+      "answer": "المجهر (الميكروسكوب)"
+    },
+    {
+      "id": "inventions-200-04",
+      "category": "inventions",
+      "points": 200,
+      "question": "ما الاختراع الذي يستخدمه الفلكيون لرؤية النجوم البعيدة؟",
+      "answer": "التلسكوب"
+    },
+    {
+      "id": "inventions-200-05",
+      "category": "inventions",
+      "points": 200,
+      "question": "من صنع أول سيارة تعمل بمحرك بنزين؟",
+      "answer": "كارل بنز"
+    },
+    {
+      "id": "inventions-300-01",
+      "category": "inventions",
+      "points": 300,
+      "question": "من الأخوان اللذان صنعا أول طائرة ناجحة؟",
+      "answer": "الأخوان رايت"
+    },
+    {
+      "id": "inventions-300-02",
+      "category": "inventions",
+      "points": 300,
+      "question": "من العالم المسلم مؤلف «كتاب المناظر» ورائد علم البصريات؟",
+      "answer": "ابن الهيثم"
+    },
+    {
+      "id": "inventions-300-03",
+      "category": "inventions",
+      "points": 300,
+      "question": "من مؤسس شركة فيسبوك؟",
+      "answer": "مارك زوكربيرغ"
+    },
+    {
+      "id": "inventions-300-04",
+      "category": "inventions",
+      "points": 300,
+      "question": "ما الاختراع الذي يُنسب لعباس بن فرناس في محاولته الشهيرة؟",
+      "answer": "محاولة الطيران بجناحين"
+    },
+    {
+      "id": "inventions-400-01",
+      "category": "inventions",
+      "points": 400,
+      "question": "في أي عام أُطلق أول هاتف آيفون؟",
+      "answer": "2007"
+    },
+    {
+      "id": "inventions-400-02",
+      "category": "inventions",
+      "points": 400,
+      "question": "من مخترع شبكة الويب العالمية (WWW)؟",
+      "answer": "تيم بيرنرز لي"
+    },
+    {
+      "id": "inventions-400-03",
+      "category": "inventions",
+      "points": 400,
+      "question": "من اخترع الراديو بحسب أشهر الروايات؟",
+      "answer": "غولييلمو ماركوني"
+    },
+    {
+      "id": "inventions-500-01",
+      "category": "inventions",
+      "points": 500,
+      "question": "من المهندس المسلم صاحب «ساعة الفيل» وكتاب «الجامع بين العلم والعمل النافع في صناعة الحيل»؟",
+      "answer": "الجزري"
+    },
+    {
+      "id": "inventions-500-02",
+      "category": "inventions",
+      "points": 500,
+      "question": "من اخترع الديناميت وارتبط اسمه بجائزة عالمية؟",
+      "answer": "ألفريد نوبل"
+    },
+    {
+      "id": "inventions-500-03",
+      "category": "inventions",
+      "points": 500,
+      "question": "من اكتشف أن الأرض تدور حول الشمس في نموذجه الشهير؟",
+      "answer": "نيكولاس كوبرنيكوس"
+    }
+  ]
+}

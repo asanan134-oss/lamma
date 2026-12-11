@@ -1,0 +1,247 @@
+{
+  "category": "science",
+  "name": "علوم",
+  "type": "question",
+  "questions": [
+    {
+      "id": "science-100-01",
+      "category": "science",
+      "points": 100,
+      "question": "ما الرمز الكيميائي للذهب؟",
+      "answer": "Au",
+      "i18n": {
+        "en": {
+          "question": "What is the chemical symbol for gold?",
+          "answer": "Au"
+        },
+        "pt": {
+          "question": "Qual é o símbolo químico do ouro?",
+          "answer": "Au"
+        }
+      }
+    },
+    {
+      "id": "science-100-02",
+      "category": "science",
+      "points": 100,
+      "question": "ما الكوكب الأقرب إلى الشمس؟",
+      "answer": "عطارد",
+      "i18n": {
+        "en": {
+          "question": "Which planet is closest to the Sun?",
+          "answer": "Mercury"
+        },
+        "pt": {
+          "question": "Qual planeta está mais próximo do Sol?",
+          "answer": "Mercúrio"
+        }
+      }
+    },
+    {
+      "id": "science-100-03",
+      "category": "science",
+      "points": 100,
+      "question": "ما الكوكب الذي نعيش عليه؟",
+      "answer": "الأرض"
+    },
+    {
+      "id": "science-100-04",
+      "category": "science",
+      "points": 100,
+      "question": "ما الغاز الذي نتنفسه لنعيش؟",
+      "answer": "الأكسجين"
+    },
+    {
+      "id": "science-100-05",
+      "category": "science",
+      "points": 100,
+      "question": "ما أقرب نجم إلى الأرض؟",
+      "answer": "الشمس"
+    },
+    {
+      "id": "science-200-01",
+      "category": "science",
+      "points": 200,
+      "question": "ما الغاز الذي تمتصه النباتات في عملية البناء الضوئي؟",
+      "answer": "ثاني أكسيد الكربون",
+      "i18n": {
+        "en": {
+          "question": "Which gas do plants absorb during photosynthesis?",
+          "answer": "Carbon dioxide"
+        },
+        "pt": {
+          "question": "Qual gás as plantas absorvem na fotossíntese?",
+          "answer": "Dióxido de carbono"
+        }
+      }
+    },
+    {
+      "id": "science-200-02",
+      "category": "science",
+      "points": 200,
+      "question": "كم عدد عظام جسم الإنسان البالغ؟",
+      "answer": "206 عظمات",
+      "i18n": {
+        "en": {
+          "question": "How many bones are in the adult human body?",
+          "answer": "206 bones"
+        },
+        "pt": {
+          "question": "Quantos ossos tem o corpo humano adulto?",
+          "answer": "206 ossos"
+        }
+      }
+    },
+    {
+      "id": "science-200-03",
+      "category": "science",
+      "points": 200,
+      "question": "ما الكوكب الأحمر؟",
+      "answer": "المريخ"
+    },
+    {
+      "id": "science-200-04",
+      "category": "science",
+      "points": 200,
+      "question": "ما أكبر كوكب في المجموعة الشمسية؟",
+      "answer": "المشتري"
+    },
+    {
+      "id": "science-200-05",
+      "category": "science",
+      "points": 200,
+      "question": "ما العضو الذي يضخ الدم في الجسم؟",
+      "answer": "القلب"
+    },
+    {
+      "id": "science-300-01",
+      "category": "science",
+      "points": 300,
+      "question": "ما أصلب مادة طبيعية معروفة؟",
+      "answer": "الألماس",
+      "i18n": {
+        "en": {
+          "question": "What is the hardest known natural material?",
+          "answer": "Diamond"
+        },
+        "pt": {
+          "question": "Qual é o material natural mais duro conhecido?",
+          "answer": "Diamante"
+        }
+      }
+    },
+    {
+      "id": "science-300-02",
+      "category": "science",
+      "points": 300,
+      "question": "ما وحدة قياس المقاومة الكهربائية؟",
+      "answer": "الأوم",
+      "i18n": {
+        "en": {
+          "question": "What is the unit of electrical resistance?",
+          "answer": "Ohm"
+        },
+        "pt": {
+          "question": "Qual é a unidade de resistência elétrica?",
+          "answer": "Ohm"
+        }
+      }
+    },
+    {
+      "id": "science-300-03",
+      "category": "science",
+      "points": 300,
+      "question": "ما الكوكب المشهور بحلقاته؟",
+      "answer": "زحل"
+    },
+    {
+      "id": "science-300-04",
+      "category": "science",
+      "points": 300,
+      "question": "كم عدد كواكب المجموعة الشمسية؟",
+      "answer": "8 كواكب"
+    },
+    {
+      "id": "science-400-01",
+      "category": "science",
+      "points": 400,
+      "question": "ما العنصر الكيميائي الذي رمزه K؟",
+      "answer": "البوتاسيوم",
+      "i18n": {
+        "en": {
+          "question": "Which chemical element has the symbol K?",
+          "answer": "Potassium"
+        },
+        "pt": {
+          "question": "Qual elemento químico tem o símbolo K?",
+          "answer": "Potássio"
+        }
+      }
+    },
+    {
+      "id": "science-400-02",
+      "category": "science",
+      "points": 400,
+      "question": "كم تبلغ سرعة الضوء في الفراغ تقريبًا؟",
+      "answer": "300 ألف كيلومتر في الثانية",
+      "i18n": {
+        "en": {
+          "question": "Roughly what is the speed of light in a vacuum?",
+          "answer": "About 300,000 km per second"
+        },
+        "pt": {
+          "question": "Qual é, aproximadamente, a velocidade da luz no vácuo?",
+          "answer": "Cerca de 300 mil km por segundo"
+        }
+      }
+    },
+    {
+      "id": "science-400-03",
+      "category": "science",
+      "points": 400,
+      "question": "ما الرمز الكيميائي للماء؟",
+      "answer": "H2O"
+    },
+    {
+      "id": "science-500-01",
+      "category": "science",
+      "points": 500,
+      "question": "ما العنصر الأكثر وفرة في الكون؟",
+      "answer": "الهيدروجين",
+      "i18n": {
+        "en": {
+          "question": "What is the most abundant element in the universe?",
+          "answer": "Hydrogen"
+        },
+        "pt": {
+          "question": "Qual é o elemento mais abundante do universo?",
+          "answer": "Hidrogênio"
+        }
+      }
+    },
+    {
+      "id": "science-500-02",
+      "category": "science",
+      "points": 500,
+      "question": "ما اسم أصغر عظمة في جسم الإنسان؟",
+      "answer": "الركاب (في الأذن الوسطى)",
+      "i18n": {
+        "en": {
+          "question": "What is the smallest bone in the human body?",
+          "answer": "Stapes (in the middle ear)"
+        },
+        "pt": {
+          "question": "Qual é o menor osso do corpo humano?",
+          "answer": "Estribo (no ouvido médio)"
+        }
+      }
+    },
+    {
+      "id": "science-500-03",
+      "category": "science",
+      "points": 500,
+      "question": "ما الرمز الكيميائي للحديد؟",
+      "answer": "Fe"
+    }
+  ]
+}
