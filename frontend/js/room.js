@@ -260,6 +260,7 @@ function updateHostUi() {
   badge.classList.toggle('hidden', !isHost());
   renderBuzzPanel();
   renderDialog();
+  renderChat();
 }
 
 // ---------- لوحة الجرس عند المضيف
@@ -370,6 +371,107 @@ function watchHostScreen() {
   new MutationObserver(() => { scheduleMirror(); renderBuzzPanel(); }).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
 }
 
+// ================================================================ المحادثة (للمضيف واللاعبين)
+let chatEl = null, chatOpen = false, chatSeen = 0, chatRendered = '';
+const CH_TAG = { mafia: 'chat.chMafia', dead: 'chat.chDead' };
+
+function buildChat() {
+  chatEl = document.createElement('div');
+  chatEl.className = 'chat-root hidden';
+  chatEl.innerHTML = `<button type="button" class="chat-fab"><span class="ms fill" aria-hidden="true">chat</span><span class="chat-badge hidden"></span></button>
+    <section class="chat-panel hidden" role="dialog" aria-label="">
+      <header class="chat-head"><span class="ms fill" aria-hidden="true">forum</span><b></b><span class="topbar-spacer"></span>
+        <button type="button" class="icon-btn small chat-x"><span class="ms" aria-hidden="true">close</span></button></header>
+      <ol class="chat-list" aria-live="polite"></ol>
+      <form class="chat-form"><input maxlength="300" autocomplete="off" dir="auto"><button type="submit" class="icon-btn chat-send"><span class="ms fill flip" aria-hidden="true">send</span></button></form>
+    </section>`;
+  document.body.appendChild(chatEl);
+  const fab = chatEl.querySelector('.chat-fab');
+  fab.setAttribute('aria-label', t('chat.title'));
+  fab.title = t('chat.title');
+  chatEl.querySelector('.chat-head b').textContent = t('chat.title');
+  chatEl.querySelector('.chat-panel').setAttribute('aria-label', t('chat.title'));
+  chatEl.querySelector('.chat-x').setAttribute('aria-label', t('room.close'));
+  chatEl.querySelector('.chat-send').setAttribute('aria-label', t('chat.send'));
+  fab.onclick = () => setChatOpen(!chatOpen);
+  chatEl.querySelector('.chat-x').onclick = () => setChatOpen(false);
+  const form = chatEl.querySelector('form');
+  form.onsubmit = async e => {
+    e.preventDefault();
+    const inp = form.querySelector('input');
+    const text = inp.value.trim();
+    if (!text || !room.code) return;
+    inp.value = '';
+    try {
+      const body = isHost() ? { hostToken: creds.hostToken, text } : { pid: creds.pid, ptoken: creds.ptoken, text };
+      await api('POST', `/${room.code}/chat`, body);
+      refresh();
+    } catch (er) {
+      inp.value = text;
+      showSnack(er.code === 'chat_closed' ? t('chat.closed') : er.code === 'too_fast' ? t('chat.tooFast') : t('room.error'));
+    }
+  };
+}
+
+function setChatOpen(v) {
+  chatOpen = v;
+  chatEl.querySelector('.chat-panel').classList.toggle('hidden', !v);
+  chatEl.classList.toggle('open', v);
+  renderChat();
+  if (v) {
+    const inp = chatEl.querySelector('input');
+    if (!inp.disabled && matchMedia('(min-width: 701px)').matches) inp.focus();
+  }
+}
+
+function renderChat() {
+  const active = !!room.code && !!room.state && (isHost() || !!room.state.me);
+  if (!chatEl) { if (!active) return; buildChat(); }
+  chatEl.classList.toggle('hidden', !active);
+  chatEl.classList.toggle('is-player', room.role === 'player');
+  if (!active) return;
+  const s = room.state;
+  const msgs = s.chat || [];
+  const myId = isHost() ? 'host' : s.me.id;
+  const lastId = msgs.length ? msgs[msgs.length - 1].id : 0;
+  if (chatOpen) chatSeen = lastId;
+  const unread = msgs.filter(m => m.id > chatSeen && m.from !== myId).length;
+  const badge = chatEl.querySelector('.chat-badge');
+  badge.textContent = unread > 9 ? '9+' : unread;
+  badge.classList.toggle('hidden', !unread);
+
+  // حالة الكتابة (مافيا: الليل صمت إلا للمافيا، واللي طلعوا يكتبون لبعض)
+  const can = s.chatCan;
+  const inp = chatEl.querySelector('input');
+  inp.disabled = !can;
+  inp.placeholder = !can ? t('chat.night') : can === 'mafia' ? t('chat.toMafia') : can === 'dead' ? t('chat.toDead') : t('chat.placeholder');
+  chatEl.querySelector('.chat-send').disabled = !can;
+  chatEl.querySelector('.chat-form').dataset.ch = can || 'none';
+
+  const key = lastId + '|' + msgs.length + '|' + (chatOpen ? 1 : 0);
+  if (!chatOpen || key === chatRendered) return;
+  chatRendered = key;
+  const list = chatEl.querySelector('.chat-list');
+  const atBottom = list.scrollHeight - list.scrollTop - list.clientHeight < 40;
+  list.innerHTML = msgs.length ? '' : `<li class="chat-empty hint">${esc(t('chat.empty'))}</li>`;
+  for (const m of msgs) {
+    const li = document.createElement('li');
+    const mine = m.from === myId;
+    li.className = 'chat-msg' + (mine ? ' mine' : '') + (m.from === 'host' ? ' host' : '') + (m.ch !== 'all' ? ' ch-' + m.ch : '');
+    const head = document.createElement('div');
+    head.className = 'chat-meta';
+    head.textContent = (m.from === 'host' ? t('chat.host') : m.name) + (CH_TAG[m.ch] ? ' · ' + t(CH_TAG[m.ch]) : '');
+    const body = document.createElement('div');
+    body.className = 'chat-text';
+    body.dir = 'auto';
+    body.textContent = m.text;
+    if (!mine) li.appendChild(head); else if (CH_TAG[m.ch]) { head.textContent = t(CH_TAG[m.ch]); li.appendChild(head); }
+    li.appendChild(body);
+    list.appendChild(li);
+  }
+  if (atBottom || key.endsWith('|1')) list.scrollTop = list.scrollHeight;
+}
+
 export async function initRoomHost() {
   const btn = $('roomBtn');
   if (!(await checkRoomsAvailable())) { btn?.classList.add('hidden'); return; }
@@ -475,6 +577,7 @@ async function leaveToHost() {
 let playerShell = false;
 function renderPlayer() {
   if (room.role !== 'player') return;
+  renderChat();
   const box = $('playerBox');
   if (!room.code) { playerShell = false; if (!box.querySelector('.join-panel')) renderJoin(''); return; }
   const s = room.state;

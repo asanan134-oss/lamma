@@ -75,10 +75,42 @@ router.post('/', (req, res) => {
     pub: null,           // حالة عامة تحددها اللعبة (مثل مافيا)
     priv: {},            // pid → حالة سرية لكل لاعب
     actions: {},         // pid → آخر اختيار أرسله اللاعب { kind, value, at }
+    chat: [],            // [{ id, from, name, text, at, ch }] — ch: all | mafia | dead
+    chatSeq: 0,
   };
   rooms.set(code, room);
   res.json({ code, hostToken: room.hostToken });
 });
+
+// ---------- المحادثة
+const MAX_CHAT = 200;
+const MAX_TEXT = 300;
+
+// قناة الرسالة تتحدد في السيرفر حسب حالة مافيا (لو شغّالة)، عشان ما أحد يقدر يكتب في قناة مو له
+function chatChannel(room, pid) {
+  const pub = room.pub;
+  if (!pid) return 'all';   // المضيف
+  if (!pub || pub.game !== 'mafia' || !Array.isArray(pub.players) || pub.phase === 'setup' || pub.phase === 'over') return 'all';
+  const p = pub.players.find(x => x.id === pid);
+  if (!p) return 'all';      // دخل بعد بداية اللعبة: يتفرج ويكتب للكل
+  if (!p.alive) return 'dead';
+  if (pub.phase === 'night') return room.priv[pid]?.role === 'mafia' ? 'mafia' : null;   // الليل: صمت إلا المافيا
+  return 'all';
+}
+
+// وش يشوف كل واحد من المحادثة
+function visibleChannels(room, pid, host) {
+  const pub = room.pub;
+  const mafiaOn = pub && pub.game === 'mafia' && Array.isArray(pub.players) && pub.phase !== 'setup';
+  if (!mafiaOn) return ['all'];
+  if (pub.phase === 'over') return ['all', 'mafia', 'dead'];   // نهاية اللعبة: تنكشف كل المحادثات
+  if (host) return ['all'];                                     // شاشة المضيف قدام الكل
+  const set = ['all'];
+  if (room.priv[pid]?.role === 'mafia') set.push('mafia');
+  const p = pub.players.find(x => x.id === pid);
+  if (p && !p.alive) set.push('dead');
+  return set;
+}
 
 // GET /api/rooms/:code?since=&pid=&ptoken=&hostToken=
 router.get('/:code', (req, res) => {
@@ -99,6 +131,9 @@ router.get('/:code', (req, res) => {
     mirror: room.mirror,
     pub: room.pub,
   };
+  const vis = visibleChannels(room, me?.id, host);
+  out.chat = room.chat.filter(m => vis.includes(m.ch)).slice(-100);
+  out.chatCan = host ? true : me ? chatChannel(room, me.id) : null;
   if (me) out.me = { id: me.id, name: me.name, priv: room.priv[me.id] || null, action: room.actions[me.id] || null };
   if (host) out.actions = room.actions;
   res.json(out);
@@ -159,6 +194,27 @@ router.post('/:code/act', (req, res) => {
   room.actions[p.id] = { kind: clean(req.body?.kind, 24), value: clean(req.body?.value, 40), at: Date.now() };
   touch(room);
   res.json({ ok: true });
+});
+
+// POST /api/rooms/:code/chat { text, pid+ptoken | hostToken }
+router.post('/:code/chat', (req, res) => {
+  const room = getRoom(req, res);
+  if (!room) return;
+  const host = isHost(room, req);
+  const p = host ? null : playerOf(room, req);
+  if (!host && !p) return res.status(403).json({ error: 'not_in_room' });
+  const text = String(req.body?.text ?? '').replace(/[\u0000-\u0008\u000b-\u001f\u007f]/g, '').trim().slice(0, MAX_TEXT);
+  if (!text) return res.status(400).json({ error: 'empty' });
+  const who = host ? room : p;
+  const now = Date.now();
+  if (who.lastChatAt && now - who.lastChatAt < 400) return res.status(429).json({ error: 'too_fast' });
+  const ch = chatChannel(room, p?.id);
+  if (!ch) return res.status(403).json({ error: 'chat_closed' });
+  who.lastChatAt = now;
+  room.chat.push({ id: ++room.chatSeq, from: host ? 'host' : p.id, name: host ? '' : p.name, text, at: now, ch });
+  if (room.chat.length > MAX_CHAT) room.chat.splice(0, room.chat.length - MAX_CHAT);
+  touch(room);
+  res.json({ ok: true, ch });
 });
 
 // POST /api/rooms/:code/host { hostToken, mirror?, pub?, priv?, clearBuzz?, buzzOpen?, clearActions?, kick? }
