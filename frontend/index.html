@@ -14,6 +14,7 @@
   <link rel="stylesheet" href="css/lang.css">
   <link rel="stylesheet" href="css/games.css">
   <link rel="stylesheet" href="css/room.css">
+  <link rel="stylesheet" href="css/baloot.css">
   <script>
     // اتجاه الصفحة قبل الرسم عشان ما ترمش لما اللغة غير العربي
     try { var l = JSON.parse(localStorage.getItem('lamma:lang')); if (l === 'en' || l === 'pt') { document.documentElement.lang = l; document.documentElement.dir = 'ltr'; } } catch (e) {}
@@ -100,6 +101,12 @@
           <h2 data-i18n="mf.title">مافيا</h2>
           <p data-i18n="mf.desc"></p>
           <button class="btn filled" data-open="mafia"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
+        </article>
+        <article class="game-card">
+          <div class="card-art bl-art" aria-hidden="true"><span class="c">A<i>♠</i></span><span class="c red">K<i>♥</i></span><span class="c">J<i>♣</i></span><span class="c red">10<i>♦</i></span></div>
+          <h2 data-i18n="bl.title">بلوت</h2>
+          <p data-i18n="bl.desc"></p>
+          <button class="btn filled" data-open="baloot"><span class="ms fill" aria-hidden="true">play_arrow</span><span data-i18n="home.enter">ادخل اللعبة</span></button>
         </article>
       </div>
     </section>
@@ -300,6 +307,11 @@
     <!-- مافيا -->
     <section id="mafia" class="view hidden">
       <div id="mfBox"></div>
+    </section>
+
+    <!-- بلوت -->
+    <section id="baloot" class="view hidden">
+      <div id="blBox"></div>
     </section>
 
     <!-- شاشة اللاعب في الجوال (غرفة اللعب) -->

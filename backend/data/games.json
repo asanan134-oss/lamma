@@ -347,6 +347,56 @@
           "tip": "No modo celular, deixem a tela do computador à vista de todos: ela nunca mostra papéis, só a noite, a manhã e a votação. O Detetive deve dar dicas em vez de se revelar cedo."
         }
       }
+    },
+    {
+      "id": "baloot",
+      "order": 8,
+      "icon": "playing_cards",
+      "name": "بلوت",
+      "summary": "لعبة الورق المعروفة: فريقين كل فريق لاعبين، صن وحكم ومشاريع، وأول فريق يوصل 152 يفوز.",
+      "players": "4 لاعبين: أنت وشريكك مقابلك ضد فريق. العب لحالك مع بوتات، أو افتح غرفة ويدخل أصحابك من جوالاتهم بـ QR أو الكود، والمقاعد الفاضية يلعبها بوت.",
+      "goal": "اجمعوا 152 نقطة قبل الفريق الثاني.",
+      "rules": [
+        "كل لاعب ياخذ 5 أوراق وتنكشف ورقة. الدور الأول: صن أو حكم على نوع الورقة المكشوفة أو بس، والصن يغلب الحكم.",
+        "لو الكل قال بس: الدور الثاني صن أو حكم بنوع ثاني. ولو الكل قال بس مرة ثانية ينعاد التوزيع.",
+        "المشتري ياخذ الورقة المكشوفة وورقتين، والباقين 3 أوراق، فيصير مع كل واحد 8.",
+        "لازم تتبع النوع. في الحكم لو ما عندك النوع لازم تقطع بالحكم (إلا لو شريكك ماسك)، ولازم تعلّي على حكم الخصم لو تقدر.",
+        "الصن 26 نقطة والحكم 16، والأرض (آخر أكلة) 10. لو المشتري ما جاب أكثر من النص يخسر وكل القيد يروح للخصم، ومن ياخذ كل الأكلات يسوي كبوت.",
+        "المشاريع تنحسب تلقائيًا: سرا، خمسين، مية، أربعمية، وبلوت (الشايب والبنت من الحكم). الفريق صاحب أعلى مشروع ياخذ مشاريعه."
+      ],
+      "tip": "في الغرفة كل واحد يشوف ورقه في جواله بس، فخلّوا المحادثة للمزح مو للإشارات 😄",
+      "i18n": {
+        "en": {
+          "name": "Baloot",
+          "summary": "The classic card game: two teams of two, Sun and Hokm with projects. The first team to 152 wins.",
+          "players": "4 players: you and your partner opposite against another team. Play alone against bots, or open a room so friends join on their phones with the QR or code; empty seats are played by bots.",
+          "goal": "Reach 152 points before the other team.",
+          "rules": [
+            "Each player gets 5 cards and one card is turned up. First round: Sun, Hokm in the up-card's suit, or Pass. Sun beats Hokm.",
+            "If everyone passes, second round: Sun or Hokm in another suit. If everyone passes again, the cards are redealt.",
+            "The buyer takes the up-card and two more; the others get 3, so everyone has 8.",
+            "You must follow suit. In Hokm, if you can't, you must trump (unless your partner is winning), and you must over-trump when you can.",
+            "Sun is worth 26 points and Hokm 16, with 10 for the last trick. If the buyer doesn't take more than half, all points go to the other team; taking every trick is Kaboot.",
+            "Projects are counted automatically: Sira, Fifty, Hundred, Four hundred and Baloot (K and Q of trump). The team with the highest project scores its projects."
+          ],
+          "tip": "In a room everyone sees only their own cards, so keep the chat for jokes, not signals 😄"
+        },
+        "pt": {
+          "name": "Baloot",
+          "summary": "O clássico jogo de cartas: duas duplas, Sun e Hokm com projetos. A primeira dupla a chegar a 152 vence.",
+          "players": "4 jogadores: você e seu parceiro em frente contra outra dupla. Jogue sozinho contra bots, ou abra uma sala para amigos entrarem pelo celular com o QR ou código; lugares vazios ficam com bots.",
+          "goal": "Chegar a 152 pontos antes da outra dupla.",
+          "rules": [
+            "Cada um recebe 5 cartas e uma é virada. Primeira rodada: Sun, Hokm no naipe da carta virada, ou Passo. Sun vence Hokm.",
+            "Se todos passarem, segunda rodada: Sun ou Hokm em outro naipe. Se todos passarem de novo, as cartas são redistribuídas.",
+            "Quem compra pega a carta virada e mais duas; os outros recebem 3, e todos ficam com 8.",
+            "É obrigatório seguir o naipe. No Hokm, se não tiver, é preciso trunfar (a menos que o parceiro esteja ganhando) e sobretrunfar quando possível.",
+            "Sun vale 26 pontos e Hokm 16, com 10 pela última vaza. Se quem comprou não fizer mais da metade, todos os pontos vão para a outra dupla; levar todas as vazas é Kaboot.",
+            "Projetos são contados automaticamente: Sira, Cinquenta, Cem, Quatrocentos e Baloot (K e Q do trunfo). A dupla com o maior projeto marca os seus."
+          ],
+          "tip": "Na sala cada um vê só as próprias cartas, então usem o chat para brincar, não para sinais 😄"
+        }
+      }
     }
   ]
 }

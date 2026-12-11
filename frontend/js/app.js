@@ -11,6 +11,7 @@ import { initRipple } from './ripple.js';
 import { initInfo } from './info.js';
 import { initRoomHost, wantsPlayerMode, startPlayer, goJoin, checkRoomsAvailable } from './room.js';
 import { initMafia, registerMafiaPlayer } from './mafia.js';
+import { initBaloot, registerBalootPlayer } from './baloot.js';
 
 // خمسة ألوان أساس (Material You)، ولكل لون وضع فاتح وداكن
 const THEMES = [
@@ -115,7 +116,7 @@ async function main() {
   initThemes();
   initRipple();
   // جوال لاعب داخل غرفة: يشوف شاشة المضيف والجرس فقط
-  if (wantsPlayerMode()) { registerMafiaPlayer(); await startPlayer(); return; }
+  if (wantsPlayerMode()) { registerMafiaPlayer(); registerBalootPlayer(); await startPlayer(); return; }
   initHuroofName();
   document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => show(b.dataset.open));
   document.getElementById('backBtn').onclick = () => show('home');
@@ -127,6 +128,7 @@ async function main() {
   }
   await initRoomHost();
   initMafia();
+  initBaloot();
   initHomeJoin();
   const saved = load('view', 'home');
   show(document.getElementById(saved)?.classList.contains('view') && saved !== 'player' ? saved : 'home');

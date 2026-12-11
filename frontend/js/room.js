@@ -305,7 +305,7 @@ function beep() {
 
 // ---------- نقل شاشة المضيف للجوالات
 // نسخة من الشاشة الحالية بدون العناصر المخفية (مثل الإجابة قبل كشفها) وبدون الحقول والسكربتات.
-const NO_MIRROR = new Set(['home', 'mafia']);
+const NO_MIRROR = new Set(['home', 'mafia', 'baloot']);
 function snapshot() {
   const view = document.body.dataset.view || 'home';
   if (NO_MIRROR.has(view)) return { view, html: '' };
