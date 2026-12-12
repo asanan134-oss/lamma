@@ -3,6 +3,7 @@
    fun      = «مرح وحيوي»   : بنفسجي ليلي + وردي وأصفر وفيروزي، Lalezar + Baloo Bhaijaan 2
    neon     = «نيون وألعاب»  : أسود + سماوي ووردي نيون وأخضر ليموني، Changa + Tajawal
    heritage = «تراث وجلسة»  : رملي + زعفران وأحمر سدو ونيلي، Reem Kufi + IBM Plex Sans Arabic
+   paper    = «ورقي كرتوني» : كريمي منقّط + حدود سوداء وظلال صلبة وألوان باستيل، Marhey + Rubik
    كل تصميم يعرّف متغيرات --md-* اللي يستخدمها باقي الموقع، والخطوط، ولمسات الشكل.
    ===================================================================== */
 
@@ -122,6 +123,45 @@
   --md-scrim: #000000;
   --md-shadow: #2b1b12;
   --btn-depth: #5b1a12;
+  color-scheme: light;
+}
+
+/* ---------------- 4) ورقي كرتوني ---------------- */
+[data-theme="paper"] {
+  --font-body: "Rubik", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Marhey", "Rubik", system-ui, sans-serif;
+  --display-weight: 700;
+  --md-primary: #111111;
+  --md-on-primary: #fff4df;
+  --md-primary-container: #ffd84d;
+  --md-on-primary-container: #111111;
+  --md-secondary: #ff8fb8;
+  --md-on-secondary: #111111;
+  --md-secondary-container: #ff8fb8;
+  --md-on-secondary-container: #111111;
+  --md-tertiary: #1f6fd1;
+  --md-on-tertiary: #ffffff;
+  --md-tertiary-container: #8ec5ff;
+  --md-on-tertiary-container: #111111;
+  --md-error: #c8321f;
+  --md-on-error: #ffffff;
+  --md-error-container: #ff6b5c;
+  --md-on-error-container: #111111;
+  --md-surface: #fff4df;
+  --md-on-surface: #111111;
+  --md-on-surface-variant: #3d3a33;
+  --md-surface-container-lowest: #ffffff;
+  --md-surface-container-low: #ffffff;
+  --md-surface-container: #fff9ee;
+  --md-surface-container-high: #f6e6c6;
+  --md-surface-container-highest: #ecd8b0;
+  --md-outline: #111111;
+  --md-outline-variant: #c9b48c;
+  --md-inverse-surface: #111111;
+  --md-inverse-on-surface: #fff4df;
+  --md-inverse-primary: #ffd84d;
+  --md-scrim: #000000;
+  --md-shadow: #111111;
   color-scheme: light;
 }
 
@@ -274,3 +314,42 @@ h1, h2, h3, .logo { font-weight: var(--display-weight); }
 [data-theme="heritage"] .xo-art { background-color: #e7d3b3; color: #2b1b12; }
 [data-theme="heritage"] .sj-art b { color: #9c2f24; }
 [data-theme="heritage"] .room-code { color: #9c2f24; }
+
+/* =====================================================================
+   لمسات «ورقي كرتوني»
+   ===================================================================== */
+[data-theme="paper"] body {
+  background-color: #fff4df; background-image: radial-gradient(#e6d3ae 1.6px, transparent 1.6px); background-size: 22px 22px;
+}
+[data-theme="paper"] { --r-xl: 24px; --r-lg: 18px; --r-md: 14px; --e1: 4px 4px 0 #111; --e2: 6px 6px 0 #111; --e3: 8px 8px 0 #111; }
+[data-theme="paper"] .topbar { background: #fff4df; border-bottom: 3px solid #111; }
+[data-theme="paper"] .logo-mark {
+  background: #ffd84d; color: #111; border: 3px solid #111; border-radius: 14px; box-shadow: 3px 3px 0 #111; transform: rotate(-4deg);
+}
+[data-theme="paper"] .btn.filled, [data-theme="paper"] .btn.tonal, [data-theme="paper"] .btn.outlined {
+  border: 3px solid #111; border-radius: 14px; box-shadow: 4px 4px 0 #111;
+  transition: transform .12s, box-shadow .12s;
+}
+[data-theme="paper"] .btn.filled { box-shadow: 4px 4px 0 #ff8fb8; }
+[data-theme="paper"] .btn.tonal { background: #ff8fb8; color: #111; }
+[data-theme="paper"] .btn.outlined { background: #fff; color: #111; }
+[data-theme="paper"] .btn.filled:hover:not(:disabled), [data-theme="paper"] .btn.tonal:hover:not(:disabled), [data-theme="paper"] .btn.outlined:hover:not(:disabled) { transform: translate(-2px, -2px); }
+[data-theme="paper"] .btn.filled:active:not(:disabled), [data-theme="paper"] .btn.tonal:active:not(:disabled), [data-theme="paper"] .btn.outlined:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #111; }
+[data-theme="paper"] .icon-btn[aria-expanded="true"] { background: #ffd84d; color: #111; }
+[data-theme="paper"] .game-card {
+  background: #fff; border: 3px solid #111; box-shadow: 6px 6px 0 #111; transition: transform .15s;
+}
+[data-theme="paper"] .game-card:hover { transform: rotate(-1deg) translateY(-4px); box-shadow: 6px 6px 0 #111; }
+[data-theme="paper"] .card-art { border-bottom: 3px solid #111; }
+[data-theme="paper"] .sj-art { background: #ffd84d; color: #111; }
+[data-theme="paper"] .hr-art { background: #8ec5ff; color: #111; }
+[data-theme="paper"] .kh-art { background: #ff8fb8; color: #111; }
+[data-theme="paper"] .mz-art { background: #9fe3c4; color: #111; }
+[data-theme="paper"] .sl-art { background: #c9b2ff; color: #111; }
+[data-theme="paper"] .xo-art { background: #ffb27a; color: #111; }
+[data-theme="paper"] .sj-art b { background: #fff; color: #111; border: 2.5px solid #111; box-shadow: 3px 3px 0 #111; }
+[data-theme="paper"] .menu, [data-theme="paper"] .lang-menu {
+  background: #fff9ee !important; border: 3px solid #111 !important; border-radius: 16px !important; box-shadow: 6px 6px 0 #111 !important;
+}
+[data-theme="paper"] .design-opt[aria-checked="true"] { background: #ffd84d; }
+[data-theme="paper"] .room-code { color: #111; }

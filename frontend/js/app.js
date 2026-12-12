@@ -15,11 +15,12 @@ import { initBaloot, registerBalootPlayer } from './baloot.js';
 import { initMuteButton } from './fx.js';
 import { registerHuroofPlayer } from './huroof-room.js';
 
-// ثلاثة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
+// أربعة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
 const DESIGNS = [
   { id: 'fun', mode: 'dark', bg: '#1A0B3D', dots: ['#FF3D7F', '#FFC83D', '#2EE6D6'] },
   { id: 'neon', mode: 'dark', bg: '#07060F', dots: ['#22F0FF', '#FF2BD6', '#B6FF3B'] },
   { id: 'heritage', mode: 'light', bg: '#F4EADB', dots: ['#9C2F24', '#D8912A', '#263F63'] },
+  { id: 'paper', mode: 'light', bg: '#FFF4DF', dots: ['#FFD84D', '#FF8FB8', '#8EC5FF'] },
 ];
 
 function initThemes() {
