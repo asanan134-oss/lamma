@@ -521,6 +521,10 @@ export const closeHostRoom = () => closeRoom();
 // ================================================================ اللاعب (الجوال)
 const playerViews = new Map();   // view → (container, state, api) لعرض خاص بلعبة (مثل مافيا)
 export const setPlayerRenderer = (view, fn) => playerViews.set(view, fn);
+// لوحة إضافية فوق شاشة المضيف المنقولة (مثل اختيار الفريق وخانة الجواب في حروف مع)
+// fn(container, state, api) ترجع { buzzDisabled, buzzLabel } أو لا شي
+const playerOverlays = new Map();
+export const setPlayerOverlay = (view, fn) => playerOverlays.set(view, fn);
 
 export const playerApi = {
   act: (kind, value) => api('POST', `/${room.code}/act`, { pid: creds.pid, ptoken: creds.ptoken, kind, value }).then(refresh),
@@ -624,6 +628,7 @@ function renderPlayer() {
       </div>
       <div class="player-offline hidden"><span class="ms" aria-hidden="true">wifi_off</span>${esc(t('room.offline'))}</div>
       <div class="player-game"></div>
+      <div class="player-extra"></div>
       <div class="player-stage"><p class="hint pl-wait"></p><div class="mirror"></div></div>
       <div class="buzz-wrap"><button type="button" class="buzzer"><span class="ms fill" aria-hidden="true">notifications_active</span><span class="lbl"></span></button></div>`;
     box.querySelector('.pl-leave').onclick = () => { if (confirm(t('room.leaveConfirm'))) leaveToHost(); };
@@ -651,6 +656,10 @@ function renderPlayer() {
   buzzWrap.classList.toggle('hidden', !!custom);
   if (custom) { custom(gameBox, s, playerApi); return; }
 
+  const extra = box.querySelector('.player-extra');
+  const overlay = playerOverlays.get(view);
+  const ov = overlay ? overlay(extra, s, playerApi) || {} : {};
+  if (!overlay && extra.innerHTML) extra.innerHTML = '';
   const wait = box.querySelector('.pl-wait');
   const mirror = box.querySelector('.mirror');
   const html = s.mirror?.html || '';
@@ -666,7 +675,9 @@ function renderPlayer() {
   const btn = box.querySelector('.buzzer');
   btn.classList.toggle('pressed', pos >= 0);
   btn.classList.toggle('first', pos === 0);
-  btn.querySelector('.lbl').textContent = pos < 0 ? t('room.buzz') : pos === 0 ? t('room.buzzFirst') : t('room.buzzPos', { n: pos + 1 });
+  btn.querySelector('.lbl').textContent = ov.buzzLabel || (pos < 0 ? t('room.buzz') : pos === 0 ? t('room.buzzFirst') : t('room.buzzPos', { n: pos + 1 }));
+  btn.disabled = !!ov.buzzDisabled;
+  btn.classList.toggle('off', !!ov.buzzDisabled);
 }
 
 function kicked() {

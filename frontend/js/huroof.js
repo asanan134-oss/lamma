@@ -1,6 +1,7 @@
 import { repo } from './data.js';
 import { load, save, getSeen, resetSeen, markSeen } from './storage.js';
 import { openModal } from './modal.js';
+import * as HQ from './huroof-room.js';
 import { doubleClickButton } from './confirm.js';
 import { showSnack } from './snackbar.js';
 import { celebrate } from './celebrate.js';
@@ -145,6 +146,8 @@ function undo() {
 }
 
 export async function initHuroof() {
+  HQ.configure({ teamNames: () => [nm(0), nm(1)], teamColors: COLORS });
+  HQ.initHuroofRoomHost();
   allLetters = await repo.letters();
   state = load(KEY, null);
   if (!state || !state.letters?.every(l => allLetters.includes(l))) state = newBoard();
@@ -292,11 +295,14 @@ async function openCell(i) {
     text: h.hint,
     answer: h.answer,
     buttons: [
-      { label: t('game.answered', { team: nm(0) }), cls: 'filled t0', icon: 'circle', onClick: () => resolve(i, h, 0) },
-      { label: t('game.answered', { team: nm(1) }), cls: 'filled t1', icon: 'square', onClick: () => resolve(i, h, 1) },
-      { label: t('game.nobody'), cls: 'outlined', icon: 'block', onClick: () => resolve(i, h, null) },
+      { label: t('game.answered', { team: nm(0) }), cls: 'filled t0', icon: 'circle', onClick: () => { HQ.endQuestion(); resolve(i, h, 0); } },
+      { label: t('game.answered', { team: nm(1) }), cls: 'filled t1', icon: 'square', onClick: () => { HQ.endQuestion(); resolve(i, h, 1); } },
+      { label: t('game.nobody'), cls: 'outlined', icon: 'block', onClick: () => { HQ.endQuestion(); resolve(i, h, null); } },
     ],
+    onBack: () => HQ.endQuestion(),
   });
+  // الغرفة: الجرس وخانة الجواب في الجوالات
+  HQ.startQuestion({ answer: h.answer, onAward: team => resolve(i, h, team) });
 }
 
 function roundLabel(n) {
@@ -330,6 +336,7 @@ function initMainButton() {
 }
 
 function newMatch() {
+  HQ.resetMatch();
   state = newBoard(state.names, undefined, undefined, state.lastLevel);
   persist();
   render();

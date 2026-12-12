@@ -13,6 +13,7 @@ import { initRoomHost, wantsPlayerMode, startPlayer, goJoin, checkRoomsAvailable
 import { initMafia, registerMafiaPlayer } from './mafia.js';
 import { initBaloot, registerBalootPlayer } from './baloot.js';
 import { initMuteButton } from './fx.js';
+import { registerHuroofPlayer } from './huroof-room.js';
 
 // خمسة ألوان أساس (Material You)، ولكل لون وضع فاتح وداكن
 const THEMES = [
@@ -118,7 +119,7 @@ async function main() {
   initRipple();
   initMuteButton();
   // جوال لاعب داخل غرفة: يشوف شاشة المضيف والجرس فقط
-  if (wantsPlayerMode()) { registerMafiaPlayer(); registerBalootPlayer(); await startPlayer(); return; }
+  if (wantsPlayerMode()) { registerMafiaPlayer(); registerBalootPlayer(); registerHuroofPlayer(); await startPlayer(); return; }
   initHuroofName();
   document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => show(b.dataset.open));
   document.getElementById('backBtn').onclick = () => show('home');

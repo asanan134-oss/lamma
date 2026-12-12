@@ -194,7 +194,7 @@ router.post('/:code/act', (req, res) => {
   if (!room) return;
   const p = playerOf(room, req);
   if (!p) return res.status(403).json({ error: 'not_in_room' });
-  room.actions[p.id] = { kind: clean(req.body?.kind, 24), value: clean(req.body?.value, 40), at: Date.now() };
+  room.actions[p.id] = { kind: clean(req.body?.kind, 24), value: clean(req.body?.value, 80), at: Date.now() };
   touch(room);
   res.json({ ok: true });
 });
