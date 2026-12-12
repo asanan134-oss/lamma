@@ -108,9 +108,9 @@ body.player-mode .info-top, body.player-mode .room-btn { display: none !importan
 .buzzer.first { background: var(--md-primary); color: var(--md-on-primary); }
 
 /* ---------- مافيا ---------- */
-.mf-art { background: var(--md-error-container); color: var(--md-on-error-container); }
-.mf-art > .ms { font-size: 4.2em; }
-.mf-art i { font-style: normal; font-size: 1.7em; opacity: .75; }
+.mf-art { background: #0b1026; padding: 0; overflow: hidden; }
+.mf-art svg { width: 100%; height: 100%; display: block; }
+.game-card:hover .mf-art path[fill="#ff4d4d"] { filter: drop-shadow(0 0 3px #ff4d4d); }
 .mf-head { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; margin-bottom: 1rem; }
 .mf-head h2 { margin: 0 !important; flex: 1; }
 .mf-stage, .mf-phone { max-width: 900px; }

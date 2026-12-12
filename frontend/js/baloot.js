@@ -9,6 +9,7 @@ import { room, isHost, hostSend, onRoom, openRoomDialog, setPlayerRenderer, onRe
 import { sound, announce, floatEmoji, reactionBar } from './fx.js';
 import { showSnack } from './snackbar.js';
 import * as E from './baloot-engine.js';
+import { cardSvg, ensureCardSprite } from './cards-svg.js';
 import './baloot-i18n.js';
 
 const KEY = 'bl:state';
@@ -41,7 +42,7 @@ const bidText = b => (!b ? '' : b === 'pass' ? t('bl.pass') : b === 'sun' ? t('b
 function cardHtml(c, { btn, ok, cls = '' } = {}) {
   const s = c[0], r = RANK_LABEL[c[1]] || c[1];
   const red = s === 'H' || s === 'D';
-  const inner = `<b>${r}</b><i>${SYM[s]}</i><em>${SYM[s]}</em>`;
+  const inner = cardSvg(c);
   return btn
     ? `<button type="button" class="bl-card ${red ? 'red' : ''} ${ok ? 'ok' : 'no'} ${cls}" data-card="${c}" ${ok ? '' : 'disabled'} aria-label="${r} ${esc(suitName(s))}">${inner}</button>`
     : `<span class="bl-card ${red ? 'red' : ''} ${cls}" aria-label="${r} ${esc(suitName(s))}">${inner}</span>`;
@@ -609,11 +610,14 @@ function renderPlayer(box, st, papi) {
 // ---------------------------------------------------------------- التهيئة
 let reactHooked = false;
 export const registerBalootPlayer = () => {
+  ensureCardSprite();
   setPlayerRenderer('baloot', renderPlayer);
   if (!reactHooked) { reactHooked = true; onReaction(onIncomingReaction); }
 };
 
 export function initBaloot() {
+  ensureCardSprite();
+  document.querySelectorAll('.bl-art .c').forEach((el, i) => { el.innerHTML = cardSvg(['SA', 'HK', 'CJ', 'DT'][i] || 'SA'); });
   registerBalootPlayer();
   onRoom(onRoomUpdate);
   onRoom(renderBalChat);

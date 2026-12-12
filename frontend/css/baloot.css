@@ -8,6 +8,8 @@
 .bl-art .c:nth-child(3) { transform: rotate(3deg) translateY(-6px); }
 .bl-art .c:nth-child(4) { transform: rotate(8deg); }
 .bl-art .c i { font-style: normal; font-size: 1.2em; }
+.bl-art .c:has(.card-svg) { position: relative; overflow: hidden; width: 3.4rem; height: 4.76rem; }
+.bl-art .c .card-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 .bl-art .c.red { color: #c62828; }
 
 .bl-seats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .8rem; margin-bottom: .8rem; }
@@ -63,15 +65,12 @@
 
 /* الورقة */
 .bl-card {
-  position: relative; width: 3.6rem; height: 5rem; border-radius: 8px; background: #fff; color: #1c1b1f; border: 1px solid #d0d0d0;
+  position: relative; width: 4rem; height: 5.6rem; border-radius: 7px; background: #fff; overflow: hidden; color: #1c1b1f; border: 1px solid #d0d0d0;
   display: inline-block; font: inherit; padding: 0; box-shadow: 0 2px 6px rgba(0,0,0,.3); flex: none; direction: ltr;
 }
-.bl-card.big { width: 4.6rem; height: 6.4rem; }
+.bl-card.big { width: 5rem; height: 7rem; }
+.bl-card .card-svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 .bl-card.red { color: #c62828; }
-.bl-card b { position: absolute; top: .2rem; left: .35rem; font-size: 1.05rem; line-height: 1; font-weight: 700; }
-.bl-card i { position: absolute; top: 1.3rem; left: .35rem; font-style: normal; font-size: .9rem; line-height: 1; }
-.bl-card em { position: absolute; right: .3rem; bottom: .15rem; font-style: normal; font-size: 1.9rem; line-height: 1; }
-.bl-card.big b { font-size: 1.3rem; } .bl-card.big em { font-size: 2.5rem; }
 
 .bl-banner { text-align: center; font-weight: 600; min-height: 1.5em; margin: 0; }
 .bl-projects { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; justify-content: center; }
@@ -83,7 +82,7 @@
 
 /* يدك */
 .bl-hand { display: flex; justify-content: center; flex-wrap: nowrap; padding: .6rem .4rem 0; overflow-x: auto; direction: ltr; }
-.bl-hand .bl-card { margin-inline-start: -.9rem; cursor: pointer; transition: transform .12s ease, opacity .15s ease; }
+.bl-hand .bl-card { margin-inline-start: -1.3rem; cursor: pointer; transition: transform .12s ease, opacity .15s ease; }
 .bl-hand .bl-card:first-child { margin-inline-start: 0; }
 .bl-hand .bl-card.ok:hover, .bl-hand .bl-card.ok:focus-visible { transform: translateY(-10px); z-index: 2; }
 .bl-hand .bl-card.no { cursor: default; }
@@ -106,9 +105,8 @@
   .p-left .bl-name, .p-right .bl-name { flex-direction: column; gap: 0; padding: .25rem .4rem; border-radius: var(--r-md); }
   .p-left .bl-name b, .p-right .bl-name b { white-space: normal; font-size: .78em; line-height: 1.15; }
   .bl-trick { width: 170px; height: 180px; }
-  .bl-card { width: 2.9rem; height: 4.1rem; }
-  .bl-card em { font-size: 1.5rem; }
-  .bl-hand .bl-card { width: 3.1rem; height: 4.4rem; margin-inline-start: -.7rem; }
+  .bl-card { width: 2.9rem; height: 4.06rem; }
+  .bl-hand .bl-card { width: 3.3rem; height: 4.62rem; margin-inline-start: -1.1rem; }
 }
 
 /* ---------- التخطيط مع المحادثة ---------- */
