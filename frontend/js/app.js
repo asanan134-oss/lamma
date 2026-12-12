@@ -14,6 +14,7 @@ import { initMafia, registerMafiaPlayer } from './mafia.js';
 import { initBaloot, registerBalootPlayer } from './baloot.js';
 import { initMuteButton } from './fx.js';
 import { registerHuroofPlayer } from './huroof-room.js';
+import { trackVisit, trackGame } from './track.js';
 
 // أربعة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
 const DESIGNS = [
@@ -91,6 +92,7 @@ function show(view) {
   document.getElementById('backBtn').classList.toggle('hidden', view === 'home');
   document.body.dataset.view = view;
   save('view', view);
+  trackGame(view);
   window.scrollTo(0, 0);
 }
 
@@ -112,6 +114,7 @@ async function main() {
   initThemes();
   initRipple();
   initMuteButton();
+  trackVisit();
   // جوال لاعب داخل غرفة: يشوف شاشة المضيف والجرس فقط
   if (wantsPlayerMode()) { registerMafiaPlayer(); registerBalootPlayer(); registerHuroofPlayer(); await startPlayer(); return; }
   initHuroofName();
