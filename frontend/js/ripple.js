@@ -1,5 +1,5 @@
 // موجة الضغط (ripple) على الأزرار والخانات
-const SELECTOR = '.btn, .icon-btn, .chip, .sj-cell, .menu-item, .lang-btn, .lang-opt, .swatch';
+const SELECTOR = '.btn, .icon-btn, .chip, .sj-cell, .menu-item, .lang-btn, .lang-opt, .design-opt';
 
 export function initRipple() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;

@@ -15,56 +15,49 @@ import { initBaloot, registerBalootPlayer } from './baloot.js';
 import { initMuteButton } from './fx.js';
 import { registerHuroofPlayer } from './huroof-room.js';
 
-// خمسة ألوان أساس (Material You)، ولكل لون وضع فاتح وداكن
-const THEMES = [
-  { id: 'gold', color: '#C9A227' },
-  { id: 'emerald', color: '#1F8A5E' },
-  { id: 'violet', color: '#7B4FD6' },
-  { id: 'rose', color: '#D6457A' },
-  { id: 'orange', color: '#E8781E' },
+// ثلاثة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
+const DESIGNS = [
+  { id: 'fun', mode: 'dark', bg: '#1A0B3D', dots: ['#FF3D7F', '#FFC83D', '#2EE6D6'] },
+  { id: 'neon', mode: 'dark', bg: '#07060F', dots: ['#22F0FF', '#FF2BD6', '#B6FF3B'] },
+  { id: 'heritage', mode: 'light', bg: '#F4EADB', dots: ['#9C2F24', '#D8912A', '#263F63'] },
 ];
 
 function initThemes() {
   const root = document.documentElement;
-  const box = document.getElementById('themes');
-  const modeBtn = document.getElementById('modeBtn');
-  let theme = load('theme', 'gold');
-  let mode = load('mode', null);
-  if (theme === 'light') { theme = 'gold'; mode = mode || 'light'; }   // الثيم القديم «فاتح»
-  if (!THEMES.some(x => x.id === theme)) theme = 'gold';
-  if (mode !== 'light' && mode !== 'dark') mode = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+  const box = document.getElementById('designs');
+  let design = load('design', 'fun');
+  if (!DESIGNS.some(x => x.id === design)) design = 'fun';
 
   const apply = () => {
-    root.dataset.theme = theme;
-    root.dataset.mode = mode;
-    save('theme', theme);
-    save('mode', mode);
-    box.querySelectorAll('.swatch').forEach(d => {
-      const on = d.dataset.id === theme;
-      d.classList.toggle('active', on);
-      d.setAttribute('aria-checked', String(on));
-    });
-    modeBtn.querySelector('.ms').textContent = mode === 'dark' ? 'light_mode' : 'dark_mode';
-    modeBtn.querySelector('.mode-label').textContent = t(mode === 'dark' ? 'theme.lightMode' : 'theme.dark');
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', getComputedStyle(root).getPropertyValue('--md-surface-container').trim());
+    const d = DESIGNS.find(x => x.id === design);
+    root.dataset.theme = d.id;
+    root.dataset.mode = d.mode;   // قواعد قديمة تعتمد على الفاتح/الداكن
+    save('design', d.id);
+    box.querySelectorAll('.design-opt').forEach(b => b.setAttribute('aria-checked', String(b.dataset.id === design)));
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', d.bg);
   };
-  for (const th of THEMES) {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'swatch';
-    b.dataset.id = th.id;
-    b.title = t('theme.' + th.id);
-    b.setAttribute('role', 'menuitemradio');
-    b.setAttribute('aria-label', b.title);
-    b.style.setProperty('--sw', th.color);
-    b.innerHTML = '<span class="ms" aria-hidden="true">check</span>';
-    b.onclick = () => { theme = th.id; apply(); };
-    box.appendChild(b);
-  }
-  modeBtn.onclick = () => { mode = mode === 'dark' ? 'light' : 'dark'; apply(); };
-  apply();
+  const render = () => {
+    box.innerHTML = '';
+    for (const d of DESIGNS) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'design-opt';
+      b.dataset.id = d.id;
+      b.setAttribute('role', 'menuitemradio');
+      b.style.setProperty('--pv-bg', d.bg);
+      b.innerHTML = '<span class="radio" aria-hidden="true"></span>'
+        + '<span class="prev" aria-hidden="true">' + d.dots.map(c => '<i style="background:' + c + '"></i>').join('') + '</span>'
+        + '<span class="txt"><b></b><small></small></span>';
+      b.querySelector('b').textContent = t('theme.' + d.id);
+      b.querySelector('small').textContent = t('theme.' + d.id + 'Sub');
+      b.onclick = () => { design = d.id; apply(); };
+      box.appendChild(b);
+    }
+    apply();
+  };
+  render();
 
-  // فتح وقفل قائمة الألوان
+  // فتح وقفل قائمة التصاميم
   const wrap = document.getElementById('themeMenuWrap');
   const btn = document.getElementById('themeBtn');
   const menu = document.getElementById('themeMenu');
