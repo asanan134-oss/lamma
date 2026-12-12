@@ -455,9 +455,10 @@ function renderChat() {
   const active = !!room.code && !!room.state && (isHost() || !!room.state.me);
   if (!chatEl) { if (!active) return; buildChat(); }
   const curView = isHost() ? document.body.dataset.view : room.state?.mirror?.view;
-  const embedded = EMBED_CHAT.has(curView);
-  if (embedded && chatOpen) setChatOpen(false);
-  chatEl.classList.toggle('hidden', !active || embedded);
+  // الشات العائم يطلع بس داخل لعبة: يختفي في الرئيسية، وفي البلوت له لوحته الخاصة
+  const off = !curView || curView === 'home' || EMBED_CHAT.has(curView);
+  if (off && chatOpen) setChatOpen(false);
+  chatEl.classList.toggle('hidden', !active || off);
   chatEl.classList.toggle('is-player', room.role === 'player');
   if (!active) return;
   const s = room.state;
