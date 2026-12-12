@@ -1,341 +1,355 @@
-/* ألوان Material 3 مولّدة من لون أساس لكل ثيم (material-color-utilities, Tonal Spot) */
-[data-theme="gold"][data-mode="light"] {
-  --md-primary: #745b0c;
+/* =====================================================================
+   لمّة — ثلاثة تصاميم يختار منها المستخدم (القائمة في الشريط العلوي)
+   fun      = «مرح وحيوي»   : بنفسجي ليلي + وردي وأصفر وفيروزي، Lalezar + Baloo Bhaijaan 2
+   neon     = «نيون وألعاب»  : أسود + سماوي ووردي نيون وأخضر ليموني، Changa + Tajawal
+   heritage = «تراث وجلسة»  : رملي + زعفران وأحمر سدو ونيلي، Reem Kufi + IBM Plex Sans Arabic
+   paper    = «ورقي كرتوني» : كريمي منقّط + حدود سوداء وظلال صلبة وألوان باستيل، Marhey + Rubik
+   كل تصميم يعرّف متغيرات --md-* اللي يستخدمها باقي الموقع، والخطوط، ولمسات الشكل.
+   ===================================================================== */
+
+/* ---------------- 1) مرح وحيوي ---------------- */
+:root, [data-theme="fun"] {
+  --font-body: "Baloo Bhaijaan 2", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Lalezar", "Baloo Bhaijaan 2", system-ui, sans-serif;
+  --display-weight: 400;
+  --md-primary: #ff3d7f;
   --md-on-primary: #ffffff;
-  --md-primary-container: #ffe08e;
-  --md-on-primary-container: #584400;
-  --md-secondary: #695d3f;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #f2e1bb;
-  --md-on-secondary-container: #51462a;
-  --md-tertiary: #47664a;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #c9ecc8;
-  --md-on-tertiary-container: #304d33;
-  --md-error: #ba1a1a;
-  --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #93000a;
-  --md-surface: #fff8f1;
-  --md-on-surface: #1f1b13;
-  --md-on-surface-variant: #4c4639;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #fbf2e5;
-  --md-surface-container: #f6eddf;
-  --md-surface-container-high: #f0e7d9;
-  --md-surface-container-highest: #eae1d4;
-  --md-outline: #7e7667;
-  --md-outline-variant: #cfc5b4;
-  --md-inverse-surface: #343027;
-  --md-inverse-on-surface: #f8f0e2;
-  --md-inverse-primary: #e4c36c;
+  --md-primary-container: #5c1a5e;
+  --md-on-primary-container: #ffd6e5;
+  --md-secondary: #ffc83d;
+  --md-on-secondary: #1a0b3d;
+  --md-secondary-container: #ffc83d;
+  --md-on-secondary-container: #1a0b3d;
+  --md-tertiary: #2ee6d6;
+  --md-on-tertiary: #1a0b3d;
+  --md-tertiary-container: #124d63;
+  --md-on-tertiary-container: #c4fff9;
+  --md-error: #ff6b6b;
+  --md-on-error: #2a0008;
+  --md-error-container: #6b1030;
+  --md-on-error-container: #ffd9de;
+  --md-surface: #1a0b3d;
+  --md-on-surface: #ffffff;
+  --md-on-surface-variant: #d9ccff;
+  --md-surface-container-lowest: #12072d;
+  --md-surface-container-low: #221050;
+  --md-surface-container: #2a1660;
+  --md-surface-container-high: #331d6e;
+  --md-surface-container-highest: #3d2a75;
+  --md-outline: #7a66b8;
+  --md-outline-variant: #4a3490;
+  --md-inverse-surface: #fff6e5;
+  --md-inverse-on-surface: #1a0b3d;
+  --md-inverse-primary: #b0124d;
   --md-scrim: #000000;
   --md-shadow: #000000;
-  color-scheme: light;
+  --btn-depth: #b0124d;
+  color-scheme: dark;
 }
-:root, [data-theme="gold"][data-mode="dark"] {
-  --md-primary: #e4c36c;
-  --md-on-primary: #3d2e00;
-  --md-primary-container: #584400;
-  --md-on-primary-container: #ffe08e;
-  --md-secondary: #d5c5a1;
-  --md-on-secondary: #392f15;
-  --md-secondary-container: #51462a;
-  --md-on-secondary-container: #f2e1bb;
-  --md-tertiary: #adcfad;
-  --md-on-tertiary: #1a361f;
-  --md-tertiary-container: #304d33;
-  --md-on-tertiary-container: #c9ecc8;
-  --md-error: #ffb4ab;
-  --md-on-error: #690005;
-  --md-error-container: #93000a;
-  --md-on-error-container: #ffdad6;
-  --md-surface: #16130b;
-  --md-on-surface: #eae1d4;
-  --md-on-surface-variant: #cfc5b4;
-  --md-surface-container-lowest: #110e07;
-  --md-surface-container-low: #1f1b13;
-  --md-surface-container: #231f17;
-  --md-surface-container-high: #2e2a21;
-  --md-surface-container-highest: #39342b;
-  --md-outline: #989080;
-  --md-outline-variant: #4c4639;
-  --md-inverse-surface: #eae1d4;
-  --md-inverse-on-surface: #343027;
-  --md-inverse-primary: #745b0c;
+
+/* ---------------- 2) نيون وألعاب فيديو ---------------- */
+[data-theme="neon"] {
+  --font-body: "Tajawal", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Changa", "Tajawal", system-ui, sans-serif;
+  --display-weight: 800;
+  --md-primary: #22f0ff;
+  --md-on-primary: #04121a;
+  --md-primary-container: #0b3a44;
+  --md-on-primary-container: #8af8ff;
+  --md-secondary: #b6ff3b;
+  --md-on-secondary: #0f1a00;
+  --md-secondary-container: #24330c;
+  --md-on-secondary-container: #d8ff9a;
+  --md-tertiary: #ff2bd6;
+  --md-on-tertiary: #ffffff;
+  --md-tertiary-container: #4a0e40;
+  --md-on-tertiary-container: #ffb3f0;
+  --md-error: #ff5470;
+  --md-on-error: #2a0008;
+  --md-error-container: #5a0f22;
+  --md-on-error-container: #ffd9de;
+  --md-surface: #07060f;
+  --md-on-surface: #edebff;
+  --md-on-surface-variant: #b9b5da;
+  --md-surface-container-lowest: #040309;
+  --md-surface-container-low: #0f0d1f;
+  --md-surface-container: #141228;
+  --md-surface-container-high: #1c1934;
+  --md-surface-container-highest: #252244;
+  --md-outline: #5a5680;
+  --md-outline-variant: #2e2b4a;
+  --md-inverse-surface: #edebff;
+  --md-inverse-on-surface: #07060f;
+  --md-inverse-primary: #007f8a;
   --md-scrim: #000000;
   --md-shadow: #000000;
   color-scheme: dark;
 }
-[data-theme="emerald"][data-mode="light"] {
-  --md-primary: #256a4a;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #abf2c9;
-  --md-on-primary-container: #005234;
-  --md-secondary: #4d6356;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #d0e8d7;
-  --md-on-secondary-container: #364b3f;
-  --md-tertiary: #3c6472;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #c0e9fa;
-  --md-on-tertiary-container: #234c59;
-  --md-error: #ba1a1a;
+
+/* ---------------- 3) تراث وجلسة ---------------- */
+[data-theme="heritage"] {
+  --font-body: "IBM Plex Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Reem Kufi", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --display-weight: 700;
+  --md-primary: #9c2f24;
+  --md-on-primary: #fbf6ee;
+  --md-primary-container: #f0d2c4;
+  --md-on-primary-container: #5b1a12;
+  --md-secondary: #d8912a;
+  --md-on-secondary: #2b1b12;
+  --md-secondary-container: #f1d7a6;
+  --md-on-secondary-container: #4a2e06;
+  --md-tertiary: #263f63;
+  --md-on-tertiary: #fbf6ee;
+  --md-tertiary-container: #ccd8ea;
+  --md-on-tertiary-container: #13243d;
+  --md-error: #b3261e;
   --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #93000a;
-  --md-surface: #f5fbf4;
-  --md-on-surface: #171d19;
-  --md-on-surface-variant: #404943;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #f0f5ef;
-  --md-surface-container: #eaefe9;
-  --md-surface-container-high: #e4eae3;
-  --md-surface-container-highest: #dee4de;
-  --md-outline: #707972;
-  --md-outline-variant: #c0c9c1;
-  --md-inverse-surface: #2c322e;
-  --md-inverse-on-surface: #edf2ec;
-  --md-inverse-primary: #90d5ae;
+  --md-error-container: #f9dedc;
+  --md-on-error-container: #410e0b;
+  --md-surface: #f4eadb;
+  --md-on-surface: #2b1b12;
+  --md-on-surface-variant: #5e4838;
+  --md-surface-container-lowest: #fffbf5;
+  --md-surface-container-low: #fbf6ee;
+  --md-surface-container: #efe2cd;
+  --md-surface-container-high: #e7d3b3;
+  --md-surface-container-highest: #dcc49e;
+  --md-outline: #8c7560;
+  --md-outline-variant: #d9c4a3;
+  --md-inverse-surface: #2b1b12;
+  --md-inverse-on-surface: #f4eadb;
+  --md-inverse-primary: #f0a58f;
   --md-scrim: #000000;
-  --md-shadow: #000000;
+  --md-shadow: #2b1b12;
+  --btn-depth: #5b1a12;
   color-scheme: light;
 }
-[data-theme="emerald"][data-mode="dark"] {
-  --md-primary: #90d5ae;
-  --md-on-primary: #003823;
-  --md-primary-container: #005234;
-  --md-on-primary-container: #abf2c9;
-  --md-secondary: #b4ccbc;
-  --md-on-secondary: #203529;
-  --md-secondary-container: #364b3f;
-  --md-on-secondary-container: #d0e8d7;
-  --md-tertiary: #a4cddd;
-  --md-on-tertiary: #053542;
-  --md-tertiary-container: #234c59;
-  --md-on-tertiary-container: #c0e9fa;
-  --md-error: #ffb4ab;
-  --md-on-error: #690005;
-  --md-error-container: #93000a;
-  --md-on-error-container: #ffdad6;
-  --md-surface: #0f1511;
-  --md-on-surface: #dee4de;
-  --md-on-surface-variant: #c0c9c1;
-  --md-surface-container-lowest: #0a0f0c;
-  --md-surface-container-low: #171d19;
-  --md-surface-container: #1b211d;
-  --md-surface-container-high: #262b27;
-  --md-surface-container-highest: #303632;
-  --md-outline: #8a938c;
-  --md-outline-variant: #404943;
-  --md-inverse-surface: #dee4de;
-  --md-inverse-on-surface: #2c322e;
-  --md-inverse-primary: #256a4a;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: dark;
-}
-[data-theme="violet"][data-mode="light"] {
-  --md-primary: #67558e;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #eaddff;
-  --md-on-primary-container: #4e3d75;
-  --md-secondary: #625b70;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #e9def8;
-  --md-on-secondary-container: #4a4358;
-  --md-tertiary: #7e525f;
+
+/* ---------------- 4) ورقي كرتوني ---------------- */
+[data-theme="paper"] {
+  --font-body: "Rubik", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Marhey", "Rubik", system-ui, sans-serif;
+  --display-weight: 700;
+  --md-primary: #111111;
+  --md-on-primary: #fff4df;
+  --md-primary-container: #ffd84d;
+  --md-on-primary-container: #111111;
+  --md-secondary: #ff8fb8;
+  --md-on-secondary: #111111;
+  --md-secondary-container: #ff8fb8;
+  --md-on-secondary-container: #111111;
+  --md-tertiary: #1f6fd1;
   --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #ffd9e2;
-  --md-on-tertiary-container: #643b47;
-  --md-error: #ba1a1a;
+  --md-tertiary-container: #8ec5ff;
+  --md-on-tertiary-container: #111111;
+  --md-error: #c8321f;
   --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #93000a;
-  --md-surface: #fef7ff;
-  --md-on-surface: #1d1b20;
-  --md-on-surface-variant: #49454e;
+  --md-error-container: #ff6b5c;
+  --md-on-error-container: #111111;
+  --md-surface: #fff4df;
+  --md-on-surface: #111111;
+  --md-on-surface-variant: #3d3a33;
   --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #f8f1fa;
-  --md-surface-container: #f2ecf4;
-  --md-surface-container-high: #ece6ee;
-  --md-surface-container-highest: #e7e0e8;
-  --md-outline: #7a757f;
-  --md-outline-variant: #cbc4cf;
-  --md-inverse-surface: #322f35;
-  --md-inverse-on-surface: #f5eff7;
-  --md-inverse-primary: #d1bcfd;
+  --md-surface-container-low: #ffffff;
+  --md-surface-container: #fff9ee;
+  --md-surface-container-high: #f6e6c6;
+  --md-surface-container-highest: #ecd8b0;
+  --md-outline: #111111;
+  --md-outline-variant: #c9b48c;
+  --md-inverse-surface: #111111;
+  --md-inverse-on-surface: #fff4df;
+  --md-inverse-primary: #ffd84d;
   --md-scrim: #000000;
-  --md-shadow: #000000;
+  --md-shadow: #111111;
   color-scheme: light;
 }
-[data-theme="violet"][data-mode="dark"] {
-  --md-primary: #d1bcfd;
-  --md-on-primary: #37265c;
-  --md-primary-container: #4e3d75;
-  --md-on-primary-container: #eaddff;
-  --md-secondary: #ccc2db;
-  --md-on-secondary: #332d41;
-  --md-secondary-container: #4a4358;
-  --md-on-secondary-container: #e9def8;
-  --md-tertiary: #f0b8c6;
-  --md-on-tertiary: #4a2531;
-  --md-tertiary-container: #643b47;
-  --md-on-tertiary-container: #ffd9e2;
-  --md-error: #ffb4ab;
-  --md-on-error: #690005;
-  --md-error-container: #93000a;
-  --md-on-error-container: #ffdad6;
-  --md-surface: #141218;
-  --md-on-surface: #e7e0e8;
-  --md-on-surface-variant: #cbc4cf;
-  --md-surface-container-lowest: #0f0d13;
-  --md-surface-container-low: #1d1b20;
-  --md-surface-container: #211f24;
-  --md-surface-container-high: #2b292f;
-  --md-surface-container-highest: #36343a;
-  --md-outline: #948f99;
-  --md-outline-variant: #49454e;
-  --md-inverse-surface: #e7e0e8;
-  --md-inverse-on-surface: #322f35;
-  --md-inverse-primary: #67558e;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: dark;
+
+/* ---------------- الخطوط (للكل) ---------------- */
+body { font-family: var(--font-body); }
+h1, h2, h3, .logo, .room-code, .btn.big, .sj-cell, .team-score .pts {
+  font-family: var(--font-display);
 }
-[data-theme="rose"][data-mode="light"] {
-  --md-primary: #8c4a5d;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #ffd9e1;
-  --md-on-primary-container: #703346;
-  --md-secondary: #74565e;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #ffd9e1;
-  --md-on-secondary-container: #5b3f46;
-  --md-tertiary: #7b5734;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #ffdcc0;
-  --md-on-tertiary-container: #613f1f;
-  --md-error: #ba1a1a;
-  --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #93000a;
-  --md-surface: #fff8f8;
-  --md-on-surface: #22191b;
-  --md-on-surface-variant: #514346;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #fff0f2;
-  --md-surface-container: #fbeaec;
-  --md-surface-container-high: #f5e4e6;
-  --md-surface-container-highest: #efdfe1;
-  --md-outline: #847376;
-  --md-outline-variant: #d6c2c5;
-  --md-inverse-surface: #382e30;
-  --md-inverse-on-surface: #feedef;
-  --md-inverse-primary: #ffb1c5;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: light;
+h1, h2, h3, .logo { font-weight: var(--display-weight); }
+
+/* ---------------- قائمة التصاميم (خانات اختيار) ---------------- */
+.designs { display: flex; flex-direction: column; gap: .4rem; padding: .3rem .6rem .4rem; min-width: min(21rem, 86vw); }
+.design-opt {
+  display: flex; align-items: center; gap: .75rem; width: 100%; padding: .55rem .7rem;
+  border-radius: var(--r-md); border: 2px solid var(--md-outline-variant); background: transparent;
+  color: var(--md-on-surface); text-align: start; position: relative; overflow: hidden;
+  transition: border-color var(--t-fast) var(--ease), background-color var(--t-fast) var(--ease);
 }
-[data-theme="rose"][data-mode="dark"] {
-  --md-primary: #ffb1c5;
-  --md-on-primary: #551d30;
-  --md-primary-container: #703346;
-  --md-on-primary-container: #ffd9e1;
-  --md-secondary: #e3bdc5;
-  --md-on-secondary: #422930;
-  --md-secondary-container: #5b3f46;
-  --md-on-secondary-container: #ffd9e1;
-  --md-tertiary: #eebd92;
-  --md-on-tertiary: #472a0a;
-  --md-tertiary-container: #613f1f;
-  --md-on-tertiary-container: #ffdcc0;
-  --md-error: #ffb4ab;
-  --md-on-error: #690005;
-  --md-error-container: #93000a;
-  --md-on-error-container: #ffdad6;
-  --md-surface: #191113;
-  --md-on-surface: #efdfe1;
-  --md-on-surface-variant: #d6c2c5;
-  --md-surface-container-lowest: #140c0e;
-  --md-surface-container-low: #22191b;
-  --md-surface-container: #261d1f;
-  --md-surface-container-high: #31282a;
-  --md-surface-container-highest: #3c3234;
-  --md-outline: #9e8c90;
-  --md-outline-variant: #514346;
-  --md-inverse-surface: #efdfe1;
-  --md-inverse-on-surface: #382e30;
-  --md-inverse-primary: #8c4a5d;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: dark;
+.design-opt:hover { background: var(--md-surface-container-high); }
+.design-opt:focus-visible { outline: 3px solid var(--md-primary); outline-offset: 2px; }
+.design-opt[aria-checked="true"] { border-color: var(--md-primary); background: var(--md-surface-container-high); }
+.design-opt .radio {
+  flex: none; width: 1.25em; height: 1.25em; border-radius: 50%; border: 2px solid var(--md-outline);
+  display: grid; place-items: center;
 }
-[data-theme="orange"][data-mode="light"] {
-  --md-primary: #8b4f25;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #ffdbc7;
-  --md-on-primary-container: #6e380f;
-  --md-secondary: #755846;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #ffdbc7;
-  --md-on-secondary-container: #5b4130;
-  --md-tertiary: #616134;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #e7e6ad;
-  --md-on-tertiary-container: #49491e;
-  --md-error: #ba1a1a;
-  --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #93000a;
-  --md-surface: #fff8f5;
-  --md-on-surface: #221a15;
-  --md-on-surface-variant: #52443c;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #fff1ea;
-  --md-surface-container: #fcebe2;
-  --md-surface-container-high: #f6e5dc;
-  --md-surface-container-highest: #f0dfd7;
-  --md-outline: #84746a;
-  --md-outline-variant: #d7c3b8;
-  --md-inverse-surface: #382e29;
-  --md-inverse-on-surface: #ffede5;
-  --md-inverse-primary: #ffb689;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: light;
+.design-opt[aria-checked="true"] .radio { border-color: var(--md-primary); }
+.design-opt[aria-checked="true"] .radio::after { content: ""; width: .6em; height: .6em; border-radius: 50%; background: var(--md-primary); }
+.design-opt .prev {
+  flex: none; width: 3.4em; height: 2.2em; border-radius: var(--r-sm); background: var(--pv-bg);
+  display: flex; align-items: center; justify-content: center; gap: .2em; box-shadow: inset 0 0 0 1px rgb(127 127 127 / .35);
 }
-[data-theme="orange"][data-mode="dark"] {
-  --md-primary: #ffb689;
-  --md-on-primary: #512400;
-  --md-primary-container: #6e380f;
-  --md-on-primary-container: #ffdbc7;
-  --md-secondary: #e5bfa9;
-  --md-on-secondary: #432b1c;
-  --md-secondary-container: #5b4130;
-  --md-on-secondary-container: #ffdbc7;
-  --md-tertiary: #cac993;
-  --md-on-tertiary: #323209;
-  --md-tertiary-container: #49491e;
-  --md-on-tertiary-container: #e7e6ad;
-  --md-error: #ffb4ab;
-  --md-on-error: #690005;
-  --md-error-container: #93000a;
-  --md-on-error-container: #ffdad6;
-  --md-surface: #19120d;
-  --md-on-surface: #f0dfd7;
-  --md-on-surface-variant: #d7c3b8;
-  --md-surface-container-lowest: #140d08;
-  --md-surface-container-low: #221a15;
-  --md-surface-container: #261e19;
-  --md-surface-container-high: #312823;
-  --md-surface-container-highest: #3d332d;
-  --md-outline: #9f8d83;
-  --md-outline-variant: #52443c;
-  --md-inverse-surface: #f0dfd7;
-  --md-inverse-on-surface: #382e29;
-  --md-inverse-primary: #8b4f25;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: dark;
+.design-opt .prev i { width: .6em; height: .6em; border-radius: 50%; }
+.design-opt .txt { display: flex; flex-direction: column; line-height: 1.25; }
+.design-opt .txt b { font-weight: 700; white-space: nowrap; }
+.design-opt .txt small { color: var(--md-on-surface-variant); font-size: .8em; }
+
+/* =====================================================================
+   لمسات «مرح وحيوي»
+   ===================================================================== */
+[data-theme="fun"] body {
+  background:
+    radial-gradient(circle at 8% 14%, #ff3d7f 0 6px, transparent 7px),
+    radial-gradient(circle at 92% 10%, #2ee6d6 0 9px, transparent 10px),
+    radial-gradient(circle at 80% 38%, #ffc83d 0 6px, transparent 7px),
+    radial-gradient(circle at 15% 62%, #8b5cff 0 7px, transparent 8px),
+    #1a0b3d;
+  background-attachment: fixed;
 }
+[data-theme="fun"] { --r-xl: 32px; --r-lg: 20px; }
+[data-theme="fun"] .topbar { background: #1a0b3d; }
+[data-theme="fun"] .logo-mark {
+  background: #ffc83d; color: #1a0b3d; border-radius: 14px; transform: rotate(-8deg); box-shadow: 3px 3px 0 #ff3d7f;
+}
+[data-theme="fun"] .btn.filled { box-shadow: 0 5px 0 var(--btn-depth); }
+[data-theme="fun"] .btn.filled:active:not(:disabled) { transform: translateY(3px); box-shadow: 0 2px 0 var(--btn-depth); }
+[data-theme="fun"] .btn.tonal { box-shadow: 0 4px 0 #c48f0c; }
+[data-theme="fun"] .game-card {
+  background: #fff6e5; color: #1a0b3d; box-shadow: 0 8px 0 rgb(0 0 0 / .28);
+  transition: transform .25s cubic-bezier(.3, 1.6, .5, 1), box-shadow var(--t-med) var(--ease);
+}
+[data-theme="fun"] .game-card:hover { transform: translateY(-8px) rotate(-1deg); }
+[data-theme="fun"] .game-card p { color: #4a3a6e; }
+[data-theme="fun"] .game-card h2 { font-size: 1.9em; line-height: 1.15; }
+[data-theme="fun"] .game-card .huroof-name { color: #b0124d; border-color: #d9ccff; }
+[data-theme="fun"] .sj-art { background: linear-gradient(145deg, #ff3d7f, #ff8a3d); color: #fff; }
+[data-theme="fun"] .sj-art b { color: #ff3d7f; }
+[data-theme="fun"] .hr-art { background: linear-gradient(145deg, #ffc83d, #ff9f1c); color: #1a0b3d; }
+[data-theme="fun"] .mz-art { background: linear-gradient(145deg, #8b5cff, #ff3d7f); color: #fff; }
+[data-theme="fun"] .sl-art { background: linear-gradient(145deg, #22c55e, #14b8a6); color: #1a0b3d; }
+[data-theme="fun"] .kh-art { background: linear-gradient(145deg, #2ee6d6, #1fa2ff); color: #1a0b3d; }
+[data-theme="fun"] .xo-art { background: linear-gradient(145deg, #3b82f6, #8b5cff); color: #fff; }
+[data-theme="fun"] .menu, [data-theme="fun"] .lang-menu { border-radius: 20px !important; }
+
+/* =====================================================================
+   لمسات «نيون وألعاب فيديو»
+   ===================================================================== */
+[data-theme="neon"] body {
+  background:
+    radial-gradient(600px 400px at 85% 8%, rgb(255 43 214 / .16), transparent 70%),
+    radial-gradient(700px 500px at 10% 30%, rgb(34 240 255 / .12), transparent 70%),
+    #07060f;
+  background-attachment: fixed;
+}
+[data-theme="neon"] { --r-xl: 22px; --r-lg: 16px; --r-md: 14px; }
+[data-theme="neon"] .topbar { background: rgb(7 6 15 / .82); backdrop-filter: blur(10px); border-bottom: 1px solid rgb(255 255 255 / .08); }
+[data-theme="neon"] .logo { color: #fff; text-shadow: 0 0 14px rgb(255 43 214 / .8); }
+[data-theme="neon"] .logo-mark {
+  background: transparent; color: #22f0ff; border: 2px solid #22f0ff; border-radius: 14px; text-shadow: none;
+  box-shadow: 0 0 18px rgb(34 240 255 / .6), inset 0 0 12px rgb(34 240 255 / .35);
+}
+[data-theme="neon"] .btn.filled { border-radius: 16px; box-shadow: 0 0 22px rgb(34 240 255 / .5); }
+[data-theme="neon"] .btn.filled:hover:not(:disabled) { box-shadow: 0 0 32px rgb(34 240 255 / .75); }
+[data-theme="neon"] .btn.tonal { background: transparent; color: #ff7be6; border: 2px solid #ff2bd6; border-radius: 16px; box-shadow: 0 0 16px rgb(255 43 214 / .3); }
+[data-theme="neon"] .btn.outlined { border-radius: 16px; }
+[data-theme="neon"] .game-card {
+  background: rgb(255 255 255 / .045); border: 1px solid rgb(255 255 255 / .12); border-top: 2px solid var(--glow, #22f0ff);
+  box-shadow: 0 -8px 24px -12px var(--glow, #22f0ff);
+}
+[data-theme="neon"] .game-card:hover { box-shadow: 0 -10px 34px -10px var(--glow, #22f0ff), 0 20px 50px rgb(0 0 0 / .5); }
+[data-theme="neon"] .game-card:nth-child(4n+1) { --glow: #22f0ff; }
+[data-theme="neon"] .game-card:nth-child(4n+2) { --glow: #ff2bd6; }
+[data-theme="neon"] .game-card:nth-child(4n+3) { --glow: #b6ff3b; }
+[data-theme="neon"] .game-card:nth-child(4n+4) { --glow: #ffb020; }
+[data-theme="neon"] .game-card h2 { color: #fff; }
+[data-theme="neon"] .card-art:not(.mf-art):not(.bl-art) {
+  background: linear-gradient(180deg, rgb(255 255 255 / .04), transparent), #0c0a1c; color: var(--glow, #22f0ff);
+  text-shadow: 0 0 14px currentColor;
+}
+[data-theme="neon"] .sj-art b {
+  background: transparent; color: var(--glow, #22f0ff); border: 2px solid currentColor; box-shadow: 0 0 12px currentColor;
+}
+[data-theme="neon"] .hr-art i:not(.r):not(.g) { background: #1c1934; color: var(--glow, #22f0ff); }
+[data-theme="neon"] .menu, [data-theme="neon"] .lang-menu {
+  background: rgb(20 18 40 / .92) !important; backdrop-filter: blur(12px); border: 1px solid rgb(255 255 255 / .12) !important;
+}
+[data-theme="neon"] .room-code { color: #22f0ff; text-shadow: 0 0 18px rgb(34 240 255 / .7); }
+
+/* =====================================================================
+   لمسات «تراث وجلسة»
+   ===================================================================== */
+[data-theme="heritage"] { --r-xl: 20px; --r-lg: 14px; }
+[data-theme="heritage"] .topbar { background: #f4eadb; }
+[data-theme="heritage"] .topbar::after {
+  content: ""; position: absolute; inset-inline: 0; bottom: -8px; height: 8px; pointer-events: none;
+  background: repeating-linear-gradient(90deg, #9c2f24 0 10px, #f4eadb 10px 14px, #2b1b12 14px 24px, #f4eadb 24px 28px, #d8912a 28px 38px, #f4eadb 38px 42px);
+}
+[data-theme="heritage"] .logo-mark {
+  font-size: 0; width: 1.9rem; height: 1.9rem; margin-inline: .35rem; border-radius: 6px;
+  background: #9c2f24; transform: rotate(45deg); display: grid; place-items: center;
+}
+[data-theme="heritage"] .logo-mark::after { content: ""; width: .8rem; height: .8rem; background: #d8912a; border-radius: 3px; }
+[data-theme="heritage"] .btn { border-radius: 12px; }
+[data-theme="heritage"] .btn.filled { box-shadow: 0 4px 0 var(--btn-depth); }
+[data-theme="heritage"] .btn.filled:active:not(:disabled) { transform: translateY(2px); box-shadow: 0 2px 0 var(--btn-depth); }
+[data-theme="heritage"] .btn.tonal { background: #d8912a; color: #2b1b12; box-shadow: 0 4px 0 #8e5a14; }
+[data-theme="heritage"] .btn.outlined { border: 2px solid #2b1b12; color: #2b1b12; }
+[data-theme="heritage"] .game-card { background: #fbf6ee; border: 2px solid #e7d3b3; box-shadow: none; }
+[data-theme="heritage"] .game-card:hover { box-shadow: 0 10px 24px rgb(43 27 18 / .12); }
+[data-theme="heritage"] .card-art:not(.mf-art):not(.bl-art) {
+  background-image:
+    linear-gradient(45deg, rgb(255 255 255 / .13) 25%, transparent 25%, transparent 75%, rgb(255 255 255 / .13) 75%),
+    linear-gradient(45deg, rgb(255 255 255 / .13) 25%, transparent 25%, transparent 75%, rgb(255 255 255 / .13) 75%);
+  background-size: 22px 22px; background-position: 0 0, 11px 11px;
+}
+[data-theme="heritage"] .sj-art { background-color: #9c2f24; color: #fbf6ee; }
+[data-theme="heritage"] .hr-art { background-color: #263f63; color: #fbf6ee; }
+[data-theme="heritage"] .kh-art { background-color: #d8912a; color: #2b1b12; }
+[data-theme="heritage"] .mz-art { background-color: #5b3620; color: #fbf6ee; }
+[data-theme="heritage"] .sl-art { background-color: #3d5a3a; color: #fbf6ee; }
+[data-theme="heritage"] .xo-art { background-color: #e7d3b3; color: #2b1b12; }
+[data-theme="heritage"] .sj-art b { color: #9c2f24; }
+[data-theme="heritage"] .room-code { color: #9c2f24; }
+
+/* =====================================================================
+   لمسات «ورقي كرتوني»
+   ===================================================================== */
+[data-theme="paper"] body {
+  background-color: #fff4df; background-image: radial-gradient(#e6d3ae 1.6px, transparent 1.6px); background-size: 22px 22px;
+}
+[data-theme="paper"] { --r-xl: 24px; --r-lg: 18px; --r-md: 14px; --e1: 4px 4px 0 #111; --e2: 6px 6px 0 #111; --e3: 8px 8px 0 #111; }
+[data-theme="paper"] .topbar { background: #fff4df; border-bottom: 3px solid #111; }
+[data-theme="paper"] .logo-mark {
+  background: #ffd84d; color: #111; border: 3px solid #111; border-radius: 14px; box-shadow: 3px 3px 0 #111; transform: rotate(-4deg);
+}
+[data-theme="paper"] .btn.filled, [data-theme="paper"] .btn.tonal, [data-theme="paper"] .btn.outlined {
+  border: 3px solid #111; border-radius: 14px; box-shadow: 4px 4px 0 #111;
+  transition: transform .12s, box-shadow .12s;
+}
+[data-theme="paper"] .btn.filled { box-shadow: 4px 4px 0 #ff8fb8; }
+[data-theme="paper"] .btn.tonal { background: #ff8fb8; color: #111; }
+[data-theme="paper"] .btn.outlined { background: #fff; color: #111; }
+[data-theme="paper"] .btn.filled:hover:not(:disabled), [data-theme="paper"] .btn.tonal:hover:not(:disabled), [data-theme="paper"] .btn.outlined:hover:not(:disabled) { transform: translate(-2px, -2px); }
+[data-theme="paper"] .btn.filled:active:not(:disabled), [data-theme="paper"] .btn.tonal:active:not(:disabled), [data-theme="paper"] .btn.outlined:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #111; }
+[data-theme="paper"] .icon-btn[aria-expanded="true"] { background: #ffd84d; color: #111; }
+[data-theme="paper"] .game-card {
+  background: #fff; border: 3px solid #111; box-shadow: 6px 6px 0 #111; transition: transform .15s;
+}
+[data-theme="paper"] .game-card:hover { transform: rotate(-1deg) translateY(-4px); box-shadow: 6px 6px 0 #111; }
+[data-theme="paper"] .card-art { border-bottom: 3px solid #111; }
+[data-theme="paper"] .sj-art { background: #ffd84d; color: #111; }
+[data-theme="paper"] .hr-art { background: #8ec5ff; color: #111; }
+[data-theme="paper"] .kh-art { background: #ff8fb8; color: #111; }
+[data-theme="paper"] .mz-art { background: #9fe3c4; color: #111; }
+[data-theme="paper"] .sl-art { background: #c9b2ff; color: #111; }
+[data-theme="paper"] .xo-art { background: #ffb27a; color: #111; }
+[data-theme="paper"] .sj-art b { background: #fff; color: #111; border: 2.5px solid #111; box-shadow: 3px 3px 0 #111; }
+[data-theme="paper"] .menu, [data-theme="paper"] .lang-menu {
+  background: #fff9ee !important; border: 3px solid #111 !important; border-radius: 16px !important; box-shadow: 6px 6px 0 #111 !important;
+}
+[data-theme="paper"] .design-opt[aria-checked="true"] { background: #ffd84d; }
+[data-theme="paper"] .room-code { color: #111; }
