@@ -1,4 +1,13 @@
-import { t } from './i18n.js';
+import { t, addStrings } from './i18n.js';
+import { room, isHost } from './room.js';
+
+addStrings({
+  ar: { 'modal.hostOnly': 'الجواب: لك بس 🔒' },
+  en: { 'modal.hostOnly': 'Answer: only you see this 🔒' },
+  pt: { 'modal.hostOnly': 'Resposta: só você vê 🔒' },
+});
+// المضيف وأصحابه في جوالاتهم: الجواب يطلع للمضيف بس (ما ينرسل للجوالات أبدًا)
+const hostPeek = () => isHost() && !!room.code;
 
 // نافذة السؤال المشتركة بين اللعبتين
 const $ = id => document.getElementById(id);
@@ -24,7 +33,10 @@ export function openModal({ tag, badge, text, answer, revealLabel = t('modal.rev
   $('mAnswer').classList.add('hidden');
   $('mReveal').querySelector('.lbl').textContent = revealLabel;
   $('mReveal').classList.remove('hidden');
-  $('mReveal').onclick = () => { $('mAnswer').classList.remove('hidden'); $('mReveal').classList.add('hidden'); };
+  $('mPeek').querySelector('small').textContent = t('modal.hostOnly');
+  $('mPeek').querySelector('b').textContent = answer;
+  $('mPeek').classList.toggle('hidden', !hostPeek() || !answer);
+  $('mReveal').onclick = () => { $('mAnswer').classList.remove('hidden'); $('mReveal').classList.add('hidden'); $('mPeek').classList.add('hidden'); };
   $('modal').querySelector('.modal-box').style.transform = '';
 
   setupTimer(seconds);

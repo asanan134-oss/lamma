@@ -240,3 +240,14 @@ body.player-mode:not(:has(.buzz-wrap:not(.hidden))) .chat-root.is-player .chat-f
 .chat-send { background: var(--md-primary); color: var(--md-on-primary); width: 2.8rem; height: 2.8rem; }
 .chat-send:disabled { opacity: .4; }
 .player-game { padding-bottom: 5rem; }
+
+/* الجواب للمضيف بس (ما ينرسل للجوالات) */
+.m-peek {
+  display: flex; flex-direction: column; align-items: center; gap: .15rem; margin: .4rem auto .2rem; padding: .5rem 1rem;
+  border: 2px dashed var(--md-tertiary); border-radius: var(--r-lg); background: var(--md-tertiary-container); color: var(--md-on-tertiary-container);
+  max-width: 100%; text-align: center;
+}
+.m-peek.hidden { display: none; }
+.m-peek small { font-size: .8em; font-weight: 600; opacity: .85; }
+.m-peek b { font-size: 1.3em; }
+.kh-lock { display: block; font-size: .45em; font-weight: 600; opacity: .8; margin-bottom: .2rem; }

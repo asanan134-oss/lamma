@@ -352,7 +352,7 @@ function snapshot() {
   const wrap = document.createElement('div');
   for (const el of parts) {
     const c = el.cloneNode(true);
-    c.querySelectorAll('.hidden, script, .info-btn, .m-timer button, #mBack, #mReveal, .sheet-handle').forEach(x => x.remove());
+    c.querySelectorAll('.hidden, .host-only, script, .info-btn, .m-timer button, #mBack, #mReveal, .sheet-handle').forEach(x => x.remove());
     c.querySelectorAll('input, select, textarea').forEach(x => {
       const src = x.id ? el.querySelector('#' + CSS.escape(x.id)) : null;
       const s = document.createElement('div');

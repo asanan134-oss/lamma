@@ -6,6 +6,9 @@ import { doubleClickButton } from './confirm.js';
 import { showSnack } from './snackbar.js';
 import { celebrate } from './celebrate.js';
 import { t } from './i18n.js';
+import { room, isHost } from './room.js';
+import './modal.js';
+const hostPeek = () => isHost() && !!room.code;   // المضيف يشوف الكلمة، والجوالات لا
 import { $, esc, Store, teamName, teamColors, scoreCard, fetchFailed, nextLevel, otherLevels, levelBadge } from './games-common.js';
 
 const KEY = 'kh:state';
@@ -143,7 +146,7 @@ function renderGame() {
   stage.innerHTML = `
     <div class="g-card kh-card">
       ${word.level ? `<div class="kh-level">${levelBadge(word.level)}</div>` : ''}
-      <div class="kh-word${done || peek ? '' : ' hidden'}" dir="auto">${esc(word.word)}</div>
+      <div class="kh-word${done || peek || hostPeek() ? '' : ' hidden'}${done ? '' : ' host-only'}" dir="auto">${!done && hostPeek() && !peek ? `<small class="kh-lock">${esc(t('modal.hostOnly'))}</small>` : ''}${esc(word.word)}</div>
       ${word.fallback ? `<p class="hint">${esc(t('modal.arabicOnly'))}</p>` : ''}
       <ol class="kh-hints">${hints}</ol>
       ${bottom}
