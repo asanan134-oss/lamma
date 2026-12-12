@@ -4,6 +4,7 @@
 const { Router } = require('express');
 const crypto = require('crypto');
 const os = require('os');
+const stats = require('../services/stats');
 
 const router = Router();
 const rooms = new Map();
@@ -81,6 +82,7 @@ router.post('/', (req, res) => {
     reactSeq: 0,
   };
   rooms.set(code, room);
+  stats.count('rooms');
   res.json({ code, hostToken: room.hostToken });
 });
 
@@ -157,6 +159,7 @@ router.post('/:code/join', (req, res) => {
   if (room.players.length >= MAX_PLAYERS) return res.status(409).json({ error: 'room_full' });
   const p = { id: crypto.randomBytes(5).toString('hex'), name, token: token(), joinedAt: Date.now(), seenAt: Date.now() };
   room.players.push(p);
+  stats.count('joins');
   touch(room);
   res.json({ pid: p.id, ptoken: p.token, code: room.code });
 });
@@ -275,5 +278,21 @@ router.delete('/:code', (req, res) => {
   rooms.delete(room.code);
   res.json({ ok: true });
 });
+
+// للوحة المالك: الغرف المفتوحة الآن واللاعبين فيها (بدون أسماء)
+const ACTIVE_MS = 30 * 1000;
+router.live = () => {
+  const now = Date.now();
+  const byGame = {};
+  let players = 0, activeRooms = 0;
+  for (const r of rooms.values()) {
+    const on = r.players.filter(p => now - p.seenAt < ACTIVE_MS).length;
+    players += on;
+    if (now - r.at < 5 * 60 * 1000) activeRooms++;
+    const g = (r.pub && r.pub.game) || (r.mirror && r.mirror.view) || 'lobby';
+    byGame[g] = (byGame[g] || 0) + 1;
+  }
+  return { rooms: rooms.size, activeRooms, players, byGame };
+};
 
 module.exports = router;

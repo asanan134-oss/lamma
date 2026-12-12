@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1A0B3D">
+  <title>لمّة · لوحة المالك</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E📊%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Lalezar&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <header class="top">
+    <h1>لمّة <span>· لوحة المالك</span></h1>
+    <div class="top-actions hidden" id="actions">
+      <button type="button" id="refresh" class="ghost">تحديث</button>
+      <button type="button" id="logout" class="ghost">خروج</button>
+    </div>
+  </header>
+
+  <main>
+    <form id="login" class="card login hidden" autocomplete="off">
+      <h2>ادخل المفتاح السري</h2>
+      <p class="muted">هذي الصفحة لك بس. المفتاح هو قيمة <code>ADMIN_KEY</code> اللي حطيتها في Render.</p>
+      <input type="password" name="key" required placeholder="المفتاح السري" aria-label="المفتاح السري">
+      <label class="remember"><input type="checkbox" name="remember" checked> تذكّرني على هذا الجهاز</label>
+      <button type="submit">دخول</button>
+      <p class="err hidden" id="loginErr" role="alert"></p>
+    </form>
+
+    <section id="dash" class="hidden" aria-live="polite">
+      <p class="warn hidden" id="storageWarn"></p>
+
+      <h2 class="sec">الزوار</h2>
+      <div class="tiles" id="tiles"></div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>الزوار يوميًا <small>آخر 30 يوم</small></h2>
+        </div>
+        <div class="daily" id="daily" role="img" aria-label="رسم الزوار اليومي"></div>
+        <details class="table-view">
+          <summary>عرض كجدول</summary>
+          <table id="dailyTable"><thead><tr><th>اليوم</th><th>زوار</th><th>زيارات</th><th>فتح ألعاب</th><th>غرف</th></tr></thead><tbody></tbody></table>
+        </details>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2>أكثر الألعاب طلبًا</h2>
+          <div class="seg" id="range" role="radiogroup" aria-label="الفترة">
+            <button type="button" data-r="today" role="radio">اليوم</button>
+            <button type="button" data-r="week" role="radio" aria-checked="true">7 أيام</button>
+            <button type="button" data-r="month" role="radio">30 يوم</button>
+            <button type="button" data-r="total" role="radio">من البداية</button>
+          </div>
+        </div>
+        <ol class="rank" id="rank"></ol>
+        <p class="muted small">العدد = كم مرة انفتحت اللعبة من الصفحة الرئيسية.</p>
+      </div>
+
+      <div class="card">
+        <h2>الغرف الأونلاين</h2>
+        <div class="tiles" id="roomTiles"></div>
+        <div id="liveGames" class="chips"></div>
+      </div>
+
+      <p class="muted small" id="meta"></p>
+    </section>
+  </main>
+
+  <div class="tip hidden" id="tip" role="tooltip"></div>
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
