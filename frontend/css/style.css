@@ -370,6 +370,16 @@ main { padding: clamp(.75rem, 2vw, 2rem); max-width: 1800px; margin: 0 auto; }
 }
 .hr-team input:focus { outline: none; border-color: #fff; }
 .hr-team small { font-size: .72em; opacity: .8; }
+.hr-colors { display: grid; grid-template-columns: repeat(4, 1fr); gap: .3rem; }
+.hr-swatch {
+  width: 1.35em; height: 1.35em; border-radius: 50%; padding: 0; cursor: pointer;
+  background: var(--sw); border: 2px solid color-mix(in srgb, #fff 55%, transparent);
+  transition: transform var(--t-med) var(--ease), box-shadow var(--t-med) var(--ease);
+}
+.hr-swatch:hover:not(:disabled) { transform: scale(1.15); }
+.hr-swatch.on { border-color: #fff; box-shadow: 0 0 0 2px var(--sw); transform: scale(1.12); }
+.hr-swatch:disabled { opacity: .25; cursor: not-allowed; }
+.mirror .hr-colors { display: none; }
 .turn {
   font-weight: 600; padding: .4em 1.1em; border-radius: var(--r-full); white-space: nowrap;
   background: #fff; color: var(--frame);
