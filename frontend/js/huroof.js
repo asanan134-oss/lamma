@@ -5,7 +5,7 @@ import * as HQ from './huroof-room.js';
 import { doubleClickButton } from './confirm.js';
 import { showSnack } from './snackbar.js';
 import { celebrate } from './celebrate.js';
-import { t, displayName, addStrings } from './i18n.js';
+import { t, addStrings } from './i18n.js';
 
 // المباراة: أفضل من 3 جولات. أول فريق يكسب جولتين يفوز، والجولة الثالثة حاسمة
 addStrings({
@@ -52,10 +52,75 @@ const NS = 'http://www.w3.org/2000/svg';
 const MARKS = ['●', '■'];
 const NEED = 2;              // جولتين للفوز بالمباراة
 const MAX_ROUNDS = 3;
-const COLORS = ['#e5484d', '#2a9d63'];
-const defaultNames = () => [t('hr.team0'), t('hr.team1')];
-// اسم الفريق للعرض: الافتراضي يتبع لغة الواجهة
-const nm = i => displayName(state.names[i], 'hr.team' + i);
+// ألوان الفريقين: يختارها المضيف من هذي القائمة (بدون أبيض وأسود)، c = اللون الأساسي، s = الفاتح
+const PALETTE = [
+  { id: 'red',    c: '#f0565b', s: '#ff8f8a', ar: 'الأحمر',    en: 'Red',    pt: 'Vermelho' },
+  { id: 'orange', c: '#f2791f', s: '#ffb77a', ar: 'البرتقالي', en: 'Orange', pt: 'Laranja' },
+  { id: 'yellow', c: '#e3a600', s: '#ffdc6e', ar: 'الأصفر',    en: 'Yellow', pt: 'Amarelo' },
+  { id: 'green',  c: '#2fae6e', s: '#8fdcae', ar: 'الأخضر',    en: 'Green',  pt: 'Verde' },
+  { id: 'teal',   c: '#14a7a0', s: '#86e0da', ar: 'التركوازي', en: 'Teal',   pt: 'Turquesa' },
+  { id: 'blue',   c: '#3b7ff2', s: '#9cc2ff', ar: 'الأزرق',    en: 'Blue',   pt: 'Azul' },
+  { id: 'purple', c: '#8b5cf6', s: '#c8b3ff', ar: 'البنفسجي',  en: 'Purple', pt: 'Roxo' },
+  { id: 'pink',   c: '#e8509a', s: '#ffa3cf', ar: 'الوردي',    en: 'Pink',   pt: 'Rosa' },
+];
+const COLORS_KEY = 'hr:colors';
+const DEFAULT_COLORS = ['red', 'green'];
+const pal = id => PALETTE.find(p => p.id === id) || PALETTE[0];
+let colorIds = [...DEFAULT_COLORS];
+const COLORS = DEFAULT_COLORS.map(id => pal(id).c);   // نفس المصفوفة تنرسل لغرفة الجوالات والاحتفال
+addStrings(Object.fromEntries(['ar', 'en', 'pt'].map(l =>
+  [l, Object.fromEntries(PALETTE.map(p => ['hr.color.' + p.id, p[l]]))])));
+addStrings({ ar: { 'hr.pickColor': 'لون الفريق' }, en: { 'hr.pickColor': 'Team color' }, pt: { 'hr.pickColor': 'Cor do time' } });
+// اسم الفريق الافتراضي = اسم لونه، وإذا كتبوا اسم من عندهم يبقى
+const DEFAULT_NAMES = new Set(PALETTE.flatMap(p => [p.ar, p.en, p.pt]));
+const isDefaultName = n => !n || DEFAULT_NAMES.has(n);
+const colorName = i => t('hr.color.' + colorIds[i]);
+const defaultNames = () => [colorName(0), colorName(1)];
+const nm = i => isDefaultName(state.names[i]) ? colorName(i) : state.names[i];
+
+function loadColors() {
+  const saved = load(COLORS_KEY, null);
+  if (Array.isArray(saved) && saved.length === 2 && saved[0] !== saved[1] && saved.every(id => PALETTE.some(p => p.id === id))) colorIds = saved;
+}
+
+function applyColors() {
+  colorIds.forEach((id, i) => { COLORS[i] = pal(id).c; });
+  const [a, b] = colorIds.map(pal);
+  // نفس متغيرات CSS القديمة (--red للفريق 0 و --green للفريق 1) بس محصورة في شاشة حروف ونافذة السؤال
+  for (const node of [$('huroof'), document.querySelector('#modal .modal-box')]) {
+    if (!node) continue;
+    node.style.setProperty('--red', a.c); node.style.setProperty('--red-soft', a.s);
+    node.style.setProperty('--green', b.c); node.style.setProperty('--green-soft', b.s);
+  }
+}
+
+function renderColorPickers() {
+  [0, 1].forEach(tm => {
+    const box = $('hrColors' + tm);
+    box.innerHTML = '';
+    for (const p of PALETTE) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'hr-swatch' + (colorIds[tm] === p.id ? ' on' : '');
+      btn.style.setProperty('--sw', p.c);
+      btn.title = t('hr.color.' + p.id);
+      btn.setAttribute('aria-label', t('hr.color.' + p.id));
+      btn.setAttribute('aria-pressed', colorIds[tm] === p.id);
+      btn.disabled = colorIds[1 - tm] === p.id;   // ما يصير الفريقين نفس اللون
+      btn.onclick = () => setTeamColor(tm, p.id);
+      box.append(btn);
+    }
+  });
+}
+
+function setTeamColor(tm, id) {
+  if (colorIds[1 - tm] === id || colorIds[tm] === id) return;
+  colorIds = tm === 0 ? [id, colorIds[1]] : [colorIds[0], id];
+  save(COLORS_KEY, colorIds);
+  applyColors();
+  render();
+  HQ.refresh();
+}
 
 let allLetters = [];   // من الـ API
 let state;
@@ -146,6 +211,8 @@ function undo() {
 }
 
 export async function initHuroof() {
+  loadColors();
+  applyColors();
   HQ.configure({ teamNames: () => [nm(0), nm(1)], teamColors: COLORS });
   HQ.initHuroofRoomHost();
   allLetters = await repo.letters();
@@ -175,6 +242,7 @@ export async function initHuroof() {
 }
 
 function render() {
+  renderColorPickers();
   $('hrName0').value = nm(0);
   $('hrName1').value = nm(1);
   renderTurn();

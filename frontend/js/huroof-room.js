@@ -69,6 +69,7 @@ const viewOn = () => document.body.dataset.view === 'huroof';
 
 export function configure(h) { hooks = h; }
 export function lockTeams(v) { locked = v; publish(); }
+export function refresh() { publish(); }
 
 function publish() {
   if (!roomOn() || !viewOn() || !hooks) return;
