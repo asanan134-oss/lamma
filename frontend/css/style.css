@@ -135,6 +135,7 @@ h1, h2, h3 { margin: 0; }
   font-size: 1.1em; width: 1.7em; height: 1.7em; display: grid; place-items: center;
   border-radius: var(--r-md); background: var(--md-primary); color: var(--md-on-primary);
 }
+.logo-img { width: 1.75em; height: 1.75em; border-radius: 28%; display: block; flex: none; }
 .topbar-spacer { flex: 1; }
 .back-btn { order: -1; }
 
