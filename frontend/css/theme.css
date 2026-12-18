@@ -1,14 +1,14 @@
 /* =====================================================================
-   لمّة — ثلاثة تصاميم يختار منها المستخدم (القائمة في الشريط العلوي)
+   لمّة — أربعة تصاميم يختار منها المستخدم (القائمة في الشريط العلوي)
    fun      = «مرح وحيوي»   : بنفسجي ليلي + وردي وأصفر وفيروزي، Lalezar + Baloo Bhaijaan 2
-   neon     = «نيون وألعاب»  : أسود + سماوي ووردي نيون وأخضر ليموني، Changa + Tajawal
    heritage = «تراث وجلسة»  : رملي + زعفران وأحمر سدو ونيلي، Reem Kufi + IBM Plex Sans Arabic
-   paper    = «ورقي كرتوني» : كريمي منقّط + حدود سوداء وظلال صلبة وألوان باستيل، Marhey + Rubik
+   sunset = «غروب»          : بنفسجي غامق + مرجاني وذهبي وفوشي، El Messiri + Cairo
+   chalk  = «سبورة وطباشير» : أخضر سبورة + طباشير أبيض وأصفر ووردي، Aref Ruqaa + Almarai
    كل تصميم يعرّف متغيرات --md-* اللي يستخدمها باقي الموقع، والخطوط، ولمسات الشكل.
    ===================================================================== */
 
 /* ---------------- 1) مرح وحيوي ---------------- */
-:root, [data-theme="fun"] {
+[data-theme="fun"] {
   --font-body: "Baloo Bhaijaan 2", "IBM Plex Sans Arabic", system-ui, sans-serif;
   --font-display: "Lalezar", "Baloo Bhaijaan 2", system-ui, sans-serif;
   --display-weight: 400;
@@ -47,46 +47,7 @@
   color-scheme: dark;
 }
 
-/* ---------------- 2) نيون وألعاب فيديو ---------------- */
-[data-theme="neon"] {
-  --font-body: "Tajawal", "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --font-display: "Changa", "Tajawal", system-ui, sans-serif;
-  --display-weight: 800;
-  --md-primary: #22f0ff;
-  --md-on-primary: #04121a;
-  --md-primary-container: #0b3a44;
-  --md-on-primary-container: #8af8ff;
-  --md-secondary: #b6ff3b;
-  --md-on-secondary: #0f1a00;
-  --md-secondary-container: #24330c;
-  --md-on-secondary-container: #d8ff9a;
-  --md-tertiary: #ff2bd6;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #4a0e40;
-  --md-on-tertiary-container: #ffb3f0;
-  --md-error: #ff5470;
-  --md-on-error: #2a0008;
-  --md-error-container: #5a0f22;
-  --md-on-error-container: #ffd9de;
-  --md-surface: #07060f;
-  --md-on-surface: #edebff;
-  --md-on-surface-variant: #b9b5da;
-  --md-surface-container-lowest: #040309;
-  --md-surface-container-low: #0f0d1f;
-  --md-surface-container: #141228;
-  --md-surface-container-high: #1c1934;
-  --md-surface-container-highest: #252244;
-  --md-outline: #5a5680;
-  --md-outline-variant: #2e2b4a;
-  --md-inverse-surface: #edebff;
-  --md-inverse-on-surface: #07060f;
-  --md-inverse-primary: #007f8a;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: dark;
-}
-
-/* ---------------- 3) تراث وجلسة ---------------- */
+/* ---------------- 2) تراث وجلسة ---------------- */
 [data-theme="heritage"] {
   --font-body: "IBM Plex Sans Arabic", "Segoe UI", system-ui, sans-serif;
   --font-display: "Reem Kufi", "IBM Plex Sans Arabic", system-ui, sans-serif;
@@ -126,44 +87,85 @@
   color-scheme: light;
 }
 
-/* ---------------- 4) ورقي كرتوني ---------------- */
-[data-theme="paper"] {
-  --font-body: "Rubik", "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --font-display: "Marhey", "Rubik", system-ui, sans-serif;
+/* ---------------- 3) غروب ---------------- */
+:root, [data-theme="sunset"] {
+  --font-body: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "El Messiri", "Cairo", system-ui, sans-serif;
   --display-weight: 700;
-  --md-primary: #111111;
-  --md-on-primary: #fff4df;
-  --md-primary-container: #ffd84d;
-  --md-on-primary-container: #111111;
-  --md-secondary: #ff8fb8;
-  --md-on-secondary: #111111;
-  --md-secondary-container: #ff8fb8;
-  --md-on-secondary-container: #111111;
-  --md-tertiary: #1f6fd1;
+  --md-primary: #ff7a59;
+  --md-on-primary: #2a0e14;
+  --md-primary-container: #6b2a3a;
+  --md-on-primary-container: #ffd9cf;
+  --md-secondary: #ffb547;
+  --md-on-secondary: #2a1600;
+  --md-secondary-container: #5a3a12;
+  --md-on-secondary-container: #ffe2b0;
+  --md-tertiary: #e05aa8;
   --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #8ec5ff;
-  --md-on-tertiary-container: #111111;
-  --md-error: #c8321f;
-  --md-on-error: #ffffff;
-  --md-error-container: #ff6b5c;
-  --md-on-error-container: #111111;
-  --md-surface: #fff4df;
-  --md-on-surface: #111111;
-  --md-on-surface-variant: #3d3a33;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #ffffff;
-  --md-surface-container: #fff9ee;
-  --md-surface-container-high: #f6e6c6;
-  --md-surface-container-highest: #ecd8b0;
-  --md-outline: #111111;
-  --md-outline-variant: #c9b48c;
-  --md-inverse-surface: #111111;
-  --md-inverse-on-surface: #fff4df;
-  --md-inverse-primary: #ffd84d;
+  --md-tertiary-container: #5c1f4a;
+  --md-on-tertiary-container: #ffd6ee;
+  --md-error: #ff6b6b;
+  --md-on-error: #2a0008;
+  --md-error-container: #6b1030;
+  --md-on-error-container: #ffd9de;
+  --md-surface: #1e0d26;
+  --md-on-surface: #fff1e8;
+  --md-on-surface-variant: #e7c6d6;
+  --md-surface-container-lowest: #150819;
+  --md-surface-container-low: #2a1233;
+  --md-surface-container: #33163d;
+  --md-surface-container-high: #3e1c49;
+  --md-surface-container-highest: #4a2456;
+  --md-outline: #a67d96;
+  --md-outline-variant: #5a3466;
+  --md-inverse-surface: #fff1e8;
+  --md-inverse-on-surface: #1e0d26;
+  --md-inverse-primary: #b8432a;
   --md-scrim: #000000;
-  --md-shadow: #111111;
-  color-scheme: light;
+  --md-shadow: #000000;
+  --btn-depth: #b8432a;
+  color-scheme: dark;
 }
+
+/* ---------------- 4) سبورة وطباشير ---------------- */
+[data-theme="chalk"] {
+  --font-body: "Almarai", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Aref Ruqaa", "Almarai", serif;
+  --display-weight: 700;
+  --md-primary: #f6e27a;
+  --md-on-primary: #2a2400;
+  --md-primary-container: #4a4418;
+  --md-on-primary-container: #fff6c2;
+  --md-secondary: #f49ac1;
+  --md-on-secondary: #2e0a1c;
+  --md-secondary-container: #5a2a40;
+  --md-on-secondary-container: #ffd9ea;
+  --md-tertiary: #8fd3f4;
+  --md-on-tertiary: #08263a;
+  --md-tertiary-container: #1f4a5e;
+  --md-on-tertiary-container: #d2efff;
+  --md-error: #ff8a80;
+  --md-on-error: #3a0000;
+  --md-error-container: #6b1a16;
+  --md-on-error-container: #ffdad6;
+  --md-surface: #1f2a24;
+  --md-on-surface: #f3f1e8;
+  --md-on-surface-variant: #c9cfc6;
+  --md-surface-container-lowest: #18211c;
+  --md-surface-container-low: #24302a;
+  --md-surface-container: #2a3730;
+  --md-surface-container-high: #323f37;
+  --md-surface-container-highest: #3b4940;
+  --md-outline: #8a968d;
+  --md-outline-variant: #46544b;
+  --md-inverse-surface: #f3f1e8;
+  --md-inverse-on-surface: #1f2a24;
+  --md-inverse-primary: #8a7a10;
+  --md-scrim: #000000;
+  --md-shadow: #000000;
+  color-scheme: dark;
+}
+
 
 /* ---------------- الخطوط (للكل) ---------------- */
 body { font-family: var(--font-body); }
@@ -197,6 +199,71 @@ h1, h2, h3, .logo { font-weight: var(--display-weight); }
 .design-opt .txt { display: flex; flex-direction: column; line-height: 1.25; }
 .design-opt .txt b { font-weight: 700; white-space: nowrap; }
 .design-opt .txt small { color: var(--md-on-surface-variant); font-size: .8em; }
+
+/* =====================================================================
+   لمسات «غروب»
+   ===================================================================== */
+[data-theme="sunset"] body {
+  background:
+    radial-gradient(900px 420px at 50% -120px, rgb(255 122 89 / .35), transparent 70%),
+    radial-gradient(700px 500px at 100% 40%, rgb(224 90 168 / .14), transparent 70%),
+    linear-gradient(180deg, #2a1233, #1e0d26 420px);
+  background-attachment: fixed;
+}
+[data-theme="sunset"] { --r-xl: 28px; --r-lg: 18px; }
+[data-theme="sunset"] .topbar { background: rgb(30 13 38 / .78); backdrop-filter: blur(10px); }
+[data-theme="sunset"] .logo-mark { background: linear-gradient(135deg, #ffb547, #ff7a59 55%, #e05aa8); color: #2a0e14; border-radius: 50%; }
+[data-theme="sunset"] .btn.filled { background: linear-gradient(135deg, #ffb547, #ff7a59 60%, #e05aa8); color: #2a0e14; box-shadow: 0 8px 22px -8px rgb(255 122 89 / .7); }
+[data-theme="sunset"] .btn.tonal { background: rgb(255 181 71 / .16); color: #ffcf85; }
+[data-theme="sunset"] .game-card {
+  background: linear-gradient(180deg, rgb(255 255 255 / .07), rgb(255 255 255 / .03)); border: 1px solid rgb(255 241 232 / .12);
+  box-shadow: 0 18px 40px -20px rgb(0 0 0 / .8);
+}
+[data-theme="sunset"] .game-card:hover { box-shadow: 0 24px 50px -18px rgb(255 122 89 / .45); }
+[data-theme="sunset"] .sj-art { background: linear-gradient(160deg, #ffb547, #ff7a59); color: #2a0e14; }
+[data-theme="sunset"] .sj-art b { color: #c2412a; }
+[data-theme="sunset"] .hr-art { background: linear-gradient(160deg, #ff7a59, #e05aa8); color: #fff; }
+[data-theme="sunset"] .mz-art { background: linear-gradient(160deg, #e05aa8, #7b3fb8); color: #fff; }
+[data-theme="sunset"] .sl-art { background: linear-gradient(160deg, #7b3fb8, #3a2a8f); color: #fff; }
+[data-theme="sunset"] .kh-art { background: linear-gradient(160deg, #ffd27a, #ffb547); color: #2a1600; }
+[data-theme="sunset"] .xo-art { background: linear-gradient(160deg, #ff9a7a, #c2412a); color: #fff; }
+[data-theme="sunset"] .card-art:not(.mf-art):not(.bl-art)::after {
+  content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 40%; pointer-events: none;
+  background: repeating-linear-gradient(180deg, rgb(255 255 255 / .12) 0 3px, transparent 3px 11px);
+  -webkit-mask: linear-gradient(transparent, #000); mask: linear-gradient(transparent, #000);
+}
+[data-theme="sunset"] .menu, [data-theme="sunset"] .lang-menu { background: rgb(51 22 61 / .95) !important; backdrop-filter: blur(12px); border-radius: 18px !important; }
+[data-theme="sunset"] .room-code { color: #ffb547; }
+
+/* =====================================================================
+   لمسات «سبورة وطباشير»
+   ===================================================================== */
+[data-theme="chalk"] body {
+  background:
+    radial-gradient(1200px 700px at 30% 20%, rgb(255 255 255 / .05), transparent 70%),
+    repeating-radial-gradient(circle at 20% 30%, rgb(255 255 255 / .018) 0 1px, transparent 1px 3px),
+    #1f2a24;
+  background-attachment: fixed;
+}
+[data-theme="chalk"] { --r-xl: 14px; --r-lg: 12px; --r-md: 10px; }
+[data-theme="chalk"] .topbar { background: #18211c; border-bottom: 10px solid #6b4a2b; box-shadow: 0 3px 0 #4a321c; }
+[data-theme="chalk"] .logo { font-size: 1.7em; }
+[data-theme="chalk"] .logo-mark { background: transparent; color: #f6e27a; border: 2px dashed #f6e27a; border-radius: 50%; }
+[data-theme="chalk"] h1, [data-theme="chalk"] h2 { text-shadow: 0 0 1px rgb(255 255 255 / .6); }
+[data-theme="chalk"] .btn.filled { background: #f6e27a; color: #2a2400; border-radius: 10px; }
+[data-theme="chalk"] .btn.tonal { background: transparent; color: #f49ac1; border: 2px dashed #f49ac1; border-radius: 10px; }
+[data-theme="chalk"] .btn.outlined { border: 2px dashed currentColor; border-radius: 10px; }
+[data-theme="chalk"] .game-card { background: rgb(255 255 255 / .03); border: 2px dashed rgb(243 241 232 / .35); box-shadow: none; }
+[data-theme="chalk"] .game-card:hover { border-color: #f6e27a; transform: rotate(-.6deg); }
+[data-theme="chalk"] .game-card h2 { font-size: 1.9em; }
+[data-theme="chalk"] .card-art:not(.mf-art):not(.bl-art) { background: transparent; border-bottom: 2px dashed rgb(243 241 232 / .25); }
+[data-theme="chalk"] .sj-art, [data-theme="chalk"] .kh-art { color: #f6e27a; }
+[data-theme="chalk"] .hr-art, [data-theme="chalk"] .xo-art { color: #8fd3f4; }
+[data-theme="chalk"] .mz-art, [data-theme="chalk"] .sl-art { color: #f49ac1; }
+[data-theme="chalk"] .sj-art b { background: transparent; color: #f6e27a; border: 2px solid #f6e27a; box-shadow: none; }
+[data-theme="chalk"] .hr-art i:not(.r):not(.g) { background: #f3f1e8; color: #1f2a24; }
+[data-theme="chalk"] .menu, [data-theme="chalk"] .lang-menu { background: #24302a !important; border: 2px dashed rgb(243 241 232 / .3) !important; }
+[data-theme="chalk"] .room-code { color: #f6e27a; }
 
 /* =====================================================================
    لمسات «مرح وحيوي»
@@ -236,50 +303,6 @@ h1, h2, h3, .logo { font-weight: var(--display-weight); }
 [data-theme="fun"] .menu, [data-theme="fun"] .lang-menu { border-radius: 20px !important; }
 
 /* =====================================================================
-   لمسات «نيون وألعاب فيديو»
-   ===================================================================== */
-[data-theme="neon"] body {
-  background:
-    radial-gradient(600px 400px at 85% 8%, rgb(255 43 214 / .16), transparent 70%),
-    radial-gradient(700px 500px at 10% 30%, rgb(34 240 255 / .12), transparent 70%),
-    #07060f;
-  background-attachment: fixed;
-}
-[data-theme="neon"] { --r-xl: 22px; --r-lg: 16px; --r-md: 14px; }
-[data-theme="neon"] .topbar { background: rgb(7 6 15 / .82); backdrop-filter: blur(10px); border-bottom: 1px solid rgb(255 255 255 / .08); }
-[data-theme="neon"] .logo { color: #fff; text-shadow: 0 0 14px rgb(255 43 214 / .8); }
-[data-theme="neon"] .logo-mark {
-  background: transparent; color: #22f0ff; border: 2px solid #22f0ff; border-radius: 14px; text-shadow: none;
-  box-shadow: 0 0 18px rgb(34 240 255 / .6), inset 0 0 12px rgb(34 240 255 / .35);
-}
-[data-theme="neon"] .btn.filled { border-radius: 16px; box-shadow: 0 0 22px rgb(34 240 255 / .5); }
-[data-theme="neon"] .btn.filled:hover:not(:disabled) { box-shadow: 0 0 32px rgb(34 240 255 / .75); }
-[data-theme="neon"] .btn.tonal { background: transparent; color: #ff7be6; border: 2px solid #ff2bd6; border-radius: 16px; box-shadow: 0 0 16px rgb(255 43 214 / .3); }
-[data-theme="neon"] .btn.outlined { border-radius: 16px; }
-[data-theme="neon"] .game-card {
-  background: rgb(255 255 255 / .045); border: 1px solid rgb(255 255 255 / .12); border-top: 2px solid var(--glow, #22f0ff);
-  box-shadow: 0 -8px 24px -12px var(--glow, #22f0ff);
-}
-[data-theme="neon"] .game-card:hover { box-shadow: 0 -10px 34px -10px var(--glow, #22f0ff), 0 20px 50px rgb(0 0 0 / .5); }
-[data-theme="neon"] .game-card:nth-child(4n+1) { --glow: #22f0ff; }
-[data-theme="neon"] .game-card:nth-child(4n+2) { --glow: #ff2bd6; }
-[data-theme="neon"] .game-card:nth-child(4n+3) { --glow: #b6ff3b; }
-[data-theme="neon"] .game-card:nth-child(4n+4) { --glow: #ffb020; }
-[data-theme="neon"] .game-card h2 { color: #fff; }
-[data-theme="neon"] .card-art:not(.mf-art):not(.bl-art) {
-  background: linear-gradient(180deg, rgb(255 255 255 / .04), transparent), #0c0a1c; color: var(--glow, #22f0ff);
-  text-shadow: 0 0 14px currentColor;
-}
-[data-theme="neon"] .sj-art b {
-  background: transparent; color: var(--glow, #22f0ff); border: 2px solid currentColor; box-shadow: 0 0 12px currentColor;
-}
-[data-theme="neon"] .hr-art i:not(.r):not(.g) { background: #1c1934; color: var(--glow, #22f0ff); }
-[data-theme="neon"] .menu, [data-theme="neon"] .lang-menu {
-  background: rgb(20 18 40 / .92) !important; backdrop-filter: blur(12px); border: 1px solid rgb(255 255 255 / .12) !important;
-}
-[data-theme="neon"] .room-code { color: #22f0ff; text-shadow: 0 0 18px rgb(34 240 255 / .7); }
-
-/* =====================================================================
    لمسات «تراث وجلسة»
    ===================================================================== */
 [data-theme="heritage"] { --r-xl: 20px; --r-lg: 14px; }
@@ -314,42 +337,4 @@ h1, h2, h3, .logo { font-weight: var(--display-weight); }
 [data-theme="heritage"] .xo-art { background-color: #e7d3b3; color: #2b1b12; }
 [data-theme="heritage"] .sj-art b { color: #9c2f24; }
 [data-theme="heritage"] .room-code { color: #9c2f24; }
-
-/* =====================================================================
-   لمسات «ورقي كرتوني»
-   ===================================================================== */
-[data-theme="paper"] body {
-  background-color: #fff4df; background-image: radial-gradient(#e6d3ae 1.6px, transparent 1.6px); background-size: 22px 22px;
-}
-[data-theme="paper"] { --r-xl: 24px; --r-lg: 18px; --r-md: 14px; --e1: 4px 4px 0 #111; --e2: 6px 6px 0 #111; --e3: 8px 8px 0 #111; }
-[data-theme="paper"] .topbar { background: #fff4df; border-bottom: 3px solid #111; }
-[data-theme="paper"] .logo-mark {
-  background: #ffd84d; color: #111; border: 3px solid #111; border-radius: 14px; box-shadow: 3px 3px 0 #111; transform: rotate(-4deg);
-}
-[data-theme="paper"] .btn.filled, [data-theme="paper"] .btn.tonal, [data-theme="paper"] .btn.outlined {
-  border: 3px solid #111; border-radius: 14px; box-shadow: 4px 4px 0 #111;
-  transition: transform .12s, box-shadow .12s;
-}
-[data-theme="paper"] .btn.filled { box-shadow: 4px 4px 0 #ff8fb8; }
-[data-theme="paper"] .btn.tonal { background: #ff8fb8; color: #111; }
-[data-theme="paper"] .btn.outlined { background: #fff; color: #111; }
-[data-theme="paper"] .btn.filled:hover:not(:disabled), [data-theme="paper"] .btn.tonal:hover:not(:disabled), [data-theme="paper"] .btn.outlined:hover:not(:disabled) { transform: translate(-2px, -2px); }
-[data-theme="paper"] .btn.filled:active:not(:disabled), [data-theme="paper"] .btn.tonal:active:not(:disabled), [data-theme="paper"] .btn.outlined:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 1px 1px 0 #111; }
-[data-theme="paper"] .icon-btn[aria-expanded="true"] { background: #ffd84d; color: #111; }
-[data-theme="paper"] .game-card {
-  background: #fff; border: 3px solid #111; box-shadow: 6px 6px 0 #111; transition: transform .15s;
-}
-[data-theme="paper"] .game-card:hover { transform: rotate(-1deg) translateY(-4px); box-shadow: 6px 6px 0 #111; }
-[data-theme="paper"] .card-art { border-bottom: 3px solid #111; }
-[data-theme="paper"] .sj-art { background: #ffd84d; color: #111; }
-[data-theme="paper"] .hr-art { background: #8ec5ff; color: #111; }
-[data-theme="paper"] .kh-art { background: #ff8fb8; color: #111; }
-[data-theme="paper"] .mz-art { background: #9fe3c4; color: #111; }
-[data-theme="paper"] .sl-art { background: #c9b2ff; color: #111; }
-[data-theme="paper"] .xo-art { background: #ffb27a; color: #111; }
-[data-theme="paper"] .sj-art b { background: #fff; color: #111; border: 2.5px solid #111; box-shadow: 3px 3px 0 #111; }
-[data-theme="paper"] .menu, [data-theme="paper"] .lang-menu {
-  background: #fff9ee !important; border: 3px solid #111 !important; border-radius: 16px !important; box-shadow: 6px 6px 0 #111 !important;
-}
-[data-theme="paper"] .design-opt[aria-checked="true"] { background: #ffd84d; }
-[data-theme="paper"] .room-code { color: #111; }
+[data-theme="chalk"] .logo { font-family: var(--font-body); font-weight: 800; font-size: 1.45em; color: #f3f1e8; }

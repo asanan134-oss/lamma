@@ -19,9 +19,9 @@ import { trackVisit, trackGame } from './track.js';
 // أربعة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
 const DESIGNS = [
   { id: 'fun', mode: 'dark', bg: '#1A0B3D', dots: ['#FF3D7F', '#FFC83D', '#2EE6D6'] },
-  { id: 'neon', mode: 'dark', bg: '#07060F', dots: ['#22F0FF', '#FF2BD6', '#B6FF3B'] },
   { id: 'heritage', mode: 'light', bg: '#F4EADB', dots: ['#9C2F24', '#D8912A', '#263F63'] },
-  { id: 'paper', mode: 'light', bg: '#FFF4DF', dots: ['#FFD84D', '#FF8FB8', '#8EC5FF'] },
+  { id: 'sunset', mode: 'dark', bg: '#1E0D26', dots: ['#FFB547', '#FF7A59', '#E05AA8'] },
+  { id: 'chalk', mode: 'dark', bg: '#1F2A24', dots: ['#F6E27A', '#F49AC1', '#8FD3F4'] },
 ];
 
 function initThemes() {
