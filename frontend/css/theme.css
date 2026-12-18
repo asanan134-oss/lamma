@@ -1,11 +1,9 @@
 /* =====================================================================
-   لمّة — ستة تصاميم يختار منها المستخدم (القائمة في الشريط العلوي)
+   لمّة — أربعة تصاميم يختار منها المستخدم (القائمة في الشريط العلوي)
    fun      = «مرح وحيوي»   : بنفسجي ليلي + وردي وأصفر وفيروزي، Lalezar + Baloo Bhaijaan 2
    heritage = «تراث وجلسة»  : رملي + زعفران وأحمر سدو ونيلي، Reem Kufi + IBM Plex Sans Arabic
    sunset = «غروب»          : بنفسجي غامق + مرجاني وذهبي وفوشي، El Messiri + Cairo
-   ocean  = «بحري»          : أبيض مزرق + أزرق بترولي ومرجاني، Readex Pro
    chalk  = «سبورة وطباشير» : أخضر سبورة + طباشير أبيض وأصفر ووردي، Aref Ruqaa + Almarai
-   royal  = «فاخر كلاسيكي»  : عاجي + أخضر زمردي وذهبي وعنابي، Amiri + Noto Naskh Arabic
    كل تصميم يعرّف متغيرات --md-* اللي يستخدمها باقي الموقع، والخطوط، ولمسات الشكل.
    ===================================================================== */
 
@@ -129,46 +127,7 @@
   color-scheme: dark;
 }
 
-/* ---------------- 4) بحري ---------------- */
-[data-theme="ocean"] {
-  --font-body: "Readex Pro", "IBM Plex Sans Arabic", system-ui, sans-serif;
-  --font-display: "Readex Pro", system-ui, sans-serif;
-  --display-weight: 700;
-  --md-primary: #0e5e6f;
-  --md-on-primary: #ffffff;
-  --md-primary-container: #c6eef3;
-  --md-on-primary-container: #053a45;
-  --md-secondary: #ff6f61;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #ffdad5;
-  --md-on-secondary-container: #5a1610;
-  --md-tertiary: #2f7fd8;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #d6e7fb;
-  --md-on-tertiary-container: #0c2f57;
-  --md-error: #ba1a1a;
-  --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #410002;
-  --md-surface: #f2f7f8;
-  --md-on-surface: #0d2a30;
-  --md-on-surface-variant: #4a6268;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #ffffff;
-  --md-surface-container: #e6f0f2;
-  --md-surface-container-high: #dbe9ec;
-  --md-surface-container-highest: #cfe1e5;
-  --md-outline: #7a9399;
-  --md-outline-variant: #c4d6da;
-  --md-inverse-surface: #0d2a30;
-  --md-inverse-on-surface: #f2f7f8;
-  --md-inverse-primary: #7fd6e4;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: light;
-}
-
-/* ---------------- 5) سبورة وطباشير ---------------- */
+/* ---------------- 4) سبورة وطباشير ---------------- */
 [data-theme="chalk"] {
   --font-body: "Almarai", "IBM Plex Sans Arabic", system-ui, sans-serif;
   --font-display: "Aref Ruqaa", "Almarai", serif;
@@ -207,44 +166,6 @@
   color-scheme: dark;
 }
 
-/* ---------------- 6) فاخر كلاسيكي ---------------- */
-[data-theme="royal"] {
-  --font-body: "Noto Naskh Arabic", "IBM Plex Sans Arabic", serif;
-  --font-display: "Amiri", "Noto Naskh Arabic", serif;
-  --display-weight: 700;
-  --md-primary: #0f5132;
-  --md-on-primary: #fbf8f1;
-  --md-primary-container: #cfe6d6;
-  --md-on-primary-container: #08301d;
-  --md-secondary: #b08d57;
-  --md-on-secondary: #ffffff;
-  --md-secondary-container: #efe0c4;
-  --md-on-secondary-container: #3e2c0e;
-  --md-tertiary: #7a1f2b;
-  --md-on-tertiary: #ffffff;
-  --md-tertiary-container: #f3d3d6;
-  --md-on-tertiary-container: #3e0a12;
-  --md-error: #ba1a1a;
-  --md-on-error: #ffffff;
-  --md-error-container: #ffdad6;
-  --md-on-error-container: #410002;
-  --md-surface: #fbf8f1;
-  --md-on-surface: #1a1f1b;
-  --md-on-surface-variant: #4e5650;
-  --md-surface-container-lowest: #ffffff;
-  --md-surface-container-low: #fffdf8;
-  --md-surface-container: #f4efe3;
-  --md-surface-container-high: #ece5d4;
-  --md-surface-container-highest: #e2d8c2;
-  --md-outline: #8a8270;
-  --md-outline-variant: #d8ccb0;
-  --md-inverse-surface: #1a1f1b;
-  --md-inverse-on-surface: #fbf8f1;
-  --md-inverse-primary: #8fd1ac;
-  --md-scrim: #000000;
-  --md-shadow: #000000;
-  color-scheme: light;
-}
 
 /* ---------------- الخطوط (للكل) ---------------- */
 body { font-family: var(--font-body); }
@@ -315,35 +236,6 @@ h1, h2, h3, .logo { font-weight: var(--display-weight); }
 [data-theme="sunset"] .room-code { color: #ffb547; }
 
 /* =====================================================================
-   لمسات «بحري»
-   ===================================================================== */
-[data-theme="ocean"] body {
-  background:
-    radial-gradient(800px 300px at 50% 0, rgb(59 201 219 / .18), transparent 70%),
-    #f2f7f8;
-}
-[data-theme="ocean"] { --r-xl: 26px; --r-lg: 18px; --e1: 0 1px 2px rgb(13 42 48 / .06), 0 4px 14px rgb(13 42 48 / .06); --e2: 0 8px 24px rgb(13 42 48 / .1); --e3: 0 16px 40px rgb(13 42 48 / .14); }
-[data-theme="ocean"] .topbar { background: rgb(255 255 255 / .85); backdrop-filter: blur(10px); box-shadow: 0 1px 0 #dbe9ec; }
-[data-theme="ocean"] .logo { color: #0e5e6f; }
-[data-theme="ocean"] .logo-mark { background: #0e5e6f; color: #fff; border-radius: 12px 12px 12px 4px; }
-[data-theme="ocean"] .btn.filled { background: #0e5e6f; }
-[data-theme="ocean"] .btn.tonal { background: #ffdad5; color: #8a2a20; }
-[data-theme="ocean"] .game-card { background: #fff; border: 1px solid #e1ecee; }
-[data-theme="ocean"] .card-art:not(.mf-art):not(.bl-art) { margin: .6rem .6rem 0; border-radius: 20px; overflow: hidden; }
-[data-theme="ocean"] .card-art:not(.mf-art):not(.bl-art)::before {
-  content: ""; position: absolute; inset-inline: -10%; bottom: -18px; height: 46px; pointer-events: none;
-  background: radial-gradient(36px 22px at 36px 0, transparent 98%, rgb(255 255 255 / .28) 100%) 0 0 / 72px 46px repeat-x;
-}
-[data-theme="ocean"] .sj-art { background: #c6eef3; color: #053a45; }
-[data-theme="ocean"] .sj-art b { color: #0e5e6f; }
-[data-theme="ocean"] .hr-art { background: #0e5e6f; color: #fff; }
-[data-theme="ocean"] .mz-art { background: #ffdad5; color: #8a2a20; }
-[data-theme="ocean"] .sl-art { background: #d6e7fb; color: #0c2f57; }
-[data-theme="ocean"] .kh-art { background: #3bc9db; color: #053a45; }
-[data-theme="ocean"] .xo-art { background: #e6f0f2; color: #0d2a30; }
-[data-theme="ocean"] .menu, [data-theme="ocean"] .lang-menu { background: #fff !important; border-radius: 18px !important; }
-
-/* =====================================================================
    لمسات «سبورة وطباشير»
    ===================================================================== */
 [data-theme="chalk"] body {
@@ -372,38 +264,6 @@ h1, h2, h3, .logo { font-weight: var(--display-weight); }
 [data-theme="chalk"] .hr-art i:not(.r):not(.g) { background: #f3f1e8; color: #1f2a24; }
 [data-theme="chalk"] .menu, [data-theme="chalk"] .lang-menu { background: #24302a !important; border: 2px dashed rgb(243 241 232 / .3) !important; }
 [data-theme="chalk"] .room-code { color: #f6e27a; }
-
-/* =====================================================================
-   لمسات «فاخر كلاسيكي»
-   ===================================================================== */
-[data-theme="royal"] body { background: #fbf8f1; }
-[data-theme="royal"] { --r-xl: 6px; --r-lg: 6px; --r-md: 4px; }
-[data-theme="royal"] .topbar { background: #0f5132; color: #fbf8f1; border-bottom: 3px double #b08d57; }
-[data-theme="royal"] .topbar .logo, [data-theme="royal"] .topbar .icon-btn, [data-theme="royal"] .topbar .back-btn, [data-theme="royal"] .topbar .lang-btn { color: #f4e6c8 !important; }
-[data-theme="royal"] .logo { font-size: 1.7em; letter-spacing: .02em; }
-[data-theme="royal"] .logo-mark { background: transparent; color: #d9bd88; border: 1.5px solid #b08d57; border-radius: 50%; }
-[data-theme="royal"] .btn { border-radius: 4px; letter-spacing: .02em; }
-[data-theme="royal"] .btn.filled { background: #0f5132; color: #fbf8f1; box-shadow: inset 0 0 0 1px #b08d57, 0 2px 0 #08301d; }
-[data-theme="royal"] .btn.tonal { background: #b08d57; color: #fff; }
-[data-theme="royal"] .btn.outlined { border-color: #b08d57; color: #0f5132; }
-[data-theme="royal"] .game-card {
-  background: #fffdf8; border: 1px solid #d8ccb0; box-shadow: 0 1px 0 #fff inset, 0 10px 24px -16px rgb(26 31 27 / .4);
-  outline: 1px solid #ece5d4; outline-offset: -7px;
-}
-[data-theme="royal"] .game-card h2 { font-size: 1.8em; color: #0f5132; }
-[data-theme="royal"] .card-art:not(.mf-art):not(.bl-art) { margin: 10px 10px 0; border: 1px solid #b08d57; }
-[data-theme="royal"] .card-art:not(.mf-art):not(.bl-art)::before {
-  content: ""; position: absolute; inset: 6px; border: 1px solid rgb(217 189 136 / .55); pointer-events: none;
-}
-[data-theme="royal"] .sj-art { background: #0f5132; color: #f4e6c8; }
-[data-theme="royal"] .sj-art b { background: #fbf8f1; color: #0f5132; border-radius: 3px; }
-[data-theme="royal"] .hr-art { background: #7a1f2b; color: #f4e6c8; }
-[data-theme="royal"] .mz-art { background: #b08d57; color: #fff; }
-[data-theme="royal"] .sl-art { background: #1d3b5c; color: #f4e6c8; }
-[data-theme="royal"] .kh-art { background: #efe0c4; color: #3e2c0e; }
-[data-theme="royal"] .xo-art { background: #f4efe3; color: #1a1f1b; }
-[data-theme="royal"] .menu, [data-theme="royal"] .lang-menu { border-radius: 4px !important; border: 1px solid #d8ccb0 !important; }
-[data-theme="royal"] .room-code { color: #0f5132; }
 
 /* =====================================================================
    لمسات «مرح وحيوي»

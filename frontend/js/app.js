@@ -16,14 +16,12 @@ import { initMuteButton } from './fx.js';
 import { registerHuroofPlayer } from './huroof-room.js';
 import { trackVisit, trackGame } from './track.js';
 
-// ستة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
+// أربعة تصاميم يختار منها المستخدم، ويُحفظ اختياره (lamma:design)
 const DESIGNS = [
   { id: 'fun', mode: 'dark', bg: '#1A0B3D', dots: ['#FF3D7F', '#FFC83D', '#2EE6D6'] },
   { id: 'heritage', mode: 'light', bg: '#F4EADB', dots: ['#9C2F24', '#D8912A', '#263F63'] },
   { id: 'sunset', mode: 'dark', bg: '#1E0D26', dots: ['#FFB547', '#FF7A59', '#E05AA8'] },
-  { id: 'ocean', mode: 'light', bg: '#F2F7F8', dots: ['#0E5E6F', '#3BC9DB', '#FF6F61'] },
   { id: 'chalk', mode: 'dark', bg: '#1F2A24', dots: ['#F6E27A', '#F49AC1', '#8FD3F4'] },
-  { id: 'royal', mode: 'light', bg: '#FBF8F1', dots: ['#0F5132', '#B08D57', '#7A1F2B'] },
 ];
 
 function initThemes() {
